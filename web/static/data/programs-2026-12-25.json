@@ -1,22 +1,37 @@
 {
   "date": "2026-12-25",
   "area": "270",
-  "updated_at": "2026-12-26T08:31:32.618214+09:00",
+  "updated_at": "2026-12-27T07:57:06.323961+09:00",
   "programs": [
     {
-      "id": "NBC-14362929",
-      "service": "radiko:NBC",
-      "title": "[NBCラジオ] 健康情報救急箱",
-      "subtitle": "増岡聖子",
-      "content": "",
+      "id": "HBC-14309803",
+      "service": "radiko:HBC",
+      "title": "[ＨＢＣラジオ] 朝イチ！ミュージック",
+      "subtitle": "",
+      "content": "番組で流れた曲が、その日、思わず鼻歌で出てしまうような\n馴染みのある、あの曲たちを朝イチでお届け。\nこの番組を聞いて一日の始まりを軽やかにお迎えください。\n\n📠 FAX : 011-232-1287\n📩 メール : asa@hbc.co.jp\n\n＼HBCラジオ公式X／\n@HBC_radio1287のページ\n\nXハッシュタグは「#hbcradio」\n\nXアカウントは「@HBC_radio1287」",
       "start_time": "2026-12-25T05:00:00+09:00",
-      "end_time": "2026-12-25T05:05:00+09:00",
-      "duration_sec": 300,
-      "series_id": "rdk_254ced482864",
-      "series_name": "健康情報救急箱",
+      "end_time": "2026-12-25T05:27:00+09:00",
+      "duration_sec": 1620,
+      "series_id": "rdk_00ce4d578b1c",
+      "series_name": "朝イチ！ミュージック",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
+    },
+    {
+      "id": "STV-14363735",
+      "service": "radiko:STV",
+      "title": "[ＳＴＶラジオ] 第52回ラジオ・チャリティ・ミュージックソン",
+      "subtitle": "",
+      "content": "Xハッシュタグ：#stvradio\nXアカウント：@stvradio",
+      "start_time": "2026-12-25T05:00:00+09:00",
+      "end_time": "2026-12-25T06:00:00+09:00",
+      "duration_sec": 3600,
+      "series_id": "rdk_16724348ecba",
+      "series_name": "第52回ラジオ・チャリティ・ミュージックソン",
+      "episode_name": "",
+      "genre": [],
+      "area": "JP1"
     },
     {
       "id": "RN1-14405603",
@@ -31,7 +46,7 @@
       "series_name": "放送休止中",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
       "id": "RN2-14380913",
@@ -46,22 +61,37 @@
       "series_name": "放送休止中",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
-      "id": "FMNAGASAKI-14364066",
-      "service": "radiko:FMNAGASAKI",
-      "title": "[FM長崎] Memories＆Discoveries",
-      "subtitle": "関口舞",
-      "content": "【28時台（翌4時台）】\n◇Today's Playlist\n中国生まれ、日本育ちのシンガーソングライター・Gen Kakonが選曲する\n『 時代、ジャンル、国境を越えて、何度聴いても心に響く音楽』\n\n【29時台（翌5時台）】\n◇Monthly Guest\n今月はシンガーソングライターの優河さんが登場\nラストとなる今回は、2026年や来年の活動についてお伺います\n～～～\nこの番組では、第一線で活躍するミュージシャン、クリエイターがプレイリストを担当。\nそれぞれのリコメンド楽曲で素敵な音楽空間をプロデュースします。\n\n懐かしさを感じるナンバー、新たな出会いとなるようなナンバーなど、\n幅広い世代に、時代を超えた邦・洋楽の名曲をお届け！\n\n番組Webサイト：https://jfn-pods.com/program/27337\nメッセージフォーム：https://form.jfn.co.jp/memories/message",
+      "id": "AIR-G-14363798",
+      "service": "radiko:AIR-G",
+      "title": "[AIR-G'（FM北海道）] MUSIC PATIO",
+      "subtitle": "",
+      "content": "話題のアーティストから、懐かしいあのアーティストまで\n60分間ノンストップ。１アーティストの音楽をセレクトしてお届けします。",
       "start_time": "2026-12-25T05:00:00+09:00",
-      "end_time": "2026-12-25T05:54:00+09:00",
-      "duration_sec": 3240,
-      "series_id": "rdk_df4eb382811e",
-      "series_name": "Memories＆Discoveries",
+      "end_time": "2026-12-25T06:00:00+09:00",
+      "duration_sec": 3600,
+      "series_id": "rdk_ea425c17e527",
+      "series_name": "MUSIC PATIO",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
+    },
+    {
+      "id": "NORTHWAVE-14363261",
+      "service": "radiko:NORTHWAVE",
+      "title": "[FM NORTH WAVE] NORTH WAVE CALLIN’",
+      "subtitle": "",
+      "content": "",
+      "start_time": "2026-12-25T05:00:00+09:00",
+      "end_time": "2026-12-25T06:00:00+09:00",
+      "duration_sec": 3600,
+      "series_id": "rdk_84a9b0549809",
+      "series_name": "NORTH WAVE CALLIN’",
+      "episode_name": "",
+      "genre": [],
+      "area": "JP1"
     },
     {
       "id": "OC1-14381212",
@@ -76,7 +106,7 @@
       "series_name": "※配信期間外です LIVE SDD 2027 配信日：2027年1月10日(日)15:00～19:30（予定）",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
       "id": "OC2-14305193",
@@ -91,22 +121,22 @@
       "series_name": "「耳の自習室」※この時間はポッドキャストで配信中です",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
-      "id": "JOLK-14395227",
-      "service": "radiko:JOLK",
-      "title": "[NHK AM（福岡）] マイあさ！５時台ニュース・気象情報／たより神奈川／きょうは何の日／血液がん",
+      "id": "JOIK-14395001",
+      "service": "radiko:JOIK",
+      "title": "[NHK AM（札幌）] マイあさ！５時台ニュース・気象情報／たより神奈川／きょうは何の日／血液がん",
       "subtitle": "眞下貴(キャスター)/星川幸(キャスター)/三橋大樹(アナウンサー)/渕岡友美(アナウンサー)/鈴木博明(リポーター)/矢野真吾(出演)/福島佑理(きき手)",
       "content": "「マイあさ！」金曜５時台 ▽ニュース・気象情報 ▽マイあさだより｜神奈川 ▽きょうは何の日 ▽健康ライフ｜血液がんの最新医療｜進歩する治療 これからの見通しは？\n\n「マイあさ！」金曜５時台 ▽ニュース・気象情報 ▽マイあさだより｜連携が生み出す 商店街の取り組み／鈴木博明（神奈川） ▽きょうは何の日 ▽健康ライフ｜正しく知れば怖くない ―血液がんの最新医療― ［５］進歩する治療 これからの見通しは？／矢野真吾（東京慈恵会医科大学 腫瘍・血液内科 教授） ◆ＷＥＢ配信実施 ▼キャスター 眞下貴・星川幸 ▼気象情報 渕岡友美",
       "start_time": "2026-12-25T05:00:00+09:00",
       "end_time": "2026-12-25T05:55:00+09:00",
       "duration_sec": 3300,
-      "series_id": "rdk_14db6f745675",
+      "series_id": "rdk_4cd469cab306",
       "series_name": "マイあさ！５時台ニュース・気象情報／たより神奈川／きょうは何の日／血液がん",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
       "id": "JOAK-FM-14395380",
@@ -121,7 +151,7 @@
       "series_name": "古楽の楽しみ リクエスト・アラカルト",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
       "id": "TBS-14380513",
@@ -507,21 +537,6 @@
       "area": "NHK"
     },
     {
-      "id": "NBC-14362930",
-      "service": "radiko:NBC",
-      "title": "[NBCラジオ] ＮＢＣミューズハーツＮＥＯ",
-      "subtitle": "",
-      "content": "",
-      "start_time": "2026-12-25T05:05:00+09:00",
-      "end_time": "2026-12-25T05:10:00+09:00",
-      "duration_sec": 300,
-      "series_id": "rdk_a743d99a975e",
-      "series_name": "ＮＢＣミューズハーツＮＥＯ",
-      "episode_name": "",
-      "genre": [],
-      "area": "JP42"
-    },
-    {
       "id": "JORF-14342327",
       "service": "radiko:JORF",
       "title": "[ラジオ日本] Recommend Flash",
@@ -535,21 +550,6 @@
       "episode_name": "",
       "genre": [],
       "area": "JP13"
-    },
-    {
-      "id": "NBC-14362931",
-      "service": "radiko:NBC",
-      "title": "[NBCラジオ] ベストミュージックコレクション・ジャパン",
-      "subtitle": "神戸康子",
-      "content": "",
-      "start_time": "2026-12-25T05:10:00+09:00",
-      "end_time": "2026-12-25T05:25:00+09:00",
-      "duration_sec": 900,
-      "series_id": "rdk_985d435d724c",
-      "series_name": "ベストミュージックコレクション・ジャパン",
-      "episode_name": "",
-      "genre": [],
-      "area": "JP42"
     },
     {
       "id": "JORF-14342328",
@@ -642,21 +642,6 @@
       "area": "JP27"
     },
     {
-      "id": "NBC-14362932",
-      "service": "radiko:NBC",
-      "title": "[NBCラジオ] 心のともしび",
-      "subtitle": "",
-      "content": "",
-      "start_time": "2026-12-25T05:25:00+09:00",
-      "end_time": "2026-12-25T05:30:00+09:00",
-      "duration_sec": 300,
-      "series_id": "rdk_2b46e7edfc51",
-      "series_name": "心のともしび",
-      "episode_name": "",
-      "genre": [],
-      "area": "JP42"
-    },
-    {
       "id": "JORF-14342329",
       "service": "radiko:JORF",
       "title": "[ラジオ日本] ラジオ日本パワーチューン",
@@ -672,19 +657,34 @@
       "area": "JP13"
     },
     {
-      "id": "NBC-14362933",
-      "service": "radiko:NBC",
-      "title": "[NBCラジオ] 純烈・酒井一圭 BRAND-NEW MORNING",
-      "subtitle": "酒井一圭（純烈）",
-      "content": "",
+      "id": "HBC-14309804",
+      "service": "radiko:HBC",
+      "title": "[ＨＢＣラジオ] ニュース＆天気予報",
+      "subtitle": "",
+      "content": "＼HBCラジオ公式X／\n@HBC_radio1287のページ\n\nXハッシュタグは「#hbcradio」\n\nXアカウントは「@HBC_radio1287」",
+      "start_time": "2026-12-25T05:27:00+09:00",
+      "end_time": "2026-12-25T05:30:00+09:00",
+      "duration_sec": 180,
+      "series_id": "rdk_e32d73c87e9a",
+      "series_name": "ニュース＆天気予報",
+      "episode_name": "",
+      "genre": [],
+      "area": "JP1"
+    },
+    {
+      "id": "HBC-14309805",
+      "service": "radiko:HBC",
+      "title": "[ＨＢＣラジオ] 純烈・酒井一圭 BRAND-NEW MORNING",
+      "subtitle": "酒井一圭",
+      "content": "＼HBCラジオ公式X／\n@HBC_radio1287のページ\n\nXハッシュタグは「#hbcradio」\n\nXアカウントは「@HBC_radio1287」",
       "start_time": "2026-12-25T05:30:00+09:00",
       "end_time": "2026-12-25T06:30:00+09:00",
       "duration_sec": 3600,
-      "series_id": "rdk_9ed8c4f4e5ed",
+      "series_id": "rdk_e669e407fd52",
       "series_name": "純烈・酒井一圭 BRAND-NEW MORNING",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
       "id": "INT-14363514",
@@ -882,21 +882,6 @@
       "area": "JP27"
     },
     {
-      "id": "FMNAGASAKI-14364067",
-      "service": "radiko:FMNAGASAKI",
-      "title": "[FM長崎] 快適生活ラジオショッピング",
-      "subtitle": "",
-      "content": "快適生活ラジオショッピング\n\n電話：0120-40-1475",
-      "start_time": "2026-12-25T05:54:00+09:00",
-      "end_time": "2026-12-25T06:00:00+09:00",
-      "duration_sec": 360,
-      "series_id": "rdk_d8f4670e2d02",
-      "series_name": "快適生活ラジオショッピング",
-      "episode_name": "",
-      "genre": [],
-      "area": "JP42"
-    },
-    {
       "id": "r1-270-2026122580282",
       "service": "r1",
       "title": "気象情報（関西）",
@@ -912,19 +897,19 @@
       "area": "NHK"
     },
     {
-      "id": "JOLK-14395228",
-      "service": "radiko:JOLK",
-      "title": "[NHK AM（福岡）] 気象情報（九州沖縄）",
+      "id": "JOIK-14395002",
+      "service": "radiko:JOIK",
+      "title": "[NHK AM（札幌）] 気象情報（北海道）",
       "subtitle": "",
       "content": "",
       "start_time": "2026-12-25T05:55:00+09:00",
       "end_time": "2026-12-25T06:00:00+09:00",
       "duration_sec": 300,
-      "series_id": "rdk_ff5df8d2f4e5",
-      "series_name": "気象情報（九州沖縄）",
+      "series_id": "rdk_8d0d6c46c034",
+      "series_name": "気象情報（北海道）",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
       "id": "JOAK-FM-14395381",
@@ -939,7 +924,7 @@
       "series_name": "気象情報（関東甲信越）",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
       "id": "JORF-14342331",
@@ -987,34 +972,64 @@
       "area": "JP27"
     },
     {
-      "id": "FMNAGASAKI-14364068",
-      "service": "radiko:FMNAGASAKI",
-      "title": "[FM長崎] ONE MORNING",
-      "subtitle": "ユージ / 吉田明世",
-      "content": "＜ワンコメのテーマは【わたしのリアルクリスマス2026】\n昨日から今朝にかけてどう過ごしてますか？あなたのリアルなお話を教えてください！＞\n\n＜競馬・武豊騎手にフォーカス！有馬記念で５勝目＆ホープフルSで平地G1完全制覇なるか！＞\n\n【ユージ】と、フリーアナウンサーの【吉田明世】がお届けする「ONE MORNING」。\n今日も「ONE MORNING」で1日をスタートさせましょう！\n「#ワンモ」であなたの声を聞かせてください。\n「ワンコメ・ワンジャッジ」への投票は番組HPもしくは公式Xをご覧ください。\n\n選曲は、【 Best Hits Morning 】と題して、\n朝に心地よい！1日のスタートにピッタリな楽曲をセレクトしていきます。\n朝に聴きたい【 Best Hits Request 】お待ちしています！！！\n\n「ワンコメ・ワンジャッジ」への投票は番組HPもしくは公式Xをご覧ください。「#ワンモ」であなたの声を募集中です！\n★ONE MORNING 公式HPはここをクリック★\n\n[ ＊時間多少前後する場合があります。\nまた内容も一部変更となる場合があります＊ ]\n\n▽06:15〜 【 ワンコメ・ワンジャッジ 】\nみんなで１つのテーマについて話し合う「ワンコメ」！\n\n今朝のテーマは【わたしのリアルクリスマス2026】！\n\nイヴが終わり、今日はクリスマス当日です。\n昨日はクリスマスっぽいこと、何かしてみましたか？\n今朝、お子さんのもとに、サンタさんからのプレゼントは届いてましたか？\n\nもちろん、「クリスマスどころじゃない！」「今年もクリぼっち」\nという方も沢山いらっしゃると思います。\n\nそこで今日は、昨日から今朝にかけての、\nあなたのリアルなクリスマスを教えてください！\n\nどんな感じに過ごしたのか？どんな出来事があったか？\nよろしければ今の気持ちも添えてメッセージを送ってください！\n\nワンモのメッセージフォームからお願いします。\n詳しくはワンモの公式Xをチェック！\n\n▽06:49〜 【 快適生活ラジオショッピング 】\n快適生活ラジオショッピング\n\n▽06:55〜 【 MY OLYMPIC 】\nトップアスリートたちが出演！ 日本各地で開催される競技会などを通して、かつての名選手から将来有望なオリンピック代表選手のタマゴまで選手を紹介。\n\n番組Webサイト：https://www.tfm.co.jp/one/\nメッセージフォーム：https://www.tfm.co.jp/one/form/\n\nXハッシュタグは「#ワンモ」\nXアカウントは「@ONEMORNING_1」",
+      "id": "STV-14363736",
+      "service": "radiko:STV",
+      "title": "[ＳＴＶラジオ] 宮永真幸のウェイクアップ！ほっかいどう チャリティ・ミュージックソン スペシャル",
+      "subtitle": "宮永真幸",
+      "content": "メール：wake@stv.jp\nXハッシュタグ：#stvradio\nXアカウント：@stvradio",
       "start_time": "2026-12-25T06:00:00+09:00",
-      "end_time": "2026-12-25T07:00:00+09:00",
-      "duration_sec": 3600,
-      "series_id": "rdk_65cfe5129f9c",
+      "end_time": "2026-12-25T08:00:00+09:00",
+      "duration_sec": 7200,
+      "series_id": "rdk_6e4aab646489",
+      "series_name": "宮永真幸のウェイクアップ！ほっかいどう チャリティ・ミュージックソン スペシャル",
+      "episode_name": "",
+      "genre": [],
+      "area": "JP1"
+    },
+    {
+      "id": "AIR-G-14363799",
+      "service": "radiko:AIR-G",
+      "title": "[AIR-G'（FM北海道）] ONE MORNING",
+      "subtitle": "ユージ / 吉田明世",
+      "content": "＜ワンコメのテーマは【わたしのリアルクリスマス2026】\n昨日から今朝にかけてどう過ごしてますか？あなたのリアルなお話を教えてください！＞\n\n＜競馬・武豊騎手にフォーカス！有馬記念で５勝目＆ホープフルSで平地G1完全制覇なるか！＞\n\n【ユージ】と、フリーアナウンサーの【吉田明世】がお届けする「ONE MORNING」。\n今日も「ONE MORNING」で1日をスタートさせましょう！\n「#ワンモ」であなたの声を聞かせてください。\n「ワンコメ・ワンジャッジ」への投票は番組HPもしくは公式Xをご覧ください。\n\n選曲は、【 Best Hits Morning 】と題して、\n朝に心地よい！1日のスタートにピッタリな楽曲をセレクトしていきます。\n朝に聴きたい【 Best Hits Request 】お待ちしています！！！\n\n「ワンコメ・ワンジャッジ」への投票は番組HPもしくは公式Xをご覧ください。「#ワンモ」であなたの声を募集中です！\n★ONE MORNING 公式HPはここをクリック★\n\n[ ＊時間多少前後する場合があります。\nまた内容も一部変更となる場合があります＊ ]\n\n▽06:00〜 【 HEADLINE NEWS & WEATHER 】\n今朝の最新ニュース、\n全国のお天気をお伝えします。\n\n▽06:15〜 【 ワンコメ・ワンジャッジ 】\nみんなで１つのテーマについて話し合う「ワンコメ」！\n\n今朝のテーマは【わたしのリアルクリスマス2026】！\n\nイヴが終わり、今日はクリスマス当日です。\n昨日はクリスマスっぽいこと、何かしてみましたか？\n今朝、お子さんのもとに、サンタさんからのプレゼントは届いてましたか？\n\nもちろん、「クリスマスどころじゃない！」「今年もクリぼっち」\nという方も沢山いらっしゃると思います。\n\nそこで今日は、昨日から今朝にかけての、\nあなたのリアルなクリスマスを教えてください！\n\nどんな感じに過ごしたのか？どんな出来事があったか？\nよろしければ今の気持ちも添えてメッセージを送ってください！\n\nワンモのメッセージフォームからお願いします。\n詳しくはワンモの公式Xをチェック！\n\n▽06:25〜 【 WEATHER 】\n全国の最新のお天気をお伝えします。\n\n▽06:30〜 【 HEADLINE NEWS & WEATHER 】\nHEADLINE NEWSと天気予報をお届けします。\n\n▽07:00〜 【 MORNING HEADLINE 】\nお天気と最新のHEADLINE NEWSをお届け。\nさらに、今朝注目すべきニュースについて専門家の方が解説します。\n\n▽07:10〜 【 リポビタンD TREND NET 】\n金曜日の「トレンドネット」は、「スポーツ」をキーワードにお届け！\n有馬記念で５勝目＆ホープフルSで平地G1完全制覇なるか！\n57歳・武豊騎手にフォーカス！\n競馬ライターの平松さとしさんに伺います。\n\n▽07:20〜 【 ＪＡ共済 presents なるほど！交通安全 】\n交通ルールや道路事情、交通安全に関する\n最新トピックスなどを毎週わかりやすく紹介します。\n今朝のテーマは…「子ども目線で交通安全を考える」\n\n番組Webサイト：https://www.tfm.co.jp/one/\nメッセージフォーム：https://www.tfm.co.jp/one/form/\n\nXハッシュタグは「#ワンモ」\nXアカウントは「@ONEMORNING_1」",
+      "start_time": "2026-12-25T06:00:00+09:00",
+      "end_time": "2026-12-25T07:30:00+09:00",
+      "duration_sec": 5400,
+      "series_id": "rdk_f6f46344a716",
       "series_name": "ONE MORNING",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
-      "id": "JOLK-14395229",
-      "service": "radiko:JOLK",
-      "title": "[NHK AM（福岡）] マイあさ！６時台前半ニュース・気象情報／ゴダイゴ 日本・ネパールの絆／何の日",
+      "id": "NORTHWAVE-14363262",
+      "service": "radiko:NORTHWAVE",
+      "title": "[FM NORTH WAVE] KAT’S IN THE MORNING (#カツモニ)",
+      "subtitle": "カツノリ ゲスト：象眠舎",
+      "content": "7時と8時最初の曲はあなたがチョイス！ オクロック・リクエストのエントリーお待ちしています。\n６時台\n●NEWS & SPORTS HEADLINE\n●WEATHER INFO\n●LIGHT FOR TOMORROW\n７時台\n●7時のオクロック・リクエスト放送\n●NEWS & SPORTS HEADLINE\n●アーティストのおはようコメント\n●TRAFFIC INFO（札幌トヨタ）\n●WEATHER INFO\n●OTARU FULL OF DREAMS（小樽市）\n８時台\n●8時のオクロック・リクエスト放送\n●NEWS & SPORTS HEADLINE\n●TRAFFIC INFO\n●ENTA TOPICS （札幌ニップロ）\n●WEATHER INFO\n\ntwitterハッシュタグは「#カツモニ」\ntwitterアカウントは「@kats_northwave」",
+      "start_time": "2026-12-25T06:00:00+09:00",
+      "end_time": "2026-12-25T09:00:00+09:00",
+      "duration_sec": 10800,
+      "series_id": "rdk_74516d961f76",
+      "series_name": "KAT’S IN THE MORNING (#カツモニ)",
+      "episode_name": "",
+      "genre": [],
+      "area": "JP1"
+    },
+    {
+      "id": "JOIK-14395003",
+      "service": "radiko:JOIK",
+      "title": "[NHK AM（札幌）] マイあさ！６時台前半ニュース・気象情報／ゴダイゴ 日本・ネパールの絆／何の日",
       "subtitle": "眞下貴(キャスター)/星川幸(キャスター)/三橋大樹(アナウンサー)/渕岡友美(アナウンサー)/野村祐介(リポーター)",
       "content": "「マイあさ！」金曜６時台前半 ▽ニュース・気象情報 ▽ワールドリポート｜ゴダイゴがつなぐ日本とネパールの絆 ▽きょうは何の日 ◆ＷＥＢ配信実施\n\n「マイあさ！」金曜６時台前半 ▽ニュース・気象情報 ▽ワールドリポート｜ゴダイゴがつなぐ日本とネパールの絆／野村祐介（ニューデリー支局 カメラマン） ▽きょうは何の日 ◆ＷＥＢ配信実施 ▼キャスター 眞下貴・星川幸 ▼気象情報 渕岡友美",
       "start_time": "2026-12-25T06:00:00+09:00",
       "end_time": "2026-12-25T06:25:00+09:00",
       "duration_sec": 1500,
-      "series_id": "rdk_2a814687d2c1",
+      "series_id": "rdk_3fa1edd7484b",
       "series_name": "マイあさ！６時台前半ニュース・気象情報／ゴダイゴ 日本・ネパールの絆／何の日",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
       "id": "JOAK-FM-14395382",
@@ -1029,7 +1044,7 @@
       "series_name": "エンジョイ・シンプル・イングリッシュ「力ばか」",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
       "id": "QRR-14363021",
@@ -1423,19 +1438,19 @@
       "area": "NHK"
     },
     {
-      "id": "JOLK-14395230",
-      "service": "radiko:JOLK",
-      "title": "[NHK AM（福岡）] ニュース・気象情報（九州沖縄）",
+      "id": "JOIK-14395004",
+      "service": "radiko:JOIK",
+      "title": "[NHK AM（札幌）] ニュース・気象情報（北海道）",
       "subtitle": "",
       "content": "",
       "start_time": "2026-12-25T06:25:00+09:00",
       "end_time": "2026-12-25T06:30:00+09:00",
       "duration_sec": 300,
-      "series_id": "rdk_a32373767f4e",
-      "series_name": "ニュース・気象情報（九州沖縄）",
+      "series_id": "rdk_50a72b77ebe2",
+      "series_name": "ニュース・気象情報（北海道）",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
       "id": "JOAK-14395155",
@@ -1491,34 +1506,34 @@
       "area": "NHK"
     },
     {
-      "id": "NBC-14362934",
-      "service": "radiko:NBC",
-      "title": "[NBCラジオ] ラジ買い！！",
-      "subtitle": "",
-      "content": "",
+      "id": "HBC-14309806",
+      "service": "radiko:HBC",
+      "title": "[ＨＢＣラジオ] 朝刊さくらい",
+      "subtitle": "桜井宏 / 東峰優華",
+      "content": "2026年4月、「朝刊さくらい」が変わります！\nHBCラジオの朝の顔・桜井宏とともにパーソナリティを務めるのは、\n入社2年目の梶原小春（月～水曜担当）と入社3年目の東峰優華（木～金曜担当）。\n\n道内ニュース、最新スポーツ情報、天気や交通情報まで、\n朝知りたい内容をギュギュっとまとめて分かりやすくお届けします。\n\n📠FAX : 011-232-1287\n📩メール : cho-kan@hbc.co.jp\n\n番組ホームページはこちら💻\n\n番組facebookページはこちら\n\n＼HBCラジオ公式X／\n@HBC_radio1287のページ\n\nXハッシュタグは「#hbcradio」\n\nXアカウントは「@HBC_radio1287」",
       "start_time": "2026-12-25T06:30:00+09:00",
-      "end_time": "2026-12-25T06:45:00+09:00",
-      "duration_sec": 900,
-      "series_id": "rdk_ae6f91ca8791",
-      "series_name": "ラジ買い！！",
+      "end_time": "2026-12-25T08:00:00+09:00",
+      "duration_sec": 5400,
+      "series_id": "rdk_249f55e97d6a",
+      "series_name": "朝刊さくらい",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
-      "id": "JOLK-14395231",
-      "service": "radiko:JOLK",
-      "title": "[NHK AM（福岡）] ラジオ体操",
+      "id": "JOIK-14395005",
+      "service": "radiko:JOIK",
+      "title": "[NHK AM（札幌）] ラジオ体操",
       "subtitle": "岡本美佳(出演)/幅しげみ(出演)",
       "content": "【指導】岡本美佳【ピアノ】幅しげみ\n\nおなじみの「ラジオ体操の歌」に続いて、「ラジオ体操第１」「ラジオ体操第２」をお送りします。",
       "start_time": "2026-12-25T06:30:00+09:00",
       "end_time": "2026-12-25T06:40:00+09:00",
       "duration_sec": 600,
-      "series_id": "rdk_2ec31ac65ee4",
+      "series_id": "rdk_6ad4ad0a333b",
       "series_name": "ラジオ体操",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
       "id": "TBS-14380514",
@@ -1660,19 +1675,19 @@
       "area": "NHK"
     },
     {
-      "id": "JOLK-14415705",
-      "service": "radiko:JOLK",
-      "title": "[NHK AM（福岡）] マイあさ！６時台後半ニュース・気象情報／コトバに注目、なるほど経済 ＮＩＳＡ",
+      "id": "JOIK-14415701",
+      "service": "radiko:JOIK",
+      "title": "[NHK AM（札幌）] マイあさ！６時台後半ニュース・気象情報／コトバに注目、なるほど経済 ＮＩＳＡ",
       "subtitle": "眞下貴(キャスター)/星川幸(キャスター)/渕岡友美(キャスター)/井村丈思(解説)",
       "content": "「マイあさ！」金曜６時台後半 ▽ニュース・気象情報 ▽マイ！Ｂｉｚ「コトバに注目、なるほど経済」｜ＮＩＳＡ ◆ＷＥＢ配信実施\n\n「マイあさ！」金曜６時台後半 ▽ニュース・気象情報 ▽マイ！Ｂｉｚ「コトバに注目、なるほど経済」｜ＮＩＳＡ／井村丈思（解説委員） ◆ＷＥＢ配信実施 ▼キャスター 眞下貴・星川幸 ▼気象情報 渕岡友美",
       "start_time": "2026-12-25T06:40:00+09:00",
       "end_time": "2026-12-25T06:55:00+09:00",
       "duration_sec": 900,
-      "series_id": "rdk_2b51311ab490",
+      "series_id": "rdk_de7f45f3b28b",
       "series_name": "マイあさ！６時台後半ニュース・気象情報／コトバに注目、なるほど経済 ＮＩＳＡ",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
       "id": "WBS-14380617",
@@ -1707,21 +1722,6 @@
         "趣味/教育"
       ],
       "area": "NHK"
-    },
-    {
-      "id": "NBC-14362935",
-      "service": "radiko:NBC",
-      "title": "[NBCラジオ] 洋楽処ＰＯＰＳ倶楽部",
-      "subtitle": "佐藤健一（SATOKEN)",
-      "content": "",
-      "start_time": "2026-12-25T06:45:00+09:00",
-      "end_time": "2026-12-25T07:00:00+09:00",
-      "duration_sec": 900,
-      "series_id": "rdk_84f7f9853538",
-      "series_name": "洋楽処ＰＯＰＳ倶楽部",
-      "episode_name": "",
-      "genre": [],
-      "area": "JP42"
     },
     {
       "id": "JORF-14342334",
@@ -1814,19 +1814,19 @@
       "area": "NHK"
     },
     {
-      "id": "JOLK-14395233",
-      "service": "radiko:JOLK",
-      "title": "[NHK AM（福岡）] 気象情報（九州沖縄）",
+      "id": "JOIK-14395007",
+      "service": "radiko:JOIK",
+      "title": "[NHK AM（札幌）] 気象情報（北海道）",
       "subtitle": "",
       "content": "",
       "start_time": "2026-12-25T06:55:00+09:00",
       "end_time": "2026-12-25T07:00:00+09:00",
       "duration_sec": 300,
-      "series_id": "rdk_ff5df8d2f4e5",
-      "series_name": "気象情報（九州沖縄）",
+      "series_id": "rdk_8d0d6c46c034",
+      "series_name": "気象情報（北海道）",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
       "id": "JOAK-14395158",
@@ -1859,49 +1859,19 @@
       "area": "JP13"
     },
     {
-      "id": "NBC-14362936",
-      "service": "radiko:NBC",
-      "title": "[NBCラジオ] 新・流行音楽堂",
-      "subtitle": "木河淳",
-      "content": "",
-      "start_time": "2026-12-25T07:00:00+09:00",
-      "end_time": "2026-12-25T07:10:00+09:00",
-      "duration_sec": 600,
-      "series_id": "rdk_1d95424edc81",
-      "series_name": "新・流行音楽堂",
-      "episode_name": "",
-      "genre": [],
-      "area": "JP42"
-    },
-    {
-      "id": "FMNAGASAKI-14364069",
-      "service": "radiko:FMNAGASAKI",
-      "title": "[FM長崎] ONE MORNING",
-      "subtitle": "ユージ / 吉田明世",
-      "content": "＜ワンコメのテーマは【わたしのリアルクリスマス2026】\n昨日から今朝にかけてどう過ごしてますか？あなたのリアルなお話を教えてください！＞\n\n＜競馬・武豊騎手にフォーカス！有馬記念で５勝目＆ホープフルSで平地G1完全制覇なるか！＞\n\n【ユージ】と、フリーアナウンサーの【吉田明世】がお届けする「ONE MORNING」。\n今日も「ONE MORNING」で1日をスタートさせましょう！\n「#ワンモ」であなたの声を聞かせてください。\n「ワンコメ・ワンジャッジ」への投票は番組HPもしくは公式Xをご覧ください。\n\n選曲は、【 Best Hits Morning 】と題して、\n朝に心地よい！1日のスタートにピッタリな楽曲をセレクトしていきます。\n朝に聴きたい【 Best Hits Request 】お待ちしています！！！\n\n「ワンコメ・ワンジャッジ」への投票は番組HPもしくは公式Xをご覧ください。「#ワンモ」であなたの声を募集中です！\n★ONE MORNING 公式HPはここをクリック★\n\n[ ＊時間多少前後する場合があります。\nまた内容も一部変更となる場合があります＊ ]\n\n▽07:00〜 【 MORNING HEADLINE 】\nお天気と最新のHEADLINE NEWSをお届け。\nさらに、今朝注目すべきニュースについて専門家の方が解説します。\n\n▽07:10〜 【 リポビタンD TREND NET 】\n金曜日の「トレンドネット」は、「スポーツ」をキーワードにお届け！\n有馬記念で５勝目＆ホープフルSで平地G1完全制覇なるか！\n57歳・武豊騎手にフォーカス！\n競馬ライターの平松さとしさんに伺います。\n\n▽07:20〜 【 ＪＡ共済 presents なるほど！交通安全 】\n交通ルールや道路事情、交通安全に関する\n最新トピックスなどを毎週わかりやすく紹介します。\n今朝のテーマは…「子ども目線で交通安全を考える」\n\n番組Webサイト：https://www.tfm.co.jp/one/\nメッセージフォーム：https://www.tfm.co.jp/one/form/\n\nXハッシュタグは「#ワンモ」\nXアカウントは「@ONEMORNING_1」",
-      "start_time": "2026-12-25T07:00:00+09:00",
-      "end_time": "2026-12-25T07:30:00+09:00",
-      "duration_sec": 1800,
-      "series_id": "rdk_65cfe5129f9c",
-      "series_name": "ONE MORNING",
-      "episode_name": "",
-      "genre": [],
-      "area": "JP42"
-    },
-    {
-      "id": "JOLK-14395234",
-      "service": "radiko:JOLK",
-      "title": "[NHK AM（福岡）] マイあさ！▽ＮＨＫけさのニュース",
+      "id": "JOIK-14395008",
+      "service": "radiko:JOIK",
+      "title": "[NHK AM（札幌）] マイあさ！▽ＮＨＫけさのニュース",
       "subtitle": "",
       "content": "",
       "start_time": "2026-12-25T07:00:00+09:00",
       "end_time": "2026-12-25T07:20:00+09:00",
       "duration_sec": 1200,
-      "series_id": "rdk_cecca2a60372",
+      "series_id": "rdk_c7f7b86eaa33",
       "series_name": "マイあさ！▽ＮＨＫけさのニュース",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
       "id": "JOAK-FM-14395387",
@@ -1916,7 +1886,7 @@
       "series_name": "マイあさ！▽ＮＨＫけさのニュース",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
       "id": "QRR-14363022",
@@ -2163,21 +2133,6 @@
       "area": "JP13"
     },
     {
-      "id": "NBC-14362937",
-      "service": "radiko:NBC",
-      "title": "[NBCラジオ] お早う！ニュースネットワーク",
-      "subtitle": "飯田浩司",
-      "content": "",
-      "start_time": "2026-12-25T07:10:00+09:00",
-      "end_time": "2026-12-25T07:25:00+09:00",
-      "duration_sec": 900,
-      "series_id": "rdk_d074905788fb",
-      "series_name": "お早う！ニュースネットワーク",
-      "episode_name": "",
-      "genre": [],
-      "area": "JP42"
-    },
-    {
       "id": "WBS-14380621",
       "service": "radiko:WBS",
       "title": "[wbs和歌山放送] お早う！ニュースネットワーク",
@@ -2208,19 +2163,19 @@
       "area": "NHK"
     },
     {
-      "id": "JOLK-14395235",
-      "service": "radiko:JOLK",
-      "title": "[NHK AM（福岡）] ニュース・気象情報（九州沖縄）",
+      "id": "JOIK-14395009",
+      "service": "radiko:JOIK",
+      "title": "[NHK AM（札幌）] ニュース・気象情報（北海道）",
       "subtitle": "",
       "content": "",
       "start_time": "2026-12-25T07:20:00+09:00",
       "end_time": "2026-12-25T07:25:00+09:00",
       "duration_sec": 300,
-      "series_id": "rdk_a32373767f4e",
-      "series_name": "ニュース・気象情報（九州沖縄）",
+      "series_id": "rdk_50a72b77ebe2",
+      "series_name": "ニュース・気象情報（北海道）",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
       "id": "JOAK-FM-14395388",
@@ -2235,7 +2190,7 @@
       "series_name": "ニュース・気象情報（関東）",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
       "id": "r1-270-2026122571582",
@@ -2274,21 +2229,6 @@
       "area": "NHK"
     },
     {
-      "id": "NBC-14362938",
-      "service": "radiko:NBC",
-      "title": "[NBCラジオ] 羽田美智子のいってらっしゃい",
-      "subtitle": "羽田美智子",
-      "content": "",
-      "start_time": "2026-12-25T07:25:00+09:00",
-      "end_time": "2026-12-25T07:30:00+09:00",
-      "duration_sec": 300,
-      "series_id": "rdk_de31bc80a2ee",
-      "series_name": "羽田美智子のいってらっしゃい",
-      "episode_name": "",
-      "genre": [],
-      "area": "JP42"
-    },
-    {
       "id": "RN1-14380926",
       "service": "radiko:RN1",
       "title": "[ラジオNIKKEI第1] おすすめラニィちゃん",
@@ -2301,22 +2241,22 @@
       "series_name": "おすすめラニィちゃん",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
-      "id": "JOLK-14415706",
-      "service": "radiko:JOLK",
-      "title": "[NHK AM（福岡）] マイあさ！金曜７時台 けさの“聞きたい”／ここに注目！土屋解説委員／気象情報",
+      "id": "JOIK-14415702",
+      "service": "radiko:JOIK",
+      "title": "[NHK AM（札幌）] マイあさ！金曜７時台 けさの“聞きたい”／ここに注目！土屋解説委員／気象情報",
       "subtitle": "眞下貴(キャスター)/星川幸(キャスター)/渕岡友美(キャスター)/阿部彩(出演)/土屋敏之(解説)",
       "content": "「マイあさ！」金曜７時台 ▽けさの“聞きたい”｜クリスマスの体験をあきらめなくていい冬に ▽ここに注目！｜土屋敏之（解説委員） ▽気象情報 ◆ＷＥＢ配信実施\n\n「マイあさ！」金曜７時台 ▽けさの“聞きたい”｜クリスマスの体験をあきらめなくていい冬に／阿部彩（東京都立大学人文社会学部 教授） ▽ここに注目！｜土屋敏之（解説委員） ▽気象情報 ◆ＷＥＢ配信実施 ▼キャスター 眞下貴・星川幸 ▼気象情報 渕岡友美",
       "start_time": "2026-12-25T07:25:00+09:00",
       "end_time": "2026-12-25T07:50:00+09:00",
       "duration_sec": 1500,
-      "series_id": "rdk_49afb02c2cff",
+      "series_id": "rdk_90043081c98f",
       "series_name": "マイあさ！金曜７時台 けさの“聞きたい”／ここに注目！土屋解説委員／気象情報",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
       "id": "WBS-14380622",
@@ -2334,21 +2274,6 @@
       "area": "JP27"
     },
     {
-      "id": "NBC-14362939",
-      "service": "radiko:NBC",
-      "title": "[NBCラジオ] お悩みカイホウショッピング",
-      "subtitle": "",
-      "content": "",
-      "start_time": "2026-12-25T07:30:00+09:00",
-      "end_time": "2026-12-25T07:45:00+09:00",
-      "duration_sec": 900,
-      "series_id": "rdk_99ccafe220de",
-      "series_name": "お悩みカイホウショッピング",
-      "episode_name": "",
-      "genre": [],
-      "area": "JP42"
-    },
-    {
       "id": "RN1-14380927",
       "service": "radiko:RN1",
       "title": "[ラジオNIKKEI第1] まことの救い",
@@ -2361,22 +2286,22 @@
       "series_name": "まことの救い",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
-      "id": "FMNAGASAKI-14364070",
-      "service": "radiko:FMNAGASAKI",
-      "title": "[FM長崎] Sunrise Station",
-      "subtitle": "甲斐田貴之 / 芳野裕美",
-      "content": "FM長崎の朝はサンライズステーション！\n\n月曜、火曜の新パーソナリティに「地球市民フェス」の総合プロデュースなどを手掛けた平和と音楽を愛する長崎生まれ・長崎育ちの林田光弘を迎えます。\nNEWサンライズステーション、ご期待ください！\n\n▽07:40〜 【 トラフィックインフォメーション 】\n道路交通情報\n\n▽07:46〜 【 ホロスコープ 】\n今日の星座占い\n\n▽07:50〜 【 今日は何の日 】\n今日は何の日\n\n番組Webサイト：http://www.fmnagasaki.co.jp/program/sunrisestation/\nメッセージフォーム：https://www.fmnagasaki.co.jp/request/\n\nXアカウントは「@Sunrise_FMN」",
+      "id": "AIR-G-14363800",
+      "service": "radiko:AIR-G",
+      "title": "[AIR-G'（FM北海道）] Morning Gathering",
+      "subtitle": "",
+      "content": "NEWS、天気予報、道路交通情報などなど朝にマストな情報を中心にお届けします。\n\n番組Webサイト：http://www.air-g.co.jp/mg/\n\nXハッシュタグは「#ぎゃざりんぐ」\nXアカウントは「@AIRG_FM」",
       "start_time": "2026-12-25T07:30:00+09:00",
       "end_time": "2026-12-25T08:00:00+09:00",
       "duration_sec": 1800,
-      "series_id": "rdk_21bfcb14c9bf",
-      "series_name": "Sunrise Station",
+      "series_id": "rdk_0600e2d65808",
+      "series_name": "Morning Gathering",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
       "id": "INT-14363519",
@@ -2436,7 +2361,7 @@
       "series_name": "人事リーダーの羅針盤",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
       "id": "WBS-14380624",
@@ -2452,21 +2377,6 @@
       "episode_name": "",
       "genre": [],
       "area": "JP27"
-    },
-    {
-      "id": "NBC-14362940",
-      "service": "radiko:NBC",
-      "title": "[NBCラジオ] ＮＢＣミューズハーツＮＥＯ",
-      "subtitle": "",
-      "content": "",
-      "start_time": "2026-12-25T07:45:00+09:00",
-      "end_time": "2026-12-25T07:50:00+09:00",
-      "duration_sec": 300,
-      "series_id": "rdk_a743d99a975e",
-      "series_name": "ＮＢＣミューズハーツＮＥＯ",
-      "episode_name": "",
-      "genre": [],
-      "area": "JP42"
     },
     {
       "id": "FMO-14362168",
@@ -2514,34 +2424,19 @@
       "area": "NHK"
     },
     {
-      "id": "NBC-14362941",
-      "service": "radiko:NBC",
-      "title": "[NBCラジオ] 武田鉄矢・今朝の三枚おろし",
-      "subtitle": "武田鉄矢",
+      "id": "JOIK-14395011",
+      "service": "radiko:JOIK",
+      "title": "[NHK AM（札幌）] ニュース・交通情報・気象情報（北海道）",
+      "subtitle": "",
       "content": "",
       "start_time": "2026-12-25T07:50:00+09:00",
       "end_time": "2026-12-25T08:00:00+09:00",
       "duration_sec": 600,
-      "series_id": "rdk_34559b67eeeb",
-      "series_name": "武田鉄矢・今朝の三枚おろし",
+      "series_id": "rdk_eea7745d4788",
+      "series_name": "ニュース・交通情報・気象情報（北海道）",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
-    },
-    {
-      "id": "JOLK-14395237",
-      "service": "radiko:JOLK",
-      "title": "[NHK AM（福岡）] 気象情報・おしらせ（九州沖縄）",
-      "subtitle": "",
-      "content": "",
-      "start_time": "2026-12-25T07:50:00+09:00",
-      "end_time": "2026-12-25T07:58:00+09:00",
-      "duration_sec": 480,
-      "series_id": "rdk_94b526cd0b9b",
-      "series_name": "気象情報・おしらせ（九州沖縄）",
-      "episode_name": "",
-      "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
       "id": "JOAK-14395162",
@@ -2616,7 +2511,7 @@
       "series_name": "光とともに",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
       "id": "WBS-14380627",
@@ -2634,21 +2529,6 @@
       "area": "JP27"
     },
     {
-      "id": "JOLK-14395238",
-      "service": "radiko:JOLK",
-      "title": "[NHK AM（福岡）] 交通情報（福岡・佐賀）",
-      "subtitle": "",
-      "content": "",
-      "start_time": "2026-12-25T07:58:00+09:00",
-      "end_time": "2026-12-25T08:00:00+09:00",
-      "duration_sec": 120,
-      "series_id": "rdk_34c40de6d3d9",
-      "series_name": "交通情報（福岡・佐賀）",
-      "episode_name": "",
-      "genre": [],
-      "area": "JP42"
-    },
-    {
       "id": "JOAK-14395163",
       "service": "radiko:JOAK",
       "title": "[NHK AM（東京）] 朝の音楽",
@@ -2664,19 +2544,34 @@
       "area": "JP13"
     },
     {
-      "id": "NBC-14362942",
-      "service": "radiko:NBC",
-      "title": "[NBCラジオ] 日本全国８時です",
-      "subtitle": "森本毅郎／遠藤泰子",
-      "content": "",
+      "id": "HBC-14309807",
+      "service": "radiko:HBC",
+      "title": "[ＨＢＣラジオ] 日本全国8時です",
+      "subtitle": "",
+      "content": "＼HBCラジオ公式X／\n@HBC_radio1287のページ\n\nXハッシュタグは「#hbcradio」\n\nXアカウントは「@HBC_radio1287」",
       "start_time": "2026-12-25T08:00:00+09:00",
       "end_time": "2026-12-25T08:15:00+09:00",
       "duration_sec": 900,
-      "series_id": "rdk_5cf158a82215",
-      "series_name": "日本全国８時です",
+      "series_id": "rdk_797f5c32894f",
+      "series_name": "日本全国8時です",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
+    },
+    {
+      "id": "STV-14363737",
+      "service": "radiko:STV",
+      "title": "[ＳＴＶラジオ] リクエストプラザ チャリティ・ミュージックソン スペシャル",
+      "subtitle": "村上陽子 吉川のりお",
+      "content": "メール：rikupura@stv.jp\nXハッシュタグ：#stvradio\nXアカウント：@stvradio",
+      "start_time": "2026-12-25T08:00:00+09:00",
+      "end_time": "2026-12-25T10:00:00+09:00",
+      "duration_sec": 7200,
+      "series_id": "rdk_2dcfb5dc9116",
+      "series_name": "リクエストプラザ チャリティ・ミュージックソン スペシャル",
+      "episode_name": "",
+      "genre": [],
+      "area": "JP1"
     },
     {
       "id": "RN1-14380930",
@@ -2691,7 +2586,7 @@
       "series_name": "日経電子版NEWS",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
       "id": "RN2-14405613",
@@ -2706,37 +2601,37 @@
       "series_name": "農のミライ",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
-      "id": "FMNAGASAKI-14364071",
-      "service": "radiko:FMNAGASAKI",
-      "title": "[FM長崎] Sunrise Station",
-      "subtitle": "甲斐田貴之 / 芳野裕美",
-      "content": "FM長崎の朝はサンライズステーション！\n\n月曜、火曜の新パーソナリティに「地球市民フェス」の総合プロデュースなどを手掛けた平和と音楽を愛する長崎生まれ・長崎育ちの林田光弘を迎えます。\nNEWサンライズステーション、ご期待ください！\n\n▽08:01〜 【 イエローハット TODAY'S KEY NUMBER 】\nこの数字を知っておけば、会議や朝礼で話せる！\n今日のニュースを象徴するたった一つの数字を紹介します。\n\n▽08:09〜 【 今日のスポーツ 】\n今日、注目のスポーツを60秒でまるっとチェックします。今朝チェックするのは…？\n\n▽08:10〜 【 NEW TREND ONE 】\n今、注目されているアイテム・企業・人物などにフォーカス！\n\n▽08:20〜 【 トラフィックインフォメーション 】\n道路交通情報\n\n番組Webサイト：http://www.fmnagasaki.co.jp/program/sunrisestation/\nメッセージフォーム：https://www.fmnagasaki.co.jp/request/\n\nXアカウントは「@Sunrise_FMN」",
+      "id": "AIR-G-14363801",
+      "service": "radiko:AIR-G",
+      "title": "[AIR-G'（FM北海道）] ONE MORNING",
+      "subtitle": "ユージ / 吉田明世",
+      "content": "＜ワンコメのテーマは【わたしのリアルクリスマス2026】\n昨日から今朝にかけてどう過ごしてますか？あなたのリアルなお話を教えてください！＞\n\n＜競馬・武豊騎手にフォーカス！有馬記念で５勝目＆ホープフルSで平地G1完全制覇なるか！＞\n\n【ユージ】と、フリーアナウンサーの【吉田明世】がお届けする「ONE MORNING」。\n今日も「ONE MORNING」で1日をスタートさせましょう！\n「#ワンモ」であなたの声を聞かせてください。\n「ワンコメ・ワンジャッジ」への投票は番組HPもしくは公式Xをご覧ください。\n\n選曲は、【 Best Hits Morning 】と題して、\n朝に心地よい！1日のスタートにピッタリな楽曲をセレクトしていきます。\n朝に聴きたい【 Best Hits Request 】お待ちしています！！！\n\n「ワンコメ・ワンジャッジ」への投票は番組HPもしくは公式Xをご覧ください。「#ワンモ」であなたの声を募集中です！\n★ONE MORNING 公式HPはここをクリック★\n\n[ ＊時間多少前後する場合があります。\nまた内容も一部変更となる場合があります＊ ]\n\n▽08:09〜 【 今日のスポーツ 】\n今日のスポーツをONE MORNING視点でピックアップします。\n\n▽08:10〜 【 NEW TREND ONE 】\n今、新しい生活の中で注目されている\nアイテム・企業・人物などにフォーカスします！\n\n番組Webサイト：https://www.tfm.co.jp/one/\nメッセージフォーム：https://www.tfm.co.jp/one/form/\n\nXハッシュタグは「#ワンモ」\nXアカウントは「@ONEMORNING_1」",
       "start_time": "2026-12-25T08:00:00+09:00",
-      "end_time": "2026-12-25T09:00:00+09:00",
-      "duration_sec": 3600,
-      "series_id": "rdk_21bfcb14c9bf",
-      "series_name": "Sunrise Station",
+      "end_time": "2026-12-25T08:20:00+09:00",
+      "duration_sec": 1200,
+      "series_id": "rdk_f6f46344a716",
+      "series_name": "ONE MORNING",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
-      "id": "JOLK-14395239",
-      "service": "radiko:JOLK",
-      "title": "[NHK AM（福岡）] マイあさ！ 金曜８時台 ニュース／感染症最新情報／気象情報",
+      "id": "JOIK-14395012",
+      "service": "radiko:JOIK",
+      "title": "[NHK AM（札幌）] マイあさ！ 金曜８時台 ニュース／感染症最新情報／気象情報",
       "subtitle": "眞下貴(キャスター)/星川幸(キャスター)/三橋大樹(アナウンサー)/渕岡友美(アナウンサー)/濱田篤郎(出演)",
       "content": "「マイあさ！」金曜８時台 ▽ニュース ▽感染症最新情報 ▽気象情報 ◆ＷＥＢ配信実施\n\n「マイあさ！」金曜８時台 ▽ニュース ▽感染症最新情報／濱田篤郎（東京医科大学病院 渡航者医療センター 客員教授） ▽気象情報 ◆ＷＥＢ配信実施 ▼キャスター 眞下貴・星川幸 ▼気象情報 渕岡友美",
       "start_time": "2026-12-25T08:00:00+09:00",
       "end_time": "2026-12-25T08:15:00+09:00",
       "duration_sec": 900,
-      "series_id": "rdk_a0b02b112407",
+      "series_id": "rdk_c8600c38df0c",
       "series_name": "マイあさ！ 金曜８時台 ニュース／感染症最新情報／気象情報",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
       "id": "QRR-14363023",
@@ -2995,7 +2890,7 @@
       "series_name": "おはようマーケット",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
       "id": "r1-270-2026122571588",
@@ -3017,34 +2912,34 @@
       "area": "NHK"
     },
     {
-      "id": "NBC-14362943",
-      "service": "radiko:NBC",
-      "title": "[NBCラジオ] あさかラ",
-      "subtitle": "德丸英器／青木理奈",
-      "content": "",
+      "id": "HBC-14309808",
+      "service": "radiko:HBC",
+      "title": "[ＨＢＣラジオ] 気分上昇ワイド ナルミッツ！！！",
+      "subtitle": "本間吏成 / 田村美香",
+      "content": "楽しくナル！×タメにナル！⇒元気にナル！\n\n放送10周年を迎えるナルミッツ！！！は、2026年4月から放送時間が8:15～に拡大！\n\n月～金パーソナリティには、稚内市出身のHBCアナウンサー・本間吏成が新加入！\n森結有花、田村美香とともに、新体制でお送りします。\n\nこれまで以上に「楽しくなる×ためになる→元気になる」放送にナル！！！はず！！！\n\n📠FAX : 011-232-1287\n📩メール : naru@hbc.co.jp\n\n番組ホームページはこちら\n\n＼番組公式Xはコチラ／\n@naru_hbcのページ\n\nXハッシュタグは「#naru_hbc」・「#hbcradio」\nXアカウントは「@naru_hbc」・「@HBC_radio1287」",
       "start_time": "2026-12-25T08:15:00+09:00",
       "end_time": "2026-12-25T10:00:00+09:00",
       "duration_sec": 6300,
-      "series_id": "rdk_d971ad7360c4",
-      "series_name": "あさかラ",
+      "series_id": "rdk_926bc6a78189",
+      "series_name": "気分上昇ワイド ナルミッツ！！！",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
-      "id": "JOLK-14395240",
-      "service": "radiko:JOLK",
-      "title": "[NHK AM（福岡）] まいにち朗読「ラジオも秀吉！新書太閤記」 第１９５回",
+      "id": "JOIK-14395013",
+      "service": "radiko:JOIK",
+      "title": "[NHK AM（札幌）] まいにち朗読「ラジオも秀吉！新書太閤記」 第１９５回",
       "subtitle": "梅原裕一郎(朗読)/まつだ志緒理(朗読)/礒野佑子(語り)",
       "content": "【朗読】梅原裕一郎，まつだ志緒理，【語り】礒野佑子\n\n久しぶりに姫路に帰還した秀吉。老母や寧子と穏やかな時間を過ごした後、一族の三好武蔵守に民との向き合い方について語る。",
       "start_time": "2026-12-25T08:15:00+09:00",
       "end_time": "2026-12-25T08:30:00+09:00",
       "duration_sec": 900,
-      "series_id": "rdk_7de7d4a94ee7",
+      "series_id": "rdk_d678e1aa1557",
       "series_name": "まいにち朗読「ラジオも秀吉！新書太閤記」",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
       "id": "WBS-14399567",
@@ -3060,6 +2955,21 @@
       "episode_name": "",
       "genre": [],
       "area": "JP27"
+    },
+    {
+      "id": "AIR-G-14363802",
+      "service": "radiko:AIR-G",
+      "title": "[AIR-G'（FM北海道）] Morning Gathering",
+      "subtitle": "",
+      "content": "NEWS、天気予報、道路交通情報などなど朝にマストな情報を中心にお届けします。\n\n番組Webサイト：http://www.air-g.co.jp/mg/\n\nXハッシュタグは「#ぎゃざりんぐ」\nXアカウントは「@AIRG_FM」",
+      "start_time": "2026-12-25T08:20:00+09:00",
+      "end_time": "2026-12-25T09:00:00+09:00",
+      "duration_sec": 2400,
+      "series_id": "rdk_0600e2d65808",
+      "series_name": "Morning Gathering",
+      "episode_name": "",
+      "genre": [],
+      "area": "JP1"
     },
     {
       "id": "FMO-14362172",
@@ -3108,22 +3018,22 @@
       "series_name": "RaNi Music♪ Start",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
-      "id": "JOLK-14395241",
-      "service": "radiko:JOLK",
-      "title": "[NHK AM（福岡）] ラジオ体操",
+      "id": "JOIK-14395014",
+      "service": "radiko:JOIK",
+      "title": "[NHK AM（札幌）] ラジオ体操",
       "subtitle": "岡本美佳(出演)/幅しげみ(出演)",
       "content": "【指導】岡本美佳【ピアノ】幅しげみ\n\nおなじみの「ラジオ体操の歌」に続いて、「ラジオ体操第１」「ラジオ体操第２」をお送りします。",
       "start_time": "2026-12-25T08:30:00+09:00",
       "end_time": "2026-12-25T08:40:00+09:00",
       "duration_sec": 600,
-      "series_id": "rdk_2ec31ac65ee4",
+      "series_id": "rdk_6ad4ad0a333b",
       "series_name": "ラジオ体操",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
       "id": "TBS-14380515",
@@ -3158,19 +3068,19 @@
       "area": "NHK"
     },
     {
-      "id": "JOLK-14395242",
-      "service": "radiko:JOLK",
-      "title": "[NHK AM（福岡）] ふんわり 金曜ＭＣは人工知能研究者・黒川伊保子さんです！ ８時台",
+      "id": "JOIK-14395015",
+      "service": "radiko:JOIK",
+      "title": "[NHK AM（札幌）] ふんわり 金曜ＭＣは人工知能研究者・黒川伊保子さんです！ ８時台",
       "subtitle": "黒川伊保子(司会)/稲垣秀人(アナウンサー)",
       "content": "「ふんわり」金曜日は、人工知能研究者の黒川伊保子さんと、稲垣秀人アナウンサーのコンビでお送りします。\n\n人工知能研究者・黒川伊保子さんと一緒に、脳と心をリフレッシュさせさせましょう。今年、最後の「ふんわり」！ きょうは９時台、１０時台の２時間にわたって「年末総決算！いほこのモヤモヤ相談室２時間ＳＰ」をお送りします。今年のお悩みは今年のうちに！ みなさんのモヤモヤは番組ＨＰ「金曜日」の投稿フォームからお送りください。お待ちしています。",
       "start_time": "2026-12-25T08:40:00+09:00",
       "end_time": "2026-12-25T08:55:00+09:00",
       "duration_sec": 900,
-      "series_id": "rdk_b5e93ebb78f7",
+      "series_id": "rdk_1dd908fbb72b",
       "series_name": "ふんわり 金曜ＭＣは人工知能研究者・黒川伊保子さんです！ ８時台",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
       "id": "JORF-14342338",
@@ -3218,19 +3128,19 @@
       "area": "NHK"
     },
     {
-      "id": "JOLK-14395243",
-      "service": "radiko:JOLK",
-      "title": "[NHK AM（福岡）] 全国気象情報・全国交通情報",
+      "id": "JOIK-14395016",
+      "service": "radiko:JOIK",
+      "title": "[NHK AM（札幌）] 全国気象情報・全国交通情報",
       "subtitle": "",
       "content": "",
       "start_time": "2026-12-25T08:55:00+09:00",
       "end_time": "2026-12-25T09:00:00+09:00",
       "duration_sec": 300,
-      "series_id": "rdk_94fc52e4c162",
+      "series_id": "rdk_78718663cb7d",
       "series_name": "全国気象情報・全国交通情報",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
       "id": "INT-14363521",
@@ -3305,7 +3215,7 @@
       "series_name": "マーケットプレス",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
       "id": "RN2-14380916",
@@ -3320,22 +3230,37 @@
       "series_name": "RaNi Music♪ Morning",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
-      "id": "FMNAGASAKI-14364072",
-      "service": "radiko:FMNAGASAKI",
-      "title": "[FM長崎] Sunrise Station",
-      "subtitle": "甲斐田貴之 / 芳野裕美",
-      "content": "FM長崎の朝はサンライズステーション！\n\n月曜、火曜の新パーソナリティに「地球市民フェス」の総合プロデュースなどを手掛けた平和と音楽を愛する長崎生まれ・長崎育ちの林田光弘を迎えます。\nNEWサンライズステーション、ご期待ください！\n\n▽09:00〜 【 デイリーウェザー 】\n今日の天気\n\n▽09:05〜 【 セイフティドライブインフォメーション 】\nセイフティドライブインフォメーション\n\n番組Webサイト：http://www.fmnagasaki.co.jp/program/sunrisestation/\nメッセージフォーム：https://www.fmnagasaki.co.jp/request/\n\nXアカウントは「@Sunrise_FMN」",
+      "id": "AIR-G-14363803",
+      "service": "radiko:AIR-G",
+      "title": "[AIR-G'（FM北海道）] 北川久仁子 ふふふ",
+      "subtitle": "北川久仁子",
+      "content": "オトナの『楽しい！』がいっぱいの、ライフスタイルエンターテイメント！\nちょっと先の未来から、もっと先の未来まで、「ふふふ」と笑って気持ちよく暮らすために。\n北川久仁子がアレやコレや、ポジティブに賑やかに発信します。\n金曜は北川久仁子と笑い合おう～！\n\n▽09:50〜 【 しゅふのお仕事応援プロジェクト 】\n主婦の働く、働きたい、復帰したい を応援！\n社会復帰をした主婦の皆さん、不安や お悩みはありませんか？\nしゅふきたアドバイザーに聞いてその不安を解消しましょう。\n\n▽10:20〜 【 どっか行こっか？ 】\n第１週は札幌コンサートホールKitaraの公演情報や楽曲を、Kitaraスタッフの方と一緒にご紹介。\nほかの週は全国各地の面白い展覧会を紹介しますよ～！\n\n▽10:37〜 【 第1・3・5週 Akiko先生のふふふなお話 】\n女性のための、むねとおしりの専門医院・札幌フィメールクリニック 院長 矢嶋彰子先生に\n健康に「ふふふ♪」と暮らせるために気をつけること、カラダのこと、あれこれお聞きします。\n\n番組Webサイト：https://www.air-g.co.jp/fff/",
       "start_time": "2026-12-25T09:00:00+09:00",
-      "end_time": "2026-12-25T10:00:00+09:00",
-      "duration_sec": 3600,
-      "series_id": "rdk_21bfcb14c9bf",
-      "series_name": "Sunrise Station",
+      "end_time": "2026-12-25T11:00:00+09:00",
+      "duration_sec": 7200,
+      "series_id": "rdk_9b599e0c9fe0",
+      "series_name": "北川久仁子 ふふふ",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
+    },
+    {
+      "id": "NORTHWAVE-14363263",
+      "service": "radiko:NORTHWAVE",
+      "title": "[FM NORTH WAVE] Move on up! （#ノースムーブ） (1)",
+      "subtitle": "増田佳織",
+      "content": "10:00 - 10:10\n「 MOVE ON WORLD 」\n北海道から日本、そして、世界へバージョンアップ。\n日本にとどまらず、世界の長い歴史の中で培われた、日々の暮らしの中に取り入れやすいエッセンスをご紹介。\n放送したエピソードはPodcastで何度でもお楽しみいただけます。\n\n▼Podcastはこちら！\nhttps://radiko.jp/podcast/channels/7069f286-21f0-470b-ae63-9bd854f897cb\n10:35 - 10:45\n「 WEEKEND FLOWER 」\n見る人の心を和ませてくれる花。いつもの暮らしに花をプラスして、彩り豊かな日常を過ごしませんか？もっと花を身近に感じてもらえるような花の魅力をご紹介。\n提供: 札幌花市場 Brindea (https://www.brindea.co.jp/)\n11:00 - 11:10\n「 BRUSH UP INNER BEAUTY 」\n体の中からキレイに！をコンセプトに、増田佳織が気になるグルメ、健康、美容、オーガニックなど様々な情報を発信！女性だけでなく男性にも役立つヘルシーな情報もお届けします！\n提供：ナチュラルアイランド（https://island.natural-s.jp/）\n12:15 - 12:25\n「 GROOVE SAPPORO SMILE 」\n※第２・４週のみ\n提供：札幌市\n\ntwitterハッシュタグは「#ノースムーブ」\ntwitterアカウントは「@moveonup825」",
+      "start_time": "2026-12-25T09:00:00+09:00",
+      "end_time": "2026-12-25T12:00:00+09:00",
+      "duration_sec": 10800,
+      "series_id": "rdk_9cc09082c3ab",
+      "series_name": "Move on up! （#ノースムーブ）",
+      "episode_name": "",
+      "genre": [],
+      "area": "JP1"
     },
     {
       "id": "OC2-14305194",
@@ -3350,22 +3275,22 @@
       "series_name": "“集中音”～RELAX～",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
-      "id": "JOLK-14395244",
-      "service": "radiko:JOLK",
-      "title": "[NHK AM（福岡）] ニュース",
+      "id": "JOIK-14395017",
+      "service": "radiko:JOIK",
+      "title": "[NHK AM（札幌）] ニュース",
       "subtitle": "",
       "content": "",
       "start_time": "2026-12-25T09:00:00+09:00",
       "end_time": "2026-12-25T09:05:00+09:00",
       "duration_sec": 300,
-      "series_id": "rdk_85c48eed5c83",
+      "series_id": "rdk_8f3ca83efc88",
       "series_name": "ニュース",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
       "id": "QRR-14363024",
@@ -3657,19 +3582,19 @@
       "area": "NHK"
     },
     {
-      "id": "JOLK-14395245",
-      "service": "radiko:JOLK",
-      "title": "[NHK AM（福岡）] ふんわり「年末総決算！いほこのモヤモヤ相談室２時間ＳＰ」 ９時台",
+      "id": "JOIK-14395018",
+      "service": "radiko:JOIK",
+      "title": "[NHK AM（札幌）] ふんわり「年末総決算！いほこのモヤモヤ相談室２時間ＳＰ」 ９時台",
       "subtitle": "黒川伊保子(司会)/稲垣秀人(アナウンサー)",
       "content": "今年、最後の「ふんわり」。きょうは９時台、１０時台、２時間にわたって「年末総決算！いほこのモヤモヤ相談室２時間ＳＰ」をお送りします。\n\n今年のモヤモヤは今年のうちに！ 家族や友人との人間関係、職場でのお悩み、誰にも言えずに抱えている不満や、どうしても納得できない出来事など、今年中にスッキリさせたいモヤモヤを大募集！ 伊保子さんと一緒に、心の大掃除をしませんか？ 皆さんからのお悩みをお待ちしています。メールは番組ＨＰ「金曜日」の投稿フォームからお送りください。",
       "start_time": "2026-12-25T09:05:00+09:00",
       "end_time": "2026-12-25T09:55:00+09:00",
       "duration_sec": 3000,
-      "series_id": "rdk_6a33be514859",
+      "series_id": "rdk_548874408abd",
       "series_name": "ふんわり「年末総決算！いほこのモヤモヤ相談室２時間ＳＰ」 ９時台",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
       "id": "r3-270-2026122571700",
@@ -3701,7 +3626,7 @@
       "series_name": "チャージタイム“BUDDiiS”",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
       "id": "CRK-14356205",
@@ -3749,19 +3674,19 @@
       "area": "NHK"
     },
     {
-      "id": "JOLK-14395246",
-      "service": "radiko:JOLK",
-      "title": "[NHK AM（福岡）] 気象情報・おしらせ",
+      "id": "JOIK-14395019",
+      "service": "radiko:JOIK",
+      "title": "[NHK AM（札幌）] 交通事故防止キャンペーン（北海道） 飲酒運転の根絶",
       "subtitle": "",
       "content": "",
       "start_time": "2026-12-25T09:55:00+09:00",
-      "end_time": "2026-12-25T10:00:00+09:00",
-      "duration_sec": 300,
-      "series_id": "rdk_85f22fbe281a",
-      "series_name": "気象情報・おしらせ",
+      "end_time": "2026-12-25T09:56:00+09:00",
+      "duration_sec": 60,
+      "series_id": "rdk_164a9f1b153b",
+      "series_name": "交通事故防止キャンペーン（北海道） 飲酒運転の根絶",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
       "id": "JOAK-14395171",
@@ -3779,34 +3704,49 @@
       "area": "JP13"
     },
     {
-      "id": "NBC-14362944",
-      "service": "radiko:NBC",
-      "title": "[NBCラジオ] あさかラ",
-      "subtitle": "德丸英器／青木理奈",
+      "id": "JOIK-14395020",
+      "service": "radiko:JOIK",
+      "title": "[NHK AM（札幌）] 交通情報・気象情報（北海道）",
+      "subtitle": "",
       "content": "",
-      "start_time": "2026-12-25T10:00:00+09:00",
-      "end_time": "2026-12-25T11:50:00+09:00",
-      "duration_sec": 6600,
-      "series_id": "rdk_d971ad7360c4",
-      "series_name": "あさかラ",
+      "start_time": "2026-12-25T09:56:00+09:00",
+      "end_time": "2026-12-25T10:00:00+09:00",
+      "duration_sec": 240,
+      "series_id": "rdk_1d1a58741a01",
+      "series_name": "交通情報・気象情報（北海道）",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
-      "id": "FMNAGASAKI-14364073",
-      "service": "radiko:FMNAGASAKI",
-      "title": "[FM長崎] OH! HAPPY MORNING",
-      "subtitle": "蒲田健 / 高橋茉奈",
-      "content": "金曜ハピモニメールテーマは「ヒエヒエクリスマス ≪寒かったクリスマスの思い出≫」\n\n9時40分からは「OH! HAPPY TALK」冷蔵庫マンさん\n\n10時30分からは「推忍！蒲田塾！」\n\n▽10:20〜 【 ジャパネットたかたラジオショッピング 】\nラジオショッピング\n\n番組Webサイト：https://jfn-pods.com/program/27266\nメッセージフォーム：https://form.jfn.co.jp/happy/message\n\nXハッシュタグは「#ハピモニ」\nXアカウントは「@hapimoni」",
+      "id": "HBC-14309809",
+      "service": "radiko:HBC",
+      "title": "[ＨＢＣラジオ] 気分上昇ワイド ナルミッツ！！！",
+      "subtitle": "本間吏成/ 田村美香",
+      "content": "楽しくナル！×タメにナル！⇒元気にナル！\n\n放送10周年を迎えるナルミッツ！！！は、2026年4月から放送時間が8:15～に拡大！\n\n月～金パーソナリティには、稚内市出身のHBCアナウンサー・本間吏成が新加入！\n森結有花、田村美香とともに、新体制でお送りします。\n\nこれまで以上に「楽しくなる×ためになる→元気になる」放送にナル！！！はず！！！\n\n📠FAX : 011-232-1287\n📩メール : naru@hbc.co.jp\n\n番組ホームページはこちら\n\n＼番組公式Xはコチラ／\n@naru_hbcのページ\n\nXハッシュタグは「#naru_hbc」・「#hbcradio」\nXアカウントは「@naru_hbc」・「@HBC_radio1287」",
       "start_time": "2026-12-25T10:00:00+09:00",
-      "end_time": "2026-12-25T10:54:00+09:00",
-      "duration_sec": 3240,
-      "series_id": "rdk_1cef01f2db63",
-      "series_name": "OH! HAPPY MORNING",
+      "end_time": "2026-12-25T12:00:00+09:00",
+      "duration_sec": 7200,
+      "series_id": "rdk_926bc6a78189",
+      "series_name": "気分上昇ワイド ナルミッツ！！！",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
+    },
+    {
+      "id": "STV-14363738",
+      "service": "radiko:STV",
+      "title": "[ＳＴＶラジオ] 吉川のりおのオッケーテイク！ チャリティ・ミュージックソン スペシャル",
+      "subtitle": "吉川のりお 内崎帆乃香 中継：ひろし（しろっぷ） 36号線",
+      "content": "メール：ok@stv.jp\nXハッシュタグ：#stvradio\nXアカウント：@stvradio",
+      "start_time": "2026-12-25T10:00:00+09:00",
+      "end_time": "2026-12-25T12:30:00+09:00",
+      "duration_sec": 9000,
+      "series_id": "rdk_7575c1dacb84",
+      "series_name": "吉川のりおのオッケーテイク！ チャリティ・ミュージックソン スペシャル",
+      "episode_name": "",
+      "genre": [],
+      "area": "JP1"
     },
     {
       "id": "OC2-14305196",
@@ -3821,22 +3761,22 @@
       "series_name": "“集中音”～ACTIVE～",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
-      "id": "JOLK-14395247",
-      "service": "radiko:JOLK",
-      "title": "[NHK AM（福岡）] ニュース",
+      "id": "JOIK-14395021",
+      "service": "radiko:JOIK",
+      "title": "[NHK AM（札幌）] ニュース",
       "subtitle": "",
       "content": "",
       "start_time": "2026-12-25T10:00:00+09:00",
       "end_time": "2026-12-25T10:05:00+09:00",
       "duration_sec": 300,
-      "series_id": "rdk_85c48eed5c83",
+      "series_id": "rdk_8f3ca83efc88",
       "series_name": "ニュース",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
       "id": "TBS-14380516",
@@ -4100,19 +4040,19 @@
       "area": "NHK"
     },
     {
-      "id": "JOLK-14395248",
-      "service": "radiko:JOLK",
-      "title": "[NHK AM（福岡）] ふんわり「年末総決算！いほこのモヤモヤ相談室２時間ＳＰ」１０時台",
+      "id": "JOIK-14395022",
+      "service": "radiko:JOIK",
+      "title": "[NHK AM（札幌）] ふんわり「年末総決算！いほこのモヤモヤ相談室２時間ＳＰ」１０時台",
       "subtitle": "黒川伊保子(司会)/稲垣秀人(アナウンサー)",
       "content": "今年、最後の「ふんわり」。きょうは９時台、１０時台、２時間にわたって「年末総決算！いほこのモヤモヤ相談室２時間ＳＰ」をお送りします。\n\n今年のモヤモヤは今年のうちに！ 家族や友人との人間関係、職場でのお悩み、誰にも言えずに抱えている不満や、どうしても納得できない出来事など、今年中にスッキリさせたいモヤモヤを大募集！ 伊保子さんと一緒に、心の大掃除をしませんか？ 皆さんからのお悩みをお待ちしています。メールは番組ＨＰ「金曜日」の投稿フォームからお送りください。",
       "start_time": "2026-12-25T10:05:00+09:00",
       "end_time": "2026-12-25T10:55:00+09:00",
       "duration_sec": 3000,
-      "series_id": "rdk_5fa780f3d98d",
+      "series_id": "rdk_809aa57ce87e",
       "series_name": "ふんわり「年末総決算！いほこのモヤモヤ相談室２時間ＳＰ」１０時台",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
       "id": "r3-270-2026122571702",
@@ -4209,22 +4149,7 @@
       "series_name": "チャージタイム“セシリアももこ”",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
-    },
-    {
-      "id": "FMNAGASAKI-14364074",
-      "service": "radiko:FMNAGASAKI",
-      "title": "[FM長崎] 快適生活ラジオショッピング",
-      "subtitle": "",
-      "content": "快適生活ラジオショッピング\n\n電話：0120-40-1475",
-      "start_time": "2026-12-25T10:54:00+09:00",
-      "end_time": "2026-12-25T11:00:00+09:00",
-      "duration_sec": 360,
-      "series_id": "rdk_d8f4670e2d02",
-      "series_name": "快適生活ラジオショッピング",
-      "episode_name": "",
-      "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
       "id": "r1-270-2026122580289",
@@ -4242,19 +4167,19 @@
       "area": "NHK"
     },
     {
-      "id": "JOLK-14395249",
-      "service": "radiko:JOLK",
-      "title": "[NHK AM（福岡）] みんなのうた「Ｋ２」／「願いの風と珊瑚礁」",
+      "id": "JOIK-14395023",
+      "service": "radiko:JOIK",
+      "title": "[NHK AM（札幌）] ニュース・気象情報（北海道）",
       "subtitle": "",
-      "content": "「Ｋ２」うた：水曜日のカンパネラ／「願いの風と珊瑚礁」うた：高橋 優\n\n「Ｋ２」うた：水曜日のカンパネラ。誰もが知るエベレストの陰でひっそりそびえる“世界第２位の山Ｋ２”の悲哀と誇りをユーモラスに歌う。／「願いの風と珊瑚礁」うた：高橋優。前向きなメッセージを歌い続けてきた高橋が、「願い」に思いを込め表現力豊かに歌いあげる。冬の日に、心温まる１曲をお届けする。",
+      "content": "",
       "start_time": "2026-12-25T10:55:00+09:00",
       "end_time": "2026-12-25T11:00:00+09:00",
       "duration_sec": 300,
-      "series_id": "rdk_8e54fce28bab",
-      "series_name": "みんなのうた「Ｋ２」／「願いの風と珊瑚礁」",
+      "series_id": "rdk_50a72b77ebe2",
+      "series_name": "ニュース・気象情報（北海道）",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
       "id": "JOAK-14395174",
@@ -4272,19 +4197,19 @@
       "area": "JP13"
     },
     {
-      "id": "FMNAGASAKI-14364075",
-      "service": "radiko:FMNAGASAKI",
-      "title": "[FM長崎] Yuming Chord",
+      "id": "AIR-G-14363804",
+      "service": "radiko:AIR-G",
+      "title": "[AIR-G'（FM北海道）] Yuming Chord",
       "subtitle": "松任谷由実",
       "content": "遂に終了！\n72本のステージを、最も思い出深かった土地、出来事、\n演奏曲などからホールツアーならではのエピソードで振り返ります。\n\n番組Webサイト：https://www.tfm.co.jp/yuming/\nメッセージフォーム：https://www.tfm.co.jp/f/yuming/form\n\nXハッシュタグは「#YumingChord」",
       "start_time": "2026-12-25T11:00:00+09:00",
       "end_time": "2026-12-25T11:30:00+09:00",
       "duration_sec": 1800,
-      "series_id": "rdk_8c55db69abaa",
+      "series_id": "rdk_92f18a766b64",
       "series_name": "Yuming Chord",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
       "id": "OC2-14305198",
@@ -4299,22 +4224,22 @@
       "series_name": "“集中音”～RELAX～",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
-      "id": "JOLK-14395250",
-      "service": "radiko:JOLK",
-      "title": "[NHK AM（福岡）] ニュース",
+      "id": "JOIK-14395024",
+      "service": "radiko:JOIK",
+      "title": "[NHK AM（札幌）] ニュース",
       "subtitle": "",
       "content": "",
       "start_time": "2026-12-25T11:00:00+09:00",
       "end_time": "2026-12-25T11:05:00+09:00",
       "duration_sec": 300,
-      "series_id": "rdk_85c48eed5c83",
+      "series_id": "rdk_8f3ca83efc88",
       "series_name": "ニュース",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
       "id": "JOAK-FM-14395394",
@@ -4329,7 +4254,7 @@
       "series_name": "邦楽のひととき 長唄「吉原雀」",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
       "id": "TBS-14380517",
@@ -4640,19 +4565,19 @@
       "area": "NHK"
     },
     {
-      "id": "JOLK-14395251",
-      "service": "radiko:JOLK",
-      "title": "[NHK AM（福岡）] ふんわり まいにちリクエスト♪ 金曜１１時台（１２／２５）",
+      "id": "JOIK-14395025",
+      "service": "radiko:JOIK",
+      "title": "[NHK AM（札幌）] ふんわり まいにちリクエスト♪ 金曜１１時台（１２／２５）",
       "subtitle": "黒川伊保子(司会)/稲垣秀人(アナウンサー)",
       "content": "１１時台は【まいにちリクエスト♪】。「１２月２５日に聴きたい！」という曲を、エピソードを添えてお送りください♪ 「涙もろすぎるＤＪ」こと、ＤＪ伊保子にリクエストを読んでもらいたい方、メールをお待ちしています♪",
       "start_time": "2026-12-25T11:05:00+09:00",
       "end_time": "2026-12-25T11:30:00+09:00",
       "duration_sec": 1500,
-      "series_id": "rdk_0ba213213ee9",
+      "series_id": "rdk_91f319069ec2",
       "series_name": "ふんわり まいにちリクエスト♪ 金曜１１時台（１２／２５）",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
       "id": "WBS-14399569",
@@ -4689,34 +4614,34 @@
       "area": "NHK"
     },
     {
-      "id": "FMNAGASAKI-14364076",
-      "service": "radiko:FMNAGASAKI",
-      "title": "[FM長崎] まいどあり～。",
-      "subtitle": "",
-      "content": "通販番組",
+      "id": "AIR-G-14363805",
+      "service": "radiko:AIR-G",
+      "title": "[AIR-G'（FM北海道）] 北川久仁子 ふふふ",
+      "subtitle": "北川久仁子",
+      "content": "オトナの『楽しい！』がいっぱいの、ライフスタイルエンターテイメント！\nちょっと先の未来から、もっと先の未来まで、「ふふふ」と笑って気持ちよく暮らすために。\n北川久仁子がアレやコレや、ポジティブに賑やかに発信します。\n金曜は北川久仁子と笑い合おう～！\n\n▽11:30〜 【 となりの司法書士さん SEASON5 】\n司法書士さんに毎週登場していただきます。司法書士さんが身近に感じるコーナー。\n\n▽11:40〜 【 Living in Hokkaido 】\n家づくりだけにとどまることなく、北海道の豊かな暮らしをつくっている工務店、『三五工務店』の取り組みを通して\n『北海道での暮らしの魅力』を再発見します。\n\n番組Webサイト：https://www.air-g.co.jp/fff/",
       "start_time": "2026-12-25T11:30:00+09:00",
-      "end_time": "2026-12-25T11:45:00+09:00",
-      "duration_sec": 900,
-      "series_id": "rdk_f15a3d0e18a0",
-      "series_name": "まいどあり～。",
+      "end_time": "2026-12-25T11:55:00+09:00",
+      "duration_sec": 1500,
+      "series_id": "rdk_9b599e0c9fe0",
+      "series_name": "北川久仁子 ふふふ",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
-      "id": "JOLK-14425104",
-      "service": "radiko:JOLK",
-      "title": "[NHK AM（福岡）] ニュース「来年度予算案 閣議決定」関連",
+      "id": "JOIK-14425098",
+      "service": "radiko:JOIK",
+      "title": "[NHK AM（札幌）] ニュース「来年度予算案 閣議決定」関連",
       "subtitle": "",
       "content": "",
       "start_time": "2026-12-25T11:30:00+09:00",
       "end_time": "2026-12-25T11:54:00+09:00",
       "duration_sec": 1440,
-      "series_id": "rdk_19238843ff58",
+      "series_id": "rdk_b6f43aba670c",
       "series_name": "ニュース「来年度予算案 閣議決定」関連",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
       "id": "QRR-14363027",
@@ -4851,22 +4776,7 @@
       "series_name": "大人のラヂオ",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
-    },
-    {
-      "id": "FMNAGASAKI-14364077",
-      "service": "radiko:FMNAGASAKI",
-      "title": "[FM長崎] First Chord",
-      "subtitle": "奥宮みさと",
-      "content": "“新たな音楽との出会い”を日常に届ける、ショートフォーマットの新曲紹介番組。\nリスナーにとっての“はじめての出会い”となるような、国内外のフレッシュな楽曲を丁寧に届けます。\n\n番組Webサイト：https://jfn-pods.com/program/300011923",
-      "start_time": "2026-12-25T11:45:00+09:00",
-      "end_time": "2026-12-25T11:54:00+09:00",
-      "duration_sec": 540,
-      "series_id": "rdk_26a0f7408e8a",
-      "series_name": "First Chord",
-      "episode_name": "",
-      "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
       "id": "r1-270-2026122580290",
@@ -4884,21 +4794,6 @@
       "area": "NHK"
     },
     {
-      "id": "NBC-14362945",
-      "service": "radiko:NBC",
-      "title": "[NBCラジオ] ＮＢＣ５０ニュース",
-      "subtitle": "",
-      "content": "",
-      "start_time": "2026-12-25T11:50:00+09:00",
-      "end_time": "2026-12-25T12:00:00+09:00",
-      "duration_sec": 600,
-      "series_id": "rdk_fd917fb30abf",
-      "series_name": "ＮＢＣ５０ニュース",
-      "episode_name": "",
-      "genre": [],
-      "area": "JP42"
-    },
-    {
       "id": "OC2-14305199",
       "service": "radiko:OC2",
       "title": "[radiko 耳の自習室] チャージタイム“ウルフアロン”",
@@ -4911,7 +4806,7 @@
       "series_name": "チャージタイム“ウルフアロン”",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
       "id": "JOAK-FM-14425108",
@@ -4926,37 +4821,22 @@
       "series_name": "名曲の小箱「英雄ポロネーズ」",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
-      "id": "FMNAGASAKI-14364078",
-      "service": "radiko:FMNAGASAKI",
-      "title": "[FM長崎] 快適生活ラジオショッピング",
-      "subtitle": "",
-      "content": "快適生活ラジオショッピング\n\n電話：0120-40-1475",
-      "start_time": "2026-12-25T11:54:00+09:00",
-      "end_time": "2026-12-25T12:00:00+09:00",
-      "duration_sec": 360,
-      "series_id": "rdk_d8f4670e2d02",
-      "series_name": "快適生活ラジオショッピング",
-      "episode_name": "",
-      "genre": [],
-      "area": "JP42"
-    },
-    {
-      "id": "JOLK-14425105",
-      "service": "radiko:JOLK",
-      "title": "[NHK AM（福岡）] らじる★らじる 聴き逃しサービスのご案内",
+      "id": "JOIK-14425099",
+      "service": "radiko:JOIK",
+      "title": "[NHK AM（札幌）] らじる★らじる 聴き逃しサービスのご案内",
       "subtitle": "",
       "content": "",
       "start_time": "2026-12-25T11:54:00+09:00",
       "end_time": "2026-12-25T11:55:00+09:00",
       "duration_sec": 60,
-      "series_id": "rdk_eec358e9e3b6",
+      "series_id": "rdk_da75f6db623d",
       "series_name": "らじる★らじる 聴き逃しサービスのご案内",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
       "id": "JOAK-14425147",
@@ -4974,19 +4854,34 @@
       "area": "JP13"
     },
     {
-      "id": "JOLK-14425253",
-      "service": "radiko:JOLK",
-      "title": "[NHK AM（福岡）] 気象情報・おしらせ",
+      "id": "AIR-G-14363806",
+      "service": "radiko:AIR-G",
+      "title": "[AIR-G'（FM北海道）] 道新ヘッドラインニュース",
+      "subtitle": "",
+      "content": "北海道新聞社提供によるニュースをお伝えします",
+      "start_time": "2026-12-25T11:55:00+09:00",
+      "end_time": "2026-12-25T12:00:00+09:00",
+      "duration_sec": 300,
+      "series_id": "rdk_41afb0394b45",
+      "series_name": "道新ヘッドラインニュース",
+      "episode_name": "",
+      "genre": [],
+      "area": "JP1"
+    },
+    {
+      "id": "JOIK-14425280",
+      "service": "radiko:JOIK",
+      "title": "[NHK AM（札幌）] 気象情報・交通情報・海上気象（北海道）",
       "subtitle": "",
       "content": "",
       "start_time": "2026-12-25T11:55:00+09:00",
       "end_time": "2026-12-25T12:00:00+09:00",
       "duration_sec": 300,
-      "series_id": "rdk_85f22fbe281a",
-      "series_name": "気象情報・おしらせ",
+      "series_id": "rdk_fb2432c118ec",
+      "series_name": "気象情報・交通情報・海上気象（北海道）",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
       "id": "JOAK-FM-14425109",
@@ -5001,7 +4896,7 @@
       "series_name": "気象情報・交通情報（関東）",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
       "id": "FMT-14363193",
@@ -5046,22 +4941,22 @@
       "series_name": "音の宝箱",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
-      "id": "NBC-14362946",
-      "service": "radiko:NBC",
-      "title": "[NBCラジオ] 新・流行音楽堂２０２６",
-      "subtitle": "木河淳",
-      "content": "",
+      "id": "HBC-14309810",
+      "service": "radiko:HBC",
+      "title": "[ＨＢＣラジオ] ハロー！J-POP 音タク",
+      "subtitle": "卓田和広/すずらんシゲ(中継)",
+      "content": "“いい音(音楽) たくさんお届けします！”\n\n第9シーズンに突入した「ハロー！J-POP音タク」が、金曜お昼12時にお引越し！\nラジオをお聴きのみなさんと一緒に音楽で遊ぶコーナーなど、\n一部コーナーをリニューアルしてパワーアップ！\n\n大人気！「音タクベストテン」はもちろん、1975年頃～2016年頃までのJ-POPを中心に、\n当時のヒットチャートを賑わしたシングル曲、アルバムの中の隠れた名曲、\n「あ～そんな曲あった！」と思わず身をよじる懐かしい曲まで、\n時代を超えて愛されるいい音（音楽）を、卓田がたくさんお届けします！\n\n📠FAX : 011-232-1287\n📩メール : oto@hbc.co.jp\n\n番組ホームページはこちら\n\n＼番組X／\n\n@OtotakuHのページ\n\nXハッシュタグは「#音タク」・「#hbcradio」\nXアカウントは「@OtotakuH」・「@HBC_radio1287」",
       "start_time": "2026-12-25T12:00:00+09:00",
-      "end_time": "2026-12-25T13:00:00+09:00",
-      "duration_sec": 3600,
-      "series_id": "rdk_8570ec4ebbd7",
-      "series_name": "新・流行音楽堂２０２６",
+      "end_time": "2026-12-25T13:45:00+09:00",
+      "duration_sec": 6300,
+      "series_id": "rdk_429f6e4586b9",
+      "series_name": "ハロー！J-POP 音タク",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
       "id": "RN2-14380917",
@@ -5076,22 +4971,37 @@
       "series_name": "RaNi Music♪ Day",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
-      "id": "FMNAGASAKI-14364079",
-      "service": "radiko:FMNAGASAKI",
-      "title": "[FM長崎] ハリセンボンの「かっぽじ気分」",
-      "subtitle": "",
-      "content": "芸歴20周年を迎えるハリセンボン２人の初めての冠レギュラーラジオ。\n自由なトークを中心に、バラエティ企画やリスナーとの交流を通してハリセンボンの“今”の魅力をたっぷりと伝えていく番組。\nリスナーのみなさんに耳をかっぽじって聴いてもらいたいような、日本各地の＜グルメ・観光地＞なども紹介。\n\n番組Webサイト：https://jfn-pods.com/program/300009090\nメッセージフォーム：https://form.jfn.co.jp/kappoji/message",
+      "id": "AIR-G-14363807",
+      "service": "radiko:AIR-G",
+      "title": "[AIR-G'（FM北海道）] 北川久仁子 ふふふ",
+      "subtitle": "北川久仁子",
+      "content": "オトナの『楽しい！』がいっぱいの、ライフスタイルエンターテイメント！\nちょっと先の未来から、もっと先の未来まで、「ふふふ」と笑って気持ちよく暮らすために。\n北川久仁子がアレやコレや、ポジティブに賑やかに発信します。\n金曜は北川久仁子と笑い合おう～！\n\n番組Webサイト：https://www.air-g.co.jp/fff/",
       "start_time": "2026-12-25T12:00:00+09:00",
-      "end_time": "2026-12-25T12:30:00+09:00",
-      "duration_sec": 1800,
-      "series_id": "rdk_4c670f9a0602",
-      "series_name": "ハリセンボンの「かっぽじ気分」",
+      "end_time": "2026-12-25T12:50:00+09:00",
+      "duration_sec": 3000,
+      "series_id": "rdk_9b599e0c9fe0",
+      "series_name": "北川久仁子 ふふふ",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
+    },
+    {
+      "id": "NORTHWAVE-14363263",
+      "service": "radiko:NORTHWAVE",
+      "title": "[FM NORTH WAVE] Move on up! （#ノースムーブ） (2)",
+      "subtitle": "増田佳織",
+      "content": "10:00 - 10:10\n「 MOVE ON WORLD 」\n北海道から日本、そして、世界へバージョンアップ。\n日本にとどまらず、世界の長い歴史の中で培われた、日々の暮らしの中に取り入れやすいエッセンスをご紹介。\n放送したエピソードはPodcastで何度でもお楽しみいただけます。\n\n▼Podcastはこちら！\nhttps://radiko.jp/podcast/channels/7069f286-21f0-470b-ae63-9bd854f897cb\n10:35 - 10:45\n「 WEEKEND FLOWER 」\n見る人の心を和ませてくれる花。いつもの暮らしに花をプラスして、彩り豊かな日常を過ごしませんか？もっと花を身近に感じてもらえるような花の魅力をご紹介。\n提供: 札幌花市場 Brindea (https://www.brindea.co.jp/)\n11:00 - 11:10\n「 BRUSH UP INNER BEAUTY 」\n体の中からキレイに！をコンセプトに、増田佳織が気になるグルメ、健康、美容、オーガニックなど様々な情報を発信！女性だけでなく男性にも役立つヘルシーな情報もお届けします！\n提供：ナチュラルアイランド（https://island.natural-s.jp/）\n12:15 - 12:25\n「 GROOVE SAPPORO SMILE 」\n※第２・４週のみ\n提供：札幌市\n\ntwitterハッシュタグは「#ノースムーブ」\ntwitterアカウントは「@moveonup825」",
+      "start_time": "2026-12-25T12:00:00+09:00",
+      "end_time": "2026-12-25T13:00:00+09:00",
+      "duration_sec": 3600,
+      "series_id": "rdk_9cc09082c3ab",
+      "series_name": "Move on up! （#ノースムーブ）",
+      "episode_name": "",
+      "genre": [],
+      "area": "JP1"
     },
     {
       "id": "OC2-14305200",
@@ -5106,22 +5016,22 @@
       "series_name": "“集中音”～ACTIVE～",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
-      "id": "JOLK-14425254",
-      "service": "radiko:JOLK",
-      "title": "[NHK AM（福岡）] ニュース 正午のＮＨＫニュース",
+      "id": "JOIK-14425281",
+      "service": "radiko:JOIK",
+      "title": "[NHK AM（札幌）] ニュース 正午のＮＨＫニュース",
       "subtitle": "",
       "content": "▽最新のニュースは「らじる★らじる」やポッドキャスト「ＮＨＫラジオニュース」からもお聴きいただけます",
       "start_time": "2026-12-25T12:00:00+09:00",
       "end_time": "2026-12-25T12:15:00+09:00",
       "duration_sec": 900,
-      "series_id": "rdk_dcd1faab0ac9",
+      "series_id": "rdk_e02df2280fc0",
       "series_name": "ニュース 正午のＮＨＫニュース",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
       "id": "JOAK-FM-14395397",
@@ -5136,7 +5046,7 @@
       "series_name": "ニュース 正午のＮＨＫニュース",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
       "id": "TBS-14380518",
@@ -5441,19 +5351,19 @@
       "area": "NHK"
     },
     {
-      "id": "JOLK-14395254",
-      "service": "radiko:JOLK",
-      "title": "[NHK AM（福岡）] ニュース・気象情報（福岡）",
+      "id": "JOIK-14395028",
+      "service": "radiko:JOIK",
+      "title": "[NHK AM（札幌）] ニュース・気象情報（北海道）",
       "subtitle": "",
       "content": "",
       "start_time": "2026-12-25T12:15:00+09:00",
       "end_time": "2026-12-25T12:20:00+09:00",
       "duration_sec": 300,
-      "series_id": "rdk_35f10abe1d50",
-      "series_name": "ニュース・気象情報（福岡）",
+      "series_id": "rdk_50a72b77ebe2",
+      "series_name": "ニュース・気象情報（北海道）",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
       "id": "JOAK-FM-14395398",
@@ -5468,7 +5378,7 @@
       "series_name": "ニュース（関東）",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
       "id": "r1-270-2026122571611",
@@ -5509,19 +5419,19 @@
       "area": "NHK"
     },
     {
-      "id": "JOLK-14395255",
-      "service": "radiko:JOLK",
-      "title": "[NHK AM（福岡）] ひるのいこい",
+      "id": "JOIK-14395029",
+      "service": "radiko:JOIK",
+      "title": "[NHK AM（札幌）] ひるのいこい",
       "subtitle": "小郷知子(司会)",
       "content": "ＮＨＫラジオを代表する長寿番組『ひるのいこい』。全国各地から寄せられる季節のお便り、生活に密着した俳句や短歌、古き良き選曲の数々をお楽しみください。\n\nＮＨＫラジオ正午のニュースに続いて聞こえてくる郷愁を帯びた古関裕而のメロディー。１９５２年（昭和２７年）に放送を開始した『ひるのいこい』のテーマ曲です。リスナーの皆さんからのお便りと「暮らしの文芸」と題した日常の風景を詠んだ俳句や短歌をご紹介。また、懐かしの名曲などもお届けしています。放送開始以来、共感を大切に、ぬくもりある時間をお届けしています。どうぞお楽しみください。\n\n「もみの木」\nドリーミング\n＜バップ VPCG84715＞\n\n「きよしこの夜」\n福原百華（篠笛）\n＜キングレコード KICS1045＞",
       "start_time": "2026-12-25T12:20:00+09:00",
       "end_time": "2026-12-25T12:30:00+09:00",
       "duration_sec": 600,
-      "series_id": "rdk_9bcb5f8bfbcf",
+      "series_id": "rdk_2b7e9a2794e6",
       "series_name": "ひるのいこい",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
       "id": "WBS-14380640",
@@ -5590,6 +5500,21 @@
       "area": "NHK"
     },
     {
+      "id": "STV-14363739",
+      "service": "radiko:STV",
+      "title": "[ＳＴＶラジオ] おひるだようじ",
+      "subtitle": "木村洋二 田付美帆",
+      "content": "メール：hiru@stv.jp\nXハッシュタグ：#stvradio\nXアカウント：@stvradio",
+      "start_time": "2026-12-25T12:30:00+09:00",
+      "end_time": "2026-12-25T12:40:00+09:00",
+      "duration_sec": 600,
+      "series_id": "rdk_2e05c3d0861e",
+      "series_name": "おひるだようじ",
+      "episode_name": "",
+      "genre": [],
+      "area": "JP1"
+    },
+    {
       "id": "RN1-14380934",
       "service": "radiko:RN1",
       "title": "[ラジオNIKKEI第1] マーケット・テラス",
@@ -5602,37 +5527,22 @@
       "series_name": "マーケット・テラス",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
-      "id": "FMNAGASAKI-14364080",
-      "service": "radiko:FMNAGASAKI",
-      "title": "[FM長崎] 今旬！いいもの百貨店",
-      "subtitle": "",
-      "content": "通販番組",
-      "start_time": "2026-12-25T12:30:00+09:00",
-      "end_time": "2026-12-25T12:45:00+09:00",
-      "duration_sec": 900,
-      "series_id": "rdk_9b9f6811f8f0",
-      "series_name": "今旬！いいもの百貨店",
-      "episode_name": "",
-      "genre": [],
-      "area": "JP42"
-    },
-    {
-      "id": "JOLK-14395256",
-      "service": "radiko:JOLK",
-      "title": "[NHK AM（福岡）] ラジオ体操",
+      "id": "JOIK-14395030",
+      "service": "radiko:JOIK",
+      "title": "[NHK AM（札幌）] ラジオ体操",
       "subtitle": "岡本美佳/能條貴大",
       "content": "岡本美佳，能條貴大\n\n午後の体操は、「ほぐしの運動」からスタート。続いて、「ラジオ体操第１」「ラジオ体操第２」をお送りします。",
       "start_time": "2026-12-25T12:30:00+09:00",
       "end_time": "2026-12-25T12:40:00+09:00",
       "duration_sec": 600,
-      "series_id": "rdk_2ec31ac65ee4",
+      "series_id": "rdk_6ad4ad0a333b",
       "series_name": "ラジオ体操",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
       "id": "FMT-14363195",
@@ -5714,19 +5624,34 @@
       "area": "NHK"
     },
     {
-      "id": "JOLK-14395257",
-      "service": "radiko:JOLK",
-      "title": "[NHK AM（福岡）] まんまる 金曜パートナー大集合！／午後０時台",
+      "id": "STV-14363740",
+      "service": "radiko:STV",
+      "title": "[ＳＴＶラジオ] ようへいと学ぼう！エンジョイ・ライフ",
+      "subtitle": "ようへい",
+      "content": "メール：enjoy@stv.jp\nXハッシュタグ：#stvradio\nXアカウント：@stvradio",
+      "start_time": "2026-12-25T12:40:00+09:00",
+      "end_time": "2026-12-25T13:00:00+09:00",
+      "duration_sec": 1200,
+      "series_id": "rdk_c7503d1763ba",
+      "series_name": "ようへいと学ぼう！エンジョイ・ライフ",
+      "episode_name": "",
+      "genre": [],
+      "area": "JP1"
+    },
+    {
+      "id": "JOIK-14395031",
+      "service": "radiko:JOIK",
+      "title": "[NHK AM（札幌）] まんまる 金曜パートナー大集合！／午後０時台",
       "subtitle": "小田井涼平(出演)/きじまりゅうた(出演)/蝶花楼桃花(出演)/松尾剛(司会)",
       "content": "金曜パートナー３人が全員集合！お便りテーマ「来年の抱負」リクエスト曲テーマはフリー。\n\n午後０：４０から始まる「まんまる」松尾剛アナとともにお送りするパートナーは、タレント・俳優の小田井涼平、料理家のきじまりゅうたさん、落語家の蝶花楼桃花さん。きょうは「エンタメ祭り」と題してお送りいたします！この日だけの特別コーナー「小田井涼平がきいたるねん」では、皆さんからの悩みを募集します。お便りは番組ＨＰから。ＦＡＸ、郵便でもお待ちしています。Ｘでの投稿は「＃ＮＨＫまんまる」で！",
       "start_time": "2026-12-25T12:40:00+09:00",
       "end_time": "2026-12-25T12:55:00+09:00",
       "duration_sec": 900,
-      "series_id": "rdk_072c1a7cfb53",
+      "series_id": "rdk_81c52bd847ea",
       "series_name": "まんまる 金曜パートナー大集合！／午後０時台",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
       "id": "WBS-14380643",
@@ -5744,34 +5669,19 @@
       "area": "JP27"
     },
     {
-      "id": "FMNAGASAKI-14364081",
-      "service": "radiko:FMNAGASAKI",
-      "title": "[FM長崎] モダンプロジェ presents スタートアップRadio",
-      "subtitle": "",
-      "content": "起業され第一線でご活躍の方をゲストにお迎えし、いろんなお話をうかがいながら、これから起業を考えている方へのメッセージをお伝えする番組。\n毎週あるキーワードに沿って起業の「きっかけ」「成功・失敗談」「アドバイス」などをゲストに伺っていきます。\n\n番組Webサイト：https://fmfukuoka.co.jp/program/startup/\nメールアドレス：startup@fmfukuoka.jp\nメッセージフォーム：https://fmfukuoka.co.jp/message/?program_id=24",
-      "start_time": "2026-12-25T12:45:00+09:00",
-      "end_time": "2026-12-25T12:50:00+09:00",
-      "duration_sec": 300,
-      "series_id": "rdk_7bd5ff6a585a",
-      "series_name": "モダンプロジェ presents スタートアップRadio",
-      "episode_name": "",
-      "genre": [],
-      "area": "JP42"
-    },
-    {
-      "id": "FMNAGASAKI-14364082",
-      "service": "radiko:FMNAGASAKI",
-      "title": "[FM長崎] LiN",
-      "subtitle": "",
-      "content": "2027年1月9日（土）に長崎市民会館で開催される「フフFES. 2027」。\n出演はサニーデイ・サービス／柴田聡子／澤部渡（スカート）の3組です。\n\nこの時間は、フフFES. 2027に出演するアーティストからのコメントと楽曲をオンエア！",
+      "id": "AIR-G-14363808",
+      "service": "radiko:AIR-G",
+      "title": "[AIR-G'（FM北海道）] 1/f ゆらぎ旅",
+      "subtitle": "大野真奈",
+      "content": "忙しい日々、ちょっとだけ手を止めて、ゆったりとしたラジオのショートトリップをお楽しみ下さい。\n\n番組Webサイト：https://www.air-g.co.jp/yuragi/\n\nXハッシュタグは「#ゆらぎ旅」\nXアカウントは「@manaohno1210」",
       "start_time": "2026-12-25T12:50:00+09:00",
-      "end_time": "2026-12-25T12:55:00+09:00",
-      "duration_sec": 300,
-      "series_id": "rdk_e5c4ec6763e7",
-      "series_name": "LiN",
+      "end_time": "2026-12-25T13:00:00+09:00",
+      "duration_sec": 600,
+      "series_id": "rdk_d5de3f3bd70d",
+      "series_name": "1/f ゆらぎ旅",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
       "id": "OC2-14305201",
@@ -5786,7 +5696,7 @@
       "series_name": "チャージタイム“安元洋貴＆白石晴香”",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
       "id": "WBS-14380644",
@@ -5816,7 +5726,7 @@
       "series_name": "日経電子版NEWS",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
       "id": "CRK-14356208",
@@ -5851,34 +5761,19 @@
       "area": "NHK"
     },
     {
-      "id": "FMNAGASAKI-14364083",
-      "service": "radiko:FMNAGASAKI",
-      "title": "[FM長崎] ニュース",
-      "subtitle": "",
-      "content": "この時間のニュースをお伝えします。",
-      "start_time": "2026-12-25T12:55:00+09:00",
-      "end_time": "2026-12-25T13:00:00+09:00",
-      "duration_sec": 300,
-      "series_id": "rdk_8b162fc2c074",
-      "series_name": "ニュース",
-      "episode_name": "",
-      "genre": [],
-      "area": "JP42"
-    },
-    {
-      "id": "JOLK-14395258",
-      "service": "radiko:JOLK",
-      "title": "[NHK AM（福岡）] 全国気象情報・全国交通情報",
+      "id": "JOIK-14395032",
+      "service": "radiko:JOIK",
+      "title": "[NHK AM（札幌）] 全国気象情報・全国交通情報",
       "subtitle": "",
       "content": "",
       "start_time": "2026-12-25T12:55:00+09:00",
       "end_time": "2026-12-25T13:00:00+09:00",
       "duration_sec": 300,
-      "series_id": "rdk_94fc52e4c162",
+      "series_id": "rdk_78718663cb7d",
       "series_name": "全国気象情報・全国交通情報",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
       "id": "INT-14363529",
@@ -5926,19 +5821,19 @@
       "area": "JP13"
     },
     {
-      "id": "NBC-14362947",
-      "service": "radiko:NBC",
-      "title": "[NBCラジオ] 雅にSession～世界と奏でる僕の雅楽～",
-      "subtitle": "太田豊（雅楽演奏家・音楽家）、佐伯和歌子（ナレーション）",
-      "content": "",
+      "id": "STV-14363741",
+      "service": "radiko:STV",
+      "title": "[ＳＴＶラジオ] ラジオノマド",
+      "subtitle": "じゅんぺい（しろっぷ） 今朝丸仁美 中継：３６号線（大田黒ヒロタカ ササキサキ） 新鮮！発見！セイコーマート！：山本浩子",
+      "content": "メール：nomad@stv.jp\nXハッシュタグ：#ラジオノマド #stvradio\nXアカウント：@stvradio",
       "start_time": "2026-12-25T13:00:00+09:00",
-      "end_time": "2026-12-25T14:00:00+09:00",
-      "duration_sec": 3600,
-      "series_id": "rdk_87c5ab4def5f",
-      "series_name": "雅にSession～世界と奏でる僕の雅楽～",
+      "end_time": "2026-12-25T16:00:00+09:00",
+      "duration_sec": 10800,
+      "series_id": "rdk_4666a18005ae",
+      "series_name": "ラジオノマド",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
       "id": "RN1-14380936",
@@ -5953,22 +5848,37 @@
       "series_name": "マーケット・テラス",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
-      "id": "FMNAGASAKI-14364084",
-      "service": "radiko:FMNAGASAKI",
-      "title": "[FM長崎] デイリーフライヤー ジャパネットたかた 40周年記念 ラジオショッピングスペシャル",
-      "subtitle": "井門宗之",
-      "content": "デイリーフライヤー ジャパネットたかたラジオショッピングスペシャル\n\n番組Webサイト：https://jfn-pods.com/program/1875\nメッセージフォーム：https://form.jfn.co.jp/dailyflyer/message",
+      "id": "AIR-G-14363809",
+      "service": "radiko:AIR-G",
+      "title": "[AIR-G'（FM北海道）] 北川久仁子 ふふふ",
+      "subtitle": "北川久仁子",
+      "content": "オトナの『楽しい！』がいっぱいの、ライフスタイルエンターテイメント！\nちょっと先の未来から、もっと先の未来まで、「ふふふ」と笑って気持ちよく暮らすために。\n北川久仁子がアレやコレや、ポジティブに賑やかに発信します。\n金曜は北川久仁子と笑い合おう～！\n\n番組Webサイト：https://www.air-g.co.jp/fff/",
       "start_time": "2026-12-25T13:00:00+09:00",
-      "end_time": "2026-12-25T13:30:00+09:00",
-      "duration_sec": 1800,
-      "series_id": "rdk_7fd1f9a127be",
-      "series_name": "デイリーフライヤー ジャパネットたかた 40周年記念 ラジオショッピングスペシャル",
+      "end_time": "2026-12-25T13:55:00+09:00",
+      "duration_sec": 3300,
+      "series_id": "rdk_9b599e0c9fe0",
+      "series_name": "北川久仁子 ふふふ",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
+    },
+    {
+      "id": "NORTHWAVE-14363264",
+      "service": "radiko:NORTHWAVE",
+      "title": "[FM NORTH WAVE] READY TO GO！ (#RTG825) (1)",
+      "subtitle": "新井翔",
+      "content": "13:25 ZONE①\n世界で起きた気になる話題をピックアップ！\n14:25 ZONE②\n【 Mix and Mix!! 】\n毎週１アーティストをピックアップし、ノンストップで送る15分のMUSIC MIX TIME！ あなたの「推し曲」も飛び出すかも？\n15:00-15:20\n【 Welcome Aboard 】\nアーティストゲストや新譜特集で、音楽を楽しむ旅へ！音楽の世界に飛び込む20分間。\n15:25 ZONE③\n新井翔が気になる週末情報をピックアップ。週末から来週ウィークデーにかけて道内で行われるライブ情報も。\n16:20-30\n【 What do you sing? 】\n英語の歌詞のあの曲、どんなことを歌っているの？そんな疑問を、DJ新井翔が紐解きます。\n\ntwitterハッシュタグは「#RTG825」\ntwitterアカウントは「@RTG825_north」",
+      "start_time": "2026-12-25T13:00:00+09:00",
+      "end_time": "2026-12-25T15:00:00+09:00",
+      "duration_sec": 7200,
+      "series_id": "rdk_4dc10d8f105e",
+      "series_name": "READY TO GO！ (#RTG825)",
+      "episode_name": "",
+      "genre": [],
+      "area": "JP1"
     },
     {
       "id": "OC2-14305202",
@@ -5983,22 +5893,22 @@
       "series_name": "“集中音”～RELAX～",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
-      "id": "JOLK-14395259",
-      "service": "radiko:JOLK",
-      "title": "[NHK AM（福岡）] ニュース",
+      "id": "JOIK-14395033",
+      "service": "radiko:JOIK",
+      "title": "[NHK AM（札幌）] ニュース",
       "subtitle": "",
       "content": "",
       "start_time": "2026-12-25T13:00:00+09:00",
       "end_time": "2026-12-25T13:05:00+09:00",
       "duration_sec": 300,
-      "series_id": "rdk_85c48eed5c83",
+      "series_id": "rdk_8f3ca83efc88",
       "series_name": "ニュース",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
       "id": "TBS-14380519",
@@ -6337,34 +6247,19 @@
       "area": "NHK"
     },
     {
-      "id": "JOLK-14395260",
-      "service": "radiko:JOLK",
-      "title": "[NHK AM（福岡）] まんまる 金曜パートナー大集合！ まんまるエンタメ祭り／午後１時台",
+      "id": "JOIK-14395034",
+      "service": "radiko:JOIK",
+      "title": "[NHK AM（札幌）] まんまる 金曜パートナー大集合！ まんまるエンタメ祭り／午後１時台",
       "subtitle": "小田井涼平(出演)/きじまりゅうた(出演)/蝶花楼桃花(出演)/平原綾香(出演)/松尾剛(司会)",
       "content": "きょうは「まんまるエンタメ祭り」と題してお送りします。１時台はきじまりゅうたさんと松尾アナが漫才を披露。金曜パートナーの平原綾香さんからのメッセージも！\n\n１時台は、きじまりゅうたさん、松尾アナによる即席漫才コンビ「きじまつお」が、漫才師・三拍子の極意を活かした漫才を披露。また桃花さんは落語家とは違う一面を披露します！金曜パートナーの平原綾香さんからメッセージも届きますよ！",
       "start_time": "2026-12-25T13:05:00+09:00",
       "end_time": "2026-12-25T13:55:00+09:00",
       "duration_sec": 3000,
-      "series_id": "rdk_810a620ff578",
+      "series_id": "rdk_062536a0401d",
       "series_name": "まんまる 金曜パートナー大集合！ まんまるエンタメ祭り／午後１時台",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
-    },
-    {
-      "id": "FMNAGASAKI-14364085",
-      "service": "radiko:FMNAGASAKI",
-      "title": "[FM長崎] kuriyaのある暮らし",
-      "subtitle": "平川純子",
-      "content": "生活に役立つお洒落な提案を！\n\nメッセージフォーム：http://www.fmnagasaki.co.jp/request/",
-      "start_time": "2026-12-25T13:30:00+09:00",
-      "end_time": "2026-12-25T13:40:00+09:00",
-      "duration_sec": 600,
-      "series_id": "rdk_b5549746cadd",
-      "series_name": "kuriyaのある暮らし",
-      "episode_name": "",
-      "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
       "id": "INT-14363530",
@@ -6397,19 +6292,19 @@
       "area": "JP27"
     },
     {
-      "id": "FMNAGASAKI-14364086",
-      "service": "radiko:FMNAGASAKI",
-      "title": "[FM長崎] ナカジーとゆーみんの“NANかいい！”",
-      "subtitle": "ナカジー / ゆーみん",
-      "content": "『長崎ってなんかいい！』にいろんなアクションをプラスし、体感して長崎の魅力を PR している一般社団法人プラスアイエヌジー（+ing）。\n普段は Facebook や Twitter、Instagram でご紹介している長崎の魅力を、電波に乗せてお届けします。\n\nクリスマスの今日はアミュプラザ長崎かもめ広場のサテライトスタジオ〈KAMOMEスタジオ〉から公開生放送！\n\n番組Webサイト：https://www.instagram.com/p_ing0501/\nメッセージフォーム：https://www.fmnagasaki.co.jp/request/\n\nXアカウントは「@p_ing0501」",
-      "start_time": "2026-12-25T13:40:00+09:00",
-      "end_time": "2026-12-25T13:55:00+09:00",
+      "id": "HBC-14309811",
+      "service": "radiko:HBC",
+      "title": "[ＨＢＣラジオ] 鶴岡慎也の焚火トーーク（終）",
+      "subtitle": "鶴岡慎也 / 渕上紘行",
+      "content": "焚き火は人の心を裸にする??\n\n元北海道日本ハムファイターズの鶴岡慎也さんが登場！\n\n鶴ちゃんとフチさん(渕上紘行アナウンサー)が\n焚き火の前で、ボソボソ赤裸々トークを繰り広げます。\n\n📩メール : takibi@hbc.co.jp\n\nポッドキャストで配信中🎧\n\nコチラから\n\n＼HBCラジオ公式X／\n@HBC_radio1287のページ\n\nXハッシュタグは「#hbcradio」\n\nXアカウントは「@HBC_radio1287」",
+      "start_time": "2026-12-25T13:45:00+09:00",
+      "end_time": "2026-12-25T14:00:00+09:00",
       "duration_sec": 900,
-      "series_id": "rdk_92e85086c107",
-      "series_name": "ナカジーとゆーみんの“NANかいい！”",
+      "series_id": "rdk_2024e6cfec3f",
+      "series_name": "鶴岡慎也の焚火トーーク（終）",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
       "id": "OC2-14305203",
@@ -6424,7 +6319,7 @@
       "series_name": "チャージタイム“山下健二郎”",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
       "id": "r1-270-2026122580292",
@@ -6442,34 +6337,34 @@
       "area": "NHK"
     },
     {
-      "id": "FMNAGASAKI-14364088",
-      "service": "radiko:FMNAGASAKI",
-      "title": "[FM長崎] 矢沢永吉 Sweet Rock'n'Roll",
-      "subtitle": "山本亨",
-      "content": "半世紀以上にわたって常に音楽シーンの第一線で活躍し、走り続ける矢沢永吉。\n今年のMUSIC AWARDS JAPANでも、圧巻のレジェンド・パフォーマンスを披露してくれました。\n1975年のソロ・デビューから50年となる節目の年に、時に甘く、時に大胆に、あなたを包んでくれる、彼の魅力あるサウンドに酔いしれてみませんか？\n\n番組Webサイト：https://jfn-pods.com/program/300011919\nメッセージフォーム：https://form.jfn.co.jp/yazawa/message",
+      "id": "AIR-G-14363810",
+      "service": "radiko:AIR-G",
+      "title": "[AIR-G'（FM北海道）] 道新ヘッドラインニュース",
+      "subtitle": "",
+      "content": "北海道新聞社提供によるニュースをお伝えします",
       "start_time": "2026-12-25T13:55:00+09:00",
       "end_time": "2026-12-25T14:00:00+09:00",
       "duration_sec": 300,
-      "series_id": "rdk_5967c25351cd",
-      "series_name": "矢沢永吉 Sweet Rock'n'Roll",
+      "series_id": "rdk_41afb0394b45",
+      "series_name": "道新ヘッドラインニュース",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
-      "id": "JOLK-14395261",
-      "service": "radiko:JOLK",
-      "title": "[NHK AM（福岡）] 気象情報（福岡）",
+      "id": "JOIK-14395035",
+      "service": "radiko:JOIK",
+      "title": "[NHK AM（札幌）] 気象情報・おしらせ（北海道）",
       "subtitle": "",
       "content": "",
       "start_time": "2026-12-25T13:55:00+09:00",
-      "end_time": "2026-12-25T13:58:00+09:00",
-      "duration_sec": 180,
-      "series_id": "rdk_fe7e34e20693",
-      "series_name": "気象情報（福岡）",
+      "end_time": "2026-12-25T14:00:00+09:00",
+      "duration_sec": 300,
+      "series_id": "rdk_d3f49e28cbbf",
+      "series_name": "気象情報・おしらせ（北海道）",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
       "id": "FMT-14363198",
@@ -6502,49 +6397,34 @@
       "area": "JP13"
     },
     {
-      "id": "JOLK-14395262",
-      "service": "radiko:JOLK",
-      "title": "[NHK AM（福岡）] 交通情報（福岡）",
-      "subtitle": "",
-      "content": "",
-      "start_time": "2026-12-25T13:58:00+09:00",
-      "end_time": "2026-12-25T14:00:00+09:00",
-      "duration_sec": 120,
-      "series_id": "rdk_50057989b7e6",
-      "series_name": "交通情報（福岡）",
-      "episode_name": "",
-      "genre": [],
-      "area": "JP42"
-    },
-    {
-      "id": "NBC-14362948",
-      "service": "radiko:NBC",
-      "title": "[NBCラジオ] YBSラジオスペシャル ツキノワグマ独白",
-      "subtitle": "田中泯、羽田健志",
-      "content": "",
+      "id": "HBC-14309812",
+      "service": "radiko:HBC",
+      "title": "[ＨＢＣラジオ] ハロー！J-POP 音タク",
+      "subtitle": "卓田和広",
+      "content": "“いい音(音楽) たくさんお届けします！”\n\n第9シーズンに突入した「ハロー！J-POP音タク」が、金曜お昼12時にお引越し！\nラジオをお聴きのみなさんと一緒に音楽で遊ぶコーナーなど、\n一部コーナーをリニューアルしてパワーアップ！\n\n大人気！「音タクベストテン」はもちろん、1975年頃～2016年頃までのJ-POPを中心に、\n当時のヒットチャートを賑わしたシングル曲、アルバムの中の隠れた名曲、\n「あ～そんな曲あった！」と思わず身をよじる懐かしい曲まで、\n時代を超えて愛されるいい音（音楽）を、卓田がたくさんお届けします！\n\n📠FAX : 011-232-1287\n📩メール : oto@hbc.co.jp\n\n番組ホームページはこちら\n\n＼番組X／\n\n@OtotakuHのページ\n\nXハッシュタグは「#音タク」・「#hbcradio」\nXアカウントは「@OtotakuH」・「@HBC_radio1287」",
       "start_time": "2026-12-25T14:00:00+09:00",
-      "end_time": "2026-12-25T15:00:00+09:00",
-      "duration_sec": 3600,
-      "series_id": "rdk_0d0aa76186da",
-      "series_name": "YBSラジオスペシャル ツキノワグマ独白",
+      "end_time": "2026-12-25T16:00:00+09:00",
+      "duration_sec": 7200,
+      "series_id": "rdk_429f6e4586b9",
+      "series_name": "ハロー！J-POP 音タク",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
-      "id": "FMNAGASAKI-14364089",
-      "service": "radiko:FMNAGASAKI",
-      "title": "[FM長崎] Fly-Day Wonder3",
-      "subtitle": "DJ YUYA / 高森順子",
-      "content": "週末に向かう気持ちをアゲていく金曜午後のライブ・プログラム『FW3』。\n番組オリジナルの楽曲チャートを【文明堂総本店 ワンダーチャート】と題し、ランキング1位の予想に参加してくれた方の中から、なんと毎週1名様に文明堂総本店のカステラ（Fly-Day Wonder3の焼き印入り！）をプレゼント！ぜひご参加ください！（詳細はこちら）また、V・ファーレン長崎の選手の声を届ける【ワンダーゴール】のコーナーや、『ギリギリ笑えるレベルでいいんじゃない？』という大喜利コーナー【ギリ大喜利】などの人気コーナーもお楽しみに♪\n\n▽14:00〜 【 文明堂総本店 ワンダーチャート 】\n文明堂総本店 ワンダーチャート\n\n▽14:15〜 【 快適生活ラジオショッピング 】\n快適生活ラジオショッピング\n\n番組Webサイト：http://www.fmnagasaki.co.jp/program/wonder3/\nメッセージフォーム：https://www.fmnagasaki.co.jp/request/\n\nXハッシュタグは「#FW3」\nXアカウントは「@Fly_Day_Wonder3」",
+      "id": "AIR-G-14363811",
+      "service": "radiko:AIR-G",
+      "title": "[AIR-G'（FM北海道）] キンヨウアパートメント",
+      "subtitle": "鈴木彩可",
+      "content": "北海道のある街にあるこのアパートは、いつも楽しいころが繰り広げられている・・・。\nそのアパートの主は、鈴木彩可！\n聴くと、なんか楽しく、元気になれる、そんなビタミン的番組。\n\n▽14:35〜 【 最終週：SDGｓ×北海道農業 】\nSDGｓ×北海道農業\n\n▽14:45〜 【 第3週：アスクdeゴー！ 】\nアスクdeゴー！\n\n番組Webサイト：http://www.air-g.co.jp/kinyouapartment/",
       "start_time": "2026-12-25T14:00:00+09:00",
       "end_time": "2026-12-25T14:55:00+09:00",
       "duration_sec": 3300,
-      "series_id": "rdk_2a9a8a121715",
-      "series_name": "Fly-Day Wonder3",
+      "series_id": "rdk_47251c064839",
+      "series_name": "キンヨウアパートメント",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
       "id": "OC2-14305204",
@@ -6559,22 +6439,22 @@
       "series_name": "“集中音”～ACTIVE～",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
-      "id": "JOLK-14395263",
-      "service": "radiko:JOLK",
-      "title": "[NHK AM（福岡）] ニュース",
+      "id": "JOIK-14395036",
+      "service": "radiko:JOIK",
+      "title": "[NHK AM（札幌）] ニュース",
       "subtitle": "",
       "content": "",
       "start_time": "2026-12-25T14:00:00+09:00",
       "end_time": "2026-12-25T14:05:00+09:00",
       "duration_sec": 300,
-      "series_id": "rdk_85c48eed5c83",
+      "series_id": "rdk_8f3ca83efc88",
       "series_name": "ニュース",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
       "id": "TBS-14380520",
@@ -6853,19 +6733,19 @@
       "area": "NHK"
     },
     {
-      "id": "JOLK-14395264",
-      "service": "radiko:JOLK",
-      "title": "[NHK AM（福岡）] まんまる 金曜パートナー大集合！列島リレーニュース／午後２時台",
+      "id": "JOIK-14395037",
+      "service": "radiko:JOIK",
+      "title": "[NHK AM（札幌）] まんまる 金曜パートナー大集合！列島リレーニュース／午後２時台",
       "subtitle": "小田井涼平(出演)/きじまりゅうた(出演)/蝶花楼桃花(出演)/松尾剛(司会)",
       "content": "きょうは、２時またぎアウトロクイズはお休み。引き続き「まんまるエンタメ祭り」で盛り上がりましょう！２時台後半は列島リレーニュースで各地の話題をお送りします。\n\n２時台前半は、引き続きパートナー３人とともに「まんまるエンタメ祭り」をお届けします。小田井涼平さんが１１月の「ひとのわ」ゲストの幇間、松廼家八好さんから教わった「ヨイショの心得」を活かして皆さんのお話をきく特別企画、「小田井涼平のきいたるねん」をお届けします！小田井さんに聞いてほしいお話をお待ちしています！２時台後半はＮＨＫの各地の放送局を結んでお送りする、列島リレーニュースです。",
       "start_time": "2026-12-25T14:05:00+09:00",
       "end_time": "2026-12-25T14:55:00+09:00",
       "duration_sec": 3000,
-      "series_id": "rdk_4f786a1b3dbe",
+      "series_id": "rdk_389e8d254b57",
       "series_name": "まんまる 金曜パートナー大集合！列島リレーニュース／午後２時台",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
       "id": "FMT-14363200",
@@ -6895,7 +6775,7 @@
       "series_name": "マーケット・テラス",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
       "id": "FMT-14363201",
@@ -6955,7 +6835,7 @@
       "series_name": "チャージタイム“潮紗理菜”",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
       "id": "r1-270-2026122580293",
@@ -6973,34 +6853,34 @@
       "area": "NHK"
     },
     {
-      "id": "FMNAGASAKI-14364090",
-      "service": "radiko:FMNAGASAKI",
-      "title": "[FM長崎] IMP.のIMPickup",
+      "id": "AIR-G-14363812",
+      "service": "radiko:AIR-G",
+      "title": "[AIR-G'（FM北海道）] IMP.のIMPickup",
       "subtitle": "IMP.",
       "content": "IMP.のIMPickup！\nただいま「PERIOD.」ウィークを開催中！\nニューアルバム「PERIOD.」の収録曲を毎日1曲ずつピックアップしています！\n今日は「基俊介」と「椿泰我」が、\n基俊介のソロ曲「ちゃお!!!!!!!」をPick up！\n\n毎週土曜14:55には、TFM Podcastほか、\n各種音声配信プラットフォームにてアフタートークを配信！\n番組へのメッセージは、ウェブサイトのメッセージフォームから！\n\n番組Webサイト：https://www.tfm.co.jp/podcast/imp\nメッセージフォーム：https://www.tfm.co.jp/f/imp/message\n\nXハッシュタグは「#IMPickup」\nXアカウントは「@7mpickup_tfm」",
       "start_time": "2026-12-25T14:55:00+09:00",
       "end_time": "2026-12-25T15:00:00+09:00",
       "duration_sec": 300,
-      "series_id": "rdk_3a90a249eac8",
+      "series_id": "rdk_986cdebcb912",
       "series_name": "IMP.のIMPickup",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
-      "id": "JOLK-14395265",
-      "service": "radiko:JOLK",
-      "title": "[NHK AM（福岡）] ニュース・気象情報（九州沖縄）",
+      "id": "JOIK-14395038",
+      "service": "radiko:JOIK",
+      "title": "[NHK AM（札幌）] ニュース・気象情報（北海道）",
       "subtitle": "",
       "content": "",
       "start_time": "2026-12-25T14:55:00+09:00",
       "end_time": "2026-12-25T15:00:00+09:00",
       "duration_sec": 300,
-      "series_id": "rdk_a32373767f4e",
-      "series_name": "ニュース・気象情報（九州沖縄）",
+      "series_id": "rdk_50a72b77ebe2",
+      "series_name": "ニュース・気象情報（北海道）",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
       "id": "FMT-14363202",
@@ -7048,21 +6928,6 @@
       "area": "JP27"
     },
     {
-      "id": "NBC-14362949",
-      "service": "radiko:NBC",
-      "title": "[NBCラジオ] 歌謡喫茶・昭和 歳末お客さま大感謝祭！",
-      "subtitle": "杉原徹",
-      "content": "",
-      "start_time": "2026-12-25T15:00:00+09:00",
-      "end_time": "2026-12-25T15:50:00+09:00",
-      "duration_sec": 3000,
-      "series_id": "rdk_ad1817c9d50f",
-      "series_name": "歌謡喫茶・昭和 歳末お客さま大感謝祭！",
-      "episode_name": "",
-      "genre": [],
-      "area": "JP42"
-    },
-    {
       "id": "RN2-14405616",
       "service": "radiko:RN2",
       "title": "[ラジオNIKKEI第2] 判断力の源～一流になるための 脳( ブレイン) ケア～",
@@ -7075,22 +6940,37 @@
       "series_name": "判断力の源～一流になるための 脳( ブレイン) ケア～",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
-      "id": "FMNAGASAKI-14364091",
-      "service": "radiko:FMNAGASAKI",
-      "title": "[FM長崎] Fly-Day Wonder3",
-      "subtitle": "DJ YUYA / 高森順子",
-      "content": "週末に向かう気持ちをアゲていく金曜午後のライブ・プログラム『FW3』。\n番組オリジナルの楽曲チャートを【文明堂総本店 ワンダーチャート】と題し、ランキング1位の予想に参加してくれた方の中から、なんと毎週1名様に文明堂総本店のカステラ（Fly-Day Wonder3の焼き印入り！）をプレゼント！ぜひご参加ください！（詳細はこちら）また、V・ファーレン長崎の選手の声を届ける【ワンダーゴール】のコーナーや、『ギリギリ笑えるレベルでいいんじゃない？』という大喜利コーナー【ギリ大喜利】などの人気コーナーもお楽しみに♪\n\n▽15:00〜 【 文明堂総本店 ワンダーチャート 】\n文明堂総本店 ワンダーチャート\n\n番組Webサイト：http://www.fmnagasaki.co.jp/program/wonder3/\nメッセージフォーム：https://www.fmnagasaki.co.jp/request/\n\nXハッシュタグは「#FW3」\nXアカウントは「@Fly_Day_Wonder3」",
+      "id": "AIR-G-14363813",
+      "service": "radiko:AIR-G",
+      "title": "[AIR-G'（FM北海道）] キンヨウアパートメント",
+      "subtitle": "鈴木彩可",
+      "content": "北海道のある街にあるこのアパートは、いつも楽しいころが繰り広げられている・・・。\nそのアパートの主は、鈴木彩可！\n聴くと、なんか楽しく、元気になれる、そんなビタミン的番組。\n\n▽15:20〜 【 女子が乙女になれる旅、男子も乙女になれる旅 】\n女子が乙女になれる旅、男子も乙女になれる旅\n\n▽15:35〜 【 第4週：突撃！サッポロッティー 】\n突撃！サッポロッティー\n\n番組Webサイト：http://www.air-g.co.jp/kinyouapartment/",
       "start_time": "2026-12-25T15:00:00+09:00",
       "end_time": "2026-12-25T15:55:00+09:00",
       "duration_sec": 3300,
-      "series_id": "rdk_2a9a8a121715",
-      "series_name": "Fly-Day Wonder3",
+      "series_id": "rdk_47251c064839",
+      "series_name": "キンヨウアパートメント",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
+    },
+    {
+      "id": "NORTHWAVE-14363264",
+      "service": "radiko:NORTHWAVE",
+      "title": "[FM NORTH WAVE] READY TO GO！ (#RTG825) (2)",
+      "subtitle": "新井翔",
+      "content": "13:25 ZONE①\n世界で起きた気になる話題をピックアップ！\n14:25 ZONE②\n【 Mix and Mix!! 】\n毎週１アーティストをピックアップし、ノンストップで送る15分のMUSIC MIX TIME！ あなたの「推し曲」も飛び出すかも？\n15:00-15:20\n【 Welcome Aboard 】\nアーティストゲストや新譜特集で、音楽を楽しむ旅へ！音楽の世界に飛び込む20分間。\n15:25 ZONE③\n新井翔が気になる週末情報をピックアップ。週末から来週ウィークデーにかけて道内で行われるライブ情報も。\n16:20-30\n【 What do you sing? 】\n英語の歌詞のあの曲、どんなことを歌っているの？そんな疑問を、DJ新井翔が紐解きます。\n\ntwitterハッシュタグは「#RTG825」\ntwitterアカウントは「@RTG825_north」",
+      "start_time": "2026-12-25T15:00:00+09:00",
+      "end_time": "2026-12-25T17:00:00+09:00",
+      "duration_sec": 7200,
+      "series_id": "rdk_4dc10d8f105e",
+      "series_name": "READY TO GO！ (#RTG825)",
+      "episode_name": "",
+      "genre": [],
+      "area": "JP1"
     },
     {
       "id": "OC2-14305206",
@@ -7105,22 +6985,22 @@
       "series_name": "“集中音”～RELAX～",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
-      "id": "JOLK-14395266",
-      "service": "radiko:JOLK",
-      "title": "[NHK AM（福岡）] ニュース",
+      "id": "JOIK-14395039",
+      "service": "radiko:JOIK",
+      "title": "[NHK AM（札幌）] ニュース",
       "subtitle": "",
       "content": "",
       "start_time": "2026-12-25T15:00:00+09:00",
       "end_time": "2026-12-25T15:05:00+09:00",
       "duration_sec": 300,
-      "series_id": "rdk_85c48eed5c83",
+      "series_id": "rdk_8f3ca83efc88",
       "series_name": "ニュース",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
       "id": "TBS-14380521",
@@ -7452,7 +7332,7 @@
       "series_name": "RaNi Music♪ Afternoon",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
       "id": "r1-270-2026122571628",
@@ -7474,19 +7354,19 @@
       "area": "NHK"
     },
     {
-      "id": "JOLK-14395267",
-      "service": "radiko:JOLK",
-      "title": "[NHK AM（福岡）] まんまる 金曜パートナー大集合！／午後３時台",
+      "id": "JOIK-14395040",
+      "service": "radiko:JOIK",
+      "title": "[NHK AM（札幌）] まんまる 金曜パートナー大集合！／午後３時台",
       "subtitle": "小田井涼平(出演)/きじまりゅうた(出演)/蝶花楼桃花(出演)/松尾剛(司会)",
       "content": "３時台は、料理家きじまりゅうたさんが年末年始によくつくる料理を披露！お便りとリクエストも紹介します。お便り・リクエストは番組のＨＰなどからお寄せください。\n\nこの時間はリスナーの皆さんから寄せられた声とリクエストをお届けします。きょうのお便りテーマは「来年の抱負」。「自炊して得意料理を増やしたい！」といった、来年やってみたいことをぜひお送りください。リクエストのテーマはフリーです。▽お便りは番組のＨＰから。Ｘでは「＃ＮＨＫまんまる」とつけて投稿を。▽リクエストは番組ＨＰ、郵便、ＦＡＸでお寄せ下さい。",
       "start_time": "2026-12-25T15:05:00+09:00",
       "end_time": "2026-12-25T15:45:00+09:00",
       "duration_sec": 2400,
-      "series_id": "rdk_9003eafe3947",
+      "series_id": "rdk_6fbf5fdbe226",
       "series_name": "まんまる 金曜パートナー大集合！／午後３時台",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
       "id": "LFR-14362344",
@@ -7566,34 +7446,19 @@
       "area": "NHK"
     },
     {
-      "id": "JOLK-14395268",
-      "service": "radiko:JOLK",
-      "title": "[NHK AM（福岡）] 気象通報",
+      "id": "JOIK-14395041",
+      "service": "radiko:JOIK",
+      "title": "[NHK AM（札幌）] 気象通報",
       "subtitle": "",
       "content": "",
       "start_time": "2026-12-25T15:45:00+09:00",
       "end_time": "2026-12-25T16:05:00+09:00",
       "duration_sec": 1200,
-      "series_id": "rdk_adc1eb35123d",
+      "series_id": "rdk_0b95fc10fc7e",
       "series_name": "気象通報",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
-    },
-    {
-      "id": "NBC-14362950",
-      "service": "radiko:NBC",
-      "title": "[NBCラジオ] ＮＢＣ５０ニュース",
-      "subtitle": "",
-      "content": "",
-      "start_time": "2026-12-25T15:50:00+09:00",
-      "end_time": "2026-12-25T16:00:00+09:00",
-      "duration_sec": 600,
-      "series_id": "rdk_fd917fb30abf",
-      "series_name": "ＮＢＣ５０ニュース",
-      "episode_name": "",
-      "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
       "id": "OC2-14305207",
@@ -7608,22 +7473,22 @@
       "series_name": "チャージタイム“山﨑由華”",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
-      "id": "FMNAGASAKI-14364092",
-      "service": "radiko:FMNAGASAKI",
-      "title": "[FM長崎] JFNニュース",
+      "id": "AIR-G-14363814",
+      "service": "radiko:AIR-G",
+      "title": "[AIR-G'（FM北海道）] 道新ヘッドラインニュース",
       "subtitle": "",
-      "content": "JFNニュース",
+      "content": "北海道新聞社提供によるニュースをお伝えします。",
       "start_time": "2026-12-25T15:55:00+09:00",
       "end_time": "2026-12-25T16:00:00+09:00",
       "duration_sec": 300,
-      "series_id": "rdk_da8cbc44c7b6",
-      "series_name": "JFNニュース",
+      "series_id": "rdk_41afb0394b45",
+      "series_name": "道新ヘッドラインニュース",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
       "id": "IBS-14281097",
@@ -7641,19 +7506,34 @@
       "area": "JP13"
     },
     {
-      "id": "NBC-14362951",
-      "service": "radiko:NBC",
-      "title": "[NBCラジオ] お誕生日おめでとう",
-      "subtitle": "得丸典子",
-      "content": "",
+      "id": "HBC-14309813",
+      "service": "radiko:HBC",
+      "title": "[ＨＢＣラジオ] POST！POST！POST！",
+      "subtitle": "室谷香菜子",
+      "content": "「私とあなたのお耳に、POST！POST！POST！」\nアナウンサーの堰八紗也佳と室谷香菜子が週替わりで登場。\n「みなさんからの日常メッセージ」「聞きたい音楽」「私のお気に入り」の3つを、\nラジオをお聴きのみなさんのお耳にPOST！お届けします。\nみなさんからのメッセージ、曲のリクエストなど、\npost@hbc.co.jpまでPOST！お待ちしています！\n\n＼HBCラジオ公式X／\n@HBC_radio1287のページ\n\nXハッシュタグは「#hbcradio」\n\nXアカウントは「@HBC_radio1287」",
       "start_time": "2026-12-25T16:00:00+09:00",
-      "end_time": "2026-12-25T16:10:00+09:00",
-      "duration_sec": 600,
-      "series_id": "rdk_e2b855a2dcaa",
-      "series_name": "お誕生日おめでとう",
+      "end_time": "2026-12-25T17:30:00+09:00",
+      "duration_sec": 5400,
+      "series_id": "rdk_454b8844b00f",
+      "series_name": "POST！POST！POST！",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
+    },
+    {
+      "id": "STV-14363742",
+      "service": "radiko:STV",
+      "title": "[ＳＴＶラジオ] ＬＩＶＥ ＤＲＩＶＥ",
+      "subtitle": "村岡啓介 中継：ひろし（しろっぷ） Ｗｅ ａｒｅ レッドイーグルス北海道：吉川のりお 荻野順二",
+      "content": "メール：ld@stv.jp\nXハッシュタグ：#stvradio\nXアカウント：@stvradio",
+      "start_time": "2026-12-25T16:00:00+09:00",
+      "end_time": "2026-12-25T18:00:00+09:00",
+      "duration_sec": 7200,
+      "series_id": "rdk_229c908648dc",
+      "series_name": "ＬＩＶＥ ＤＲＩＶＥ",
+      "episode_name": "",
+      "genre": [],
+      "area": "JP1"
     },
     {
       "id": "RN1-14380938",
@@ -7668,22 +7548,22 @@
       "series_name": "町田徹のふかぼり！",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
-      "id": "FMNAGASAKI-14364093",
-      "service": "radiko:FMNAGASAKI",
-      "title": "[FM長崎] Fly-Day Wonder3",
-      "subtitle": "DJ YUYA / 高森順子",
-      "content": "週末に向かう気持ちをアゲていく金曜午後のライブ・プログラム『FW3』。\n番組オリジナルの楽曲チャートを【文明堂総本店 ワンダーチャート】と題し、ランキング1位の予想に参加してくれた方の中から、なんと毎週1名様に文明堂総本店のカステラ（Fly-Day Wonder3の焼き印入り！）をプレゼント！ぜひご参加ください！（詳細はこちら）また、V・ファーレン長崎の選手の声を届ける【ワンダーゴール】のコーナーや、『ギリギリ笑えるレベルでいいんじゃない？』という大喜利コーナー【ギリ大喜利】などの人気コーナーもお楽しみに♪\n\n▽16:00〜 【 文明堂総本店 ワンダーチャート 】\n文明堂総本店 ワンダーチャート\n\n▽16:05〜 【 ワンダーゴ～ル 】\nV・ファーレン長崎の情報や選手インタビューなどお届けします。\n\n番組Webサイト：http://www.fmnagasaki.co.jp/program/wonder3/\nメッセージフォーム：https://www.fmnagasaki.co.jp/request/\n\nXハッシュタグは「#FW3」\nXアカウントは「@Fly_Day_Wonder3」",
+      "id": "AIR-G-14363815",
+      "service": "radiko:AIR-G",
+      "title": "[AIR-G'（FM北海道）] キンヨウアパートメント",
+      "subtitle": "鈴木彩可",
+      "content": "北海道のある街にあるこのアパートは、いつも楽しいころが繰り広げられている・・・。\nそのアパートの主は、鈴木彩可！\n聴くと、なんか楽しく、元気になれる、そんなビタミン的番組。\n\n番組Webサイト：http://www.air-g.co.jp/kinyouapartment/",
       "start_time": "2026-12-25T16:00:00+09:00",
-      "end_time": "2026-12-25T16:54:00+09:00",
-      "duration_sec": 3240,
-      "series_id": "rdk_2a9a8a121715",
-      "series_name": "Fly-Day Wonder3",
+      "end_time": "2026-12-25T17:30:00+09:00",
+      "duration_sec": 5400,
+      "series_id": "rdk_47251c064839",
+      "series_name": "キンヨウアパートメント",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
       "id": "OC2-14305208",
@@ -7698,7 +7578,7 @@
       "series_name": "“集中音”～ACTIVE～",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
       "id": "TBS-14380522",
@@ -7943,19 +7823,19 @@
       "area": "NHK"
     },
     {
-      "id": "JOLK-14395269",
-      "service": "radiko:JOLK",
-      "title": "[NHK AM（福岡）] ニュース",
+      "id": "JOIK-14395042",
+      "service": "radiko:JOIK",
+      "title": "[NHK AM（札幌）] ニュース",
       "subtitle": "",
       "content": "",
       "start_time": "2026-12-25T16:05:00+09:00",
       "end_time": "2026-12-25T16:10:00+09:00",
       "duration_sec": 300,
-      "series_id": "rdk_85c48eed5c83",
+      "series_id": "rdk_8f3ca83efc88",
       "series_name": "ニュース",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
       "id": "r1-270-2026122571632",
@@ -7975,64 +7855,19 @@
       "area": "NHK"
     },
     {
-      "id": "NBC-14362952",
-      "service": "radiko:NBC",
-      "title": "[NBCラジオ] 小倉・ＩＭＡＬＵの○○玉手箱",
-      "subtitle": "",
-      "content": "",
-      "start_time": "2026-12-25T16:10:00+09:00",
-      "end_time": "2026-12-25T16:25:00+09:00",
-      "duration_sec": 900,
-      "series_id": "rdk_8e410713716c",
-      "series_name": "小倉・ＩＭＡＬＵの○○玉手箱",
-      "episode_name": "",
-      "genre": [],
-      "area": "JP42"
-    },
-    {
-      "id": "JOLK-14395270",
-      "service": "radiko:JOLK",
-      "title": "[NHK AM（福岡）] 【にっぽん列島夕方ラジオ】関西ラジオワイド",
+      "id": "JOIK-14395043",
+      "service": "radiko:JOIK",
+      "title": "[NHK AM（札幌）] 【にっぽん列島夕方ラジオ】関西ラジオワイド",
       "subtitle": "秋鹿真人(司会)/中倉真梨子(司会)/西美和子(ゲスト)",
       "content": "「にっぽん列島夕方ラジオ」午後４時台は毎日、大阪から『関西ラジオワイド』をお送りします。\n\n「ＢＫ記者リポート」「とっておき川柳」などをお送りします。お楽しみに！",
       "start_time": "2026-12-25T16:10:00+09:00",
       "end_time": "2026-12-25T16:55:00+09:00",
       "duration_sec": 2700,
-      "series_id": "rdk_f687fd62e871",
+      "series_id": "rdk_ba41fc966002",
       "series_name": "【にっぽん列島夕方ラジオ】関西ラジオワイド",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
-    },
-    {
-      "id": "NBC-14362953",
-      "service": "radiko:NBC",
-      "title": "[NBCラジオ] ニッポン人物 ア・ラ・１００年",
-      "subtitle": "渡辺克之",
-      "content": "",
-      "start_time": "2026-12-25T16:25:00+09:00",
-      "end_time": "2026-12-25T16:30:00+09:00",
-      "duration_sec": 300,
-      "series_id": "rdk_c3e94a51dd3f",
-      "series_name": "ニッポン人物 ア・ラ・１００年",
-      "episode_name": "",
-      "genre": [],
-      "area": "JP42"
-    },
-    {
-      "id": "NBC-14362954",
-      "service": "radiko:NBC",
-      "title": "[NBCラジオ] あなたにハッピー・メロディ",
-      "subtitle": "だいすけ",
-      "content": "",
-      "start_time": "2026-12-25T16:30:00+09:00",
-      "end_time": "2026-12-25T16:40:00+09:00",
-      "duration_sec": 600,
-      "series_id": "rdk_77dffaa1666a",
-      "series_name": "あなたにハッピー・メロディ",
-      "episode_name": "",
-      "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
       "id": "RN1-14405604",
@@ -8047,7 +7882,7 @@
       "series_name": "世界を解き明かす 地政学ラジオ",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
       "id": "FMJ-14386321",
@@ -8095,21 +7930,6 @@
       "area": "JP27"
     },
     {
-      "id": "NBC-14362955",
-      "service": "radiko:NBC",
-      "title": "[NBCラジオ] スギ薬局グループpresents 増田明美 健やかリーダーズ",
-      "subtitle": "増田明美",
-      "content": "",
-      "start_time": "2026-12-25T16:40:00+09:00",
-      "end_time": "2026-12-25T16:50:00+09:00",
-      "duration_sec": 600,
-      "series_id": "rdk_bdb793743eb2",
-      "series_name": "スギ薬局グループpresents 増田明美 健やかリーダーズ",
-      "episode_name": "",
-      "genre": [],
-      "area": "JP42"
-    },
-    {
       "id": "OBC-14351857",
       "service": "radiko:OBC",
       "title": "[OBCラジオ大阪] Music Melting Pot",
@@ -8140,21 +7960,6 @@
       "area": "JP27"
     },
     {
-      "id": "NBC-14362956",
-      "service": "radiko:NBC",
-      "title": "[NBCラジオ] ＮＢＣ５０ニュース",
-      "subtitle": "",
-      "content": "",
-      "start_time": "2026-12-25T16:50:00+09:00",
-      "end_time": "2026-12-25T16:55:00+09:00",
-      "duration_sec": 300,
-      "series_id": "rdk_fd917fb30abf",
-      "series_name": "ＮＢＣ５０ニュース",
-      "episode_name": "",
-      "genre": [],
-      "area": "JP42"
-    },
-    {
       "id": "OC2-14305209",
       "service": "radiko:OC2",
       "title": "[radiko 耳の自習室] チャージタイム“大島由香里”",
@@ -8167,7 +7972,7 @@
       "series_name": "チャージタイム“大島由香里”",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
       "id": "TBS-14380523",
@@ -8200,21 +8005,6 @@
       "area": "JP27"
     },
     {
-      "id": "FMNAGASAKI-14364094",
-      "service": "radiko:FMNAGASAKI",
-      "title": "[FM長崎] ワタナベケント（株） presents 島って行こうぜ！",
-      "subtitle": "",
-      "content": "長崎県の海に浮かぶ3つの炭鉱。端島（軍艦島）、高島、中ノ島。それぞれの島が持つ歴史を未来へつなぎ、その魅力を再び“掘り起こす”ラジオ番組。興味が湧いたら島に行こうぜ！",
-      "start_time": "2026-12-25T16:54:00+09:00",
-      "end_time": "2026-12-25T17:00:00+09:00",
-      "duration_sec": 360,
-      "series_id": "rdk_14fe7423d3f7",
-      "series_name": "ワタナベケント（株） presents 島って行こうぜ！",
-      "episode_name": "",
-      "genre": [],
-      "area": "JP42"
-    },
-    {
       "id": "r1-270-2026122580294",
       "service": "r1",
       "title": "気象情報・おしらせ・交通情報（関西）",
@@ -8230,34 +8020,19 @@
       "area": "NHK"
     },
     {
-      "id": "NBC-14362957",
-      "service": "radiko:NBC",
-      "title": "[NBCラジオ] さがけいばほっと情報",
+      "id": "JOIK-14395044",
+      "service": "radiko:JOIK",
+      "title": "[NHK AM（札幌）] ニュース・気象情報（北海道）",
       "subtitle": "",
       "content": "",
       "start_time": "2026-12-25T16:55:00+09:00",
-      "end_time": "2026-12-25T17:00:00+09:00",
-      "duration_sec": 300,
-      "series_id": "rdk_da1b5e5c4060",
-      "series_name": "さがけいばほっと情報",
+      "end_time": "2026-12-25T16:59:00+09:00",
+      "duration_sec": 240,
+      "series_id": "rdk_50a72b77ebe2",
+      "series_name": "ニュース・気象情報（北海道）",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
-    },
-    {
-      "id": "JOLK-14395271",
-      "service": "radiko:JOLK",
-      "title": "[NHK AM（福岡）] 気象情報（九州沖縄）",
-      "subtitle": "",
-      "content": "",
-      "start_time": "2026-12-25T16:55:00+09:00",
-      "end_time": "2026-12-25T16:58:00+09:00",
-      "duration_sec": 180,
-      "series_id": "rdk_ff5df8d2f4e5",
-      "series_name": "気象情報（九州沖縄）",
-      "episode_name": "",
-      "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
       "id": "JOAK-14395195",
@@ -8290,34 +8065,19 @@
       "area": "JP27"
     },
     {
-      "id": "JOLK-14395272",
-      "service": "radiko:JOLK",
-      "title": "[NHK AM（福岡）] 交通情報（福岡）",
+      "id": "JOIK-14395045",
+      "service": "radiko:JOIK",
+      "title": "[NHK AM（札幌）] 交通情報（北海道）",
       "subtitle": "",
       "content": "",
-      "start_time": "2026-12-25T16:58:00+09:00",
+      "start_time": "2026-12-25T16:59:00+09:00",
       "end_time": "2026-12-25T17:00:00+09:00",
-      "duration_sec": 120,
-      "series_id": "rdk_50057989b7e6",
-      "series_name": "交通情報（福岡）",
+      "duration_sec": 60,
+      "series_id": "rdk_a5c05d03efd5",
+      "series_name": "交通情報（北海道）",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
-    },
-    {
-      "id": "NBC-14362958",
-      "service": "radiko:NBC",
-      "title": "[NBCラジオ] ニュースパレード",
-      "subtitle": "",
-      "content": "",
-      "start_time": "2026-12-25T17:00:00+09:00",
-      "end_time": "2026-12-25T17:15:00+09:00",
-      "duration_sec": 900,
-      "series_id": "rdk_f277939222b3",
-      "series_name": "ニュースパレード",
-      "episode_name": "",
-      "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
       "id": "RN1-14380940",
@@ -8332,7 +8092,7 @@
       "series_name": "日経電子版NEWS",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
       "id": "RN2-14405618",
@@ -8347,22 +8107,22 @@
       "series_name": "ルミナス tomorrow",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
-      "id": "FMNAGASAKI-14364095",
-      "service": "radiko:FMNAGASAKI",
-      "title": "[FM長崎] Fly-Day Wonder3",
-      "subtitle": "DJ YUYA / 高森順子",
-      "content": "週末に向かう気持ちをアゲていく金曜午後のライブ・プログラム『FW3』。\n番組オリジナルの楽曲チャートを【文明堂総本店 ワンダーチャート】と題し、ランキング1位の予想に参加してくれた方の中から、なんと毎週1名様に文明堂総本店のカステラ（Fly-Day Wonder3の焼き印入り！）をプレゼント！ぜひご参加ください！（詳細はこちら）また、V・ファーレン長崎の選手の声を届ける【ワンダーゴール】のコーナーや、『ギリギリ笑えるレベルでいいんじゃない？』という大喜利コーナー【ギリ大喜利】などの人気コーナーもお楽しみに♪\n\n▽17:00〜 【 文明堂総本店 ワンダーチャート 】\n文明堂総本店 ワンダーチャート\n\n▽17:15〜 【 トラフィックインフォメーション 】\n道路交通情報\n\n▽17:30〜 【 トラフィックインフォメーション 】\n道路交通情報\n\n▽17:40〜 【 ウェザーインフォメーション 】\n天気予報\n\n番組Webサイト：http://www.fmnagasaki.co.jp/program/wonder3/\nメッセージフォーム：https://www.fmnagasaki.co.jp/request/\n\nXハッシュタグは「#FW3」\nXアカウントは「@Fly_Day_Wonder3」",
+      "id": "NORTHWAVE-14363265",
+      "service": "radiko:NORTHWAVE",
+      "title": "[FM NORTH WAVE] 札駅前バンガーズ",
+      "subtitle": "MAXXXINE",
+      "content": "▼17:42-17:52 『POP SOURCE』\n街で話題のポップカルチャーにフォーカス！\n\n▼18:00-18:15 『BANGERS 15』\nMAXXXINEによる15分間のショートDJMIX\n▼18:20-18:40 『ゲストコーナー』\nここでしか聴けないアーティストトークをお届け。\n\n▼18:45-18:55 『MID.α presents Auto Stories』\nグジュアリーなドライブライフを盛り上げる、心が躍るグッドミュージックとともに、心が躍る一台をピックアップ。\n▼19:00-19:10 『Self Love Thing』\nアーティストにとっての「自分らしさ」を通して、あなたの「自分らしさ」を応援。\n\n▼19:15-19:32 『札駅前バンガーズ研究所』\n様々な音楽カルチャーを深掘り！\n\n▼19:32-19:39 『MAXXXINE’S BANGER』\nR&B/HIPHOP DJのマクシーンがバンガー（＝イケてる曲）を紹介！\n【サッポロビール】\n\ntwitterハッシュタグは「#札バ」\ntwitterアカウントは「@SBZ_NORTH」",
       "start_time": "2026-12-25T17:00:00+09:00",
-      "end_time": "2026-12-25T18:00:00+09:00",
-      "duration_sec": 3600,
-      "series_id": "rdk_2a9a8a121715",
-      "series_name": "Fly-Day Wonder3",
+      "end_time": "2026-12-25T20:00:00+09:00",
+      "duration_sec": 10800,
+      "series_id": "rdk_bb7a7083ce20",
+      "series_name": "札駅前バンガーズ",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
       "id": "OC2-14305210",
@@ -8377,22 +8137,22 @@
       "series_name": "“集中音”～RELAX～",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
-      "id": "JOLK-14395273",
-      "service": "radiko:JOLK",
-      "title": "[NHK AM（福岡）] ニュース",
+      "id": "JOIK-14395046",
+      "service": "radiko:JOIK",
+      "title": "[NHK AM（札幌）] ニュース",
       "subtitle": "",
       "content": "",
       "start_time": "2026-12-25T17:00:00+09:00",
       "end_time": "2026-12-25T17:05:00+09:00",
       "duration_sec": 300,
-      "series_id": "rdk_85c48eed5c83",
+      "series_id": "rdk_8f3ca83efc88",
       "series_name": "ニュース",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
       "id": "TBS-14380524",
@@ -8685,19 +8445,19 @@
       "area": "NHK"
     },
     {
-      "id": "JOLK-14395274",
-      "service": "radiko:JOLK",
-      "title": "[NHK AM（福岡）] 【にっぽん列島夕方ラジオ】沖縄熱中倶楽部",
+      "id": "JOIK-14395047",
+      "service": "radiko:JOIK",
+      "title": "[NHK AM（札幌）] 【にっぽん列島夕方ラジオ】沖縄熱中倶楽部",
       "subtitle": "藤木志ぃさー(出演)/渡辺潤(アナウンサー)",
       "content": "沖縄熱中倶楽部１２月号は「首里城正殿復元」特集。復元に尽力した職人たちと舞台裏を振り返り、首里城がつなぐ琉球の歴史や文化に触れながら、１年を締めくくります。\n\n沖縄熱中倶楽部１２月号は「首里城正殿復元」特集。ことしを象徴する出来事となった首里城正殿の復元。番組では完成した首里城を訪ね、来城者の思いを紹介します。さらに、龍頭棟飾の制作責任者・山守隆吾さん、正殿の赤の再現に取り組んだ幸喜淳さんとのトークで、復元の舞台裏に迫ります。後半は首里城復元を契機に改めて注目される琉球の歴史や文化にも注目。首里城がつなぐ歴史や文化を見つめながら、１年を締めくくります。",
       "start_time": "2026-12-25T17:05:00+09:00",
-      "end_time": "2026-12-25T17:55:00+09:00",
-      "duration_sec": 3000,
-      "series_id": "rdk_8424f16bc5da",
+      "end_time": "2026-12-25T17:30:00+09:00",
+      "duration_sec": 1500,
+      "series_id": "rdk_3f156fd69df6",
       "series_name": "【にっぽん列島夕方ラジオ】沖縄熱中倶楽部",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
       "id": "JOAK-14395197",
@@ -8706,8 +8466,8 @@
       "subtitle": "藤木志ぃさー(出演)/渡辺潤(アナウンサー)",
       "content": "沖縄熱中倶楽部１２月号は「首里城正殿復元」特集。復元に尽力した職人たちと舞台裏を振り返り、首里城がつなぐ琉球の歴史や文化に触れながら、１年を締めくくります。\n\n沖縄熱中倶楽部１２月号は「首里城正殿復元」特集。ことしを象徴する出来事となった首里城正殿の復元。番組では完成した首里城を訪ね、来城者の思いを紹介します。さらに、龍頭棟飾の制作責任者・山守隆吾さん、正殿の赤の再現に取り組んだ幸喜淳さんとのトークで、復元の舞台裏に迫ります。後半は首里城復元を契機に改めて注目される琉球の歴史や文化にも注目。首里城がつなぐ歴史や文化を見つめながら、１年を締めくくります。",
       "start_time": "2026-12-25T17:05:00+09:00",
-      "end_time": "2026-12-25T17:55:00+09:00",
-      "duration_sec": 3000,
+      "end_time": "2026-12-25T17:30:00+09:00",
+      "duration_sec": 1500,
       "series_id": "rdk_1871b1ae62cd",
       "series_name": "【にっぽん列島夕方ラジオ】沖縄熱中倶楽部",
       "episode_name": "",
@@ -8727,7 +8487,7 @@
       "series_name": "健康ネットワークneo",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
       "id": "RN2-14405619",
@@ -8742,7 +8502,7 @@
       "series_name": "RaNi's Monthly Playlist",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
       "id": "LFR-14362345",
@@ -8773,21 +8533,6 @@
       "episode_name": "",
       "genre": [],
       "area": "JP13"
-    },
-    {
-      "id": "NBC-14362959",
-      "service": "radiko:NBC",
-      "title": "[NBCラジオ] ＯＮＯＵＥ ＢＡＳＥ",
-      "subtitle": "佐々野宏美",
-      "content": "",
-      "start_time": "2026-12-25T17:15:00+09:00",
-      "end_time": "2026-12-25T18:20:00+09:00",
-      "duration_sec": 3900,
-      "series_id": "rdk_4b706ff193b3",
-      "series_name": "ＯＮＯＵＥ ＢＡＳＥ",
-      "episode_name": "",
-      "genre": [],
-      "area": "JP42"
     },
     {
       "id": "OBC-14351860",
@@ -8835,6 +8580,21 @@
       "area": "JP13"
     },
     {
+      "id": "HBC-14309814",
+      "service": "radiko:HBC",
+      "title": "[ＨＢＣラジオ] ネットワークトゥデイ",
+      "subtitle": "",
+      "content": "今日のニュースをまとめて\n\n＼HBCラジオ公式X／\n@HBC_radio1287のページ\n\nXハッシュタグは「#hbcradio」\n\nXアカウントは「@HBC_radio1287」",
+      "start_time": "2026-12-25T17:30:00+09:00",
+      "end_time": "2026-12-25T17:45:00+09:00",
+      "duration_sec": 900,
+      "series_id": "rdk_1ebc787a26d1",
+      "series_name": "ネットワークトゥデイ",
+      "episode_name": "",
+      "genre": [],
+      "area": "JP1"
+    },
+    {
       "id": "RN1-14405605",
       "service": "radiko:RN1",
       "title": "[ラジオNIKKEI第1] 賢い患者になろう！",
@@ -8847,7 +8607,37 @@
       "series_name": "賢い患者になろう！",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
+    },
+    {
+      "id": "AIR-G-14363816",
+      "service": "radiko:AIR-G",
+      "title": "[AIR-G'（FM北海道）] Happy 泡",
+      "subtitle": "御田真司",
+      "content": "豊かな自然と広大な土地を有する北海道では造り手さんの想いと技術が詰まったこだわりのクラフトビールを造る醸造所がたくさんあります。そんな北海道のクラフトビールの造り手さんや、クラフトビールを提供するビアバーの魅力を御田真司によるナレーションで伝えていく番組です。金曜日の夕方、帰宅して晩酌、帰りに1杯寄っていく。そんな時間帯にクラフトビールで1杯行きたくなるかもしれません。\n\n番組Webサイト：https://www.air-g.co.jp/happyhour/",
+      "start_time": "2026-12-25T17:30:00+09:00",
+      "end_time": "2026-12-25T17:45:00+09:00",
+      "duration_sec": 900,
+      "series_id": "rdk_a283a77d31b8",
+      "series_name": "Happy 泡",
+      "episode_name": "",
+      "genre": [],
+      "area": "JP1"
+    },
+    {
+      "id": "JOIK-14431176",
+      "service": "radiko:JOIK",
+      "title": "[NHK AM（札幌）] ニュース「特別防衛監査 小泉防衛相が会見」関連",
+      "subtitle": "",
+      "content": "",
+      "start_time": "2026-12-25T17:30:00+09:00",
+      "end_time": "2026-12-25T18:00:00+09:00",
+      "duration_sec": 1800,
+      "series_id": "rdk_4b648cc77859",
+      "series_name": "ニュース「特別防衛監査 小泉防衛相が会見」関連",
+      "episode_name": "",
+      "genre": [],
+      "area": "JP1"
     },
     {
       "id": "LFR-14362346",
@@ -8875,6 +8665,21 @@
       "duration_sec": 1500,
       "series_id": "rdk_6a504ebda79c",
       "series_name": "トランスコスモス presents 松任谷正隆の…ちょっと変なこと聞いてもいいですか？",
+      "episode_name": "",
+      "genre": [],
+      "area": "JP13"
+    },
+    {
+      "id": "JOAK-14431177",
+      "service": "radiko:JOAK",
+      "title": "[NHK AM（東京）] ニュース「特別防衛監査 小泉防衛相が会見」関連",
+      "subtitle": "",
+      "content": "",
+      "start_time": "2026-12-25T17:30:00+09:00",
+      "end_time": "2026-12-25T18:00:00+09:00",
+      "duration_sec": 1800,
+      "series_id": "rdk_215bdb0068ce",
+      "series_name": "ニュース「特別防衛監査 小泉防衛相が会見」関連",
       "episode_name": "",
       "genre": [],
       "area": "JP13"
@@ -8972,6 +8777,36 @@
       "area": "NHK"
     },
     {
+      "id": "HBC-14309815",
+      "service": "radiko:HBC",
+      "title": "[ＨＢＣラジオ] フォルティウスTIME",
+      "subtitle": "吉村紗也香 / 室谷香菜子",
+      "content": "＼HBCラジオ公式X／\n@HBC_radio1287のページ\n\nXハッシュタグは「#hbcradio」\n\nXアカウントは「@HBC_radio1287」",
+      "start_time": "2026-12-25T17:45:00+09:00",
+      "end_time": "2026-12-25T18:00:00+09:00",
+      "duration_sec": 900,
+      "series_id": "rdk_889f54041df6",
+      "series_name": "フォルティウスTIME",
+      "episode_name": "",
+      "genre": [],
+      "area": "JP1"
+    },
+    {
+      "id": "AIR-G-14363817",
+      "service": "radiko:AIR-G",
+      "title": "[AIR-G'（FM北海道）] IMAREAL",
+      "subtitle": "森本優 ゲスト: Ado",
+      "content": "年内最後の生放送は「響く！IMAREAL音楽大賞2026」です。今年聞いた楽曲の中でNo.1を教えてください！\nゲストは18時台にAdoさん、19時台にOfficial髭男dismが登場！20時台YOASOBIのコーナーは最終回です。乃木坂46金川紗耶のイマレコ！もあります。\n学校訪問は札幌国際大学と札幌龍谷学園高校吹奏楽部が登場！\nXでの参加は「#イマリアル」で投稿してね！\n\n本日のゲスト： Ado\n\n番組Webサイト：https://www.air-g.co.jp/ima/\nメッセージフォーム：https://www.air-g.co.jp//ima5/\n\nXハッシュタグは「#イマリアル」\nXアカウントは「@airg_ima」",
+      "start_time": "2026-12-25T17:45:00+09:00",
+      "end_time": "2026-12-25T18:55:00+09:00",
+      "duration_sec": 4200,
+      "series_id": "rdk_8217d743f9ec",
+      "series_name": "IMAREAL",
+      "episode_name": "",
+      "genre": [],
+      "area": "JP1"
+    },
+    {
       "id": "OBC-14351862",
       "service": "radiko:OBC",
       "title": "[OBCラジオ大阪] 「かぜとゆき」幸せ配達便",
@@ -9014,7 +8849,7 @@
       "series_name": "ミュージックアプリ",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
       "id": "OC2-14305211",
@@ -9029,7 +8864,7 @@
       "series_name": "チャージタイム“安元洋貴＆白石晴香”",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
       "id": "QRR-14363035",
@@ -9077,21 +8912,6 @@
       "area": "JP27"
     },
     {
-      "id": "JOLK-14395275",
-      "service": "radiko:JOLK",
-      "title": "[NHK AM（福岡）] 気象情報（九州沖縄）",
-      "subtitle": "",
-      "content": "",
-      "start_time": "2026-12-25T17:55:00+09:00",
-      "end_time": "2026-12-25T17:58:00+09:00",
-      "duration_sec": 180,
-      "series_id": "rdk_ff5df8d2f4e5",
-      "series_name": "気象情報（九州沖縄）",
-      "episode_name": "",
-      "genre": [],
-      "area": "JP42"
-    },
-    {
       "id": "FMT-14363207",
       "service": "radiko:FMT",
       "title": "[TOKYO FM] TOKYO FM Navi",
@@ -9102,21 +8922,6 @@
       "duration_sec": 300,
       "series_id": "rdk_42c55bb9ce37",
       "series_name": "TOKYO FM Navi",
-      "episode_name": "",
-      "genre": [],
-      "area": "JP13"
-    },
-    {
-      "id": "JOAK-14395198",
-      "service": "radiko:JOAK",
-      "title": "[NHK AM（東京）] 気象情報・交通情報（関東）",
-      "subtitle": "",
-      "content": "",
-      "start_time": "2026-12-25T17:55:00+09:00",
-      "end_time": "2026-12-25T18:00:00+09:00",
-      "duration_sec": 300,
-      "series_id": "rdk_1e8b10289a9b",
-      "series_name": "気象情報・交通情報（関東）",
       "episode_name": "",
       "genre": [],
       "area": "JP13"
@@ -9152,19 +8957,34 @@
       "area": "JP27"
     },
     {
-      "id": "JOLK-14395276",
-      "service": "radiko:JOLK",
-      "title": "[NHK AM（福岡）] 交通情報（福岡）",
+      "id": "HBC-14309816",
+      "service": "radiko:HBC",
+      "title": "[ＨＢＣラジオ] ＨＢＣトワイライトニュース",
       "subtitle": "",
-      "content": "",
-      "start_time": "2026-12-25T17:58:00+09:00",
-      "end_time": "2026-12-25T18:00:00+09:00",
-      "duration_sec": 120,
-      "series_id": "rdk_50057989b7e6",
-      "series_name": "交通情報（福岡）",
+      "content": "「今日1日の出来事を知りたいなら、HBCトワイライトニュースで。」\n\nHBCアナウンサーが日替わりで登場し、今日1日の主なニュースをまとめてをお届けします。\n\nまた、最新の天気情報・道路情報もチェックできます。\n\n＼HBCラジオ公式X／\n@HBC_radio1287のページ\n\nXハッシュタグは「#hbcradio」\n\nXアカウントは「@HBC_radio1287」",
+      "start_time": "2026-12-25T18:00:00+09:00",
+      "end_time": "2026-12-25T18:30:00+09:00",
+      "duration_sec": 1800,
+      "series_id": "rdk_2a0a782b6e01",
+      "series_name": "ＨＢＣトワイライトニュース",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
+    },
+    {
+      "id": "STV-14363743",
+      "service": "radiko:STV",
+      "title": "[ＳＴＶラジオ] ＲＡＤＩＯシャイン！",
+      "subtitle": "宮崎愛瑠 西尾優希 五百住有希 竹井愛乃 佐々木美波 瀬賀凜太郎",
+      "content": "Xハッシュタグ：#stvradio\nXアカウント：@stvradio",
+      "start_time": "2026-12-25T18:00:00+09:00",
+      "end_time": "2026-12-25T18:20:00+09:00",
+      "duration_sec": 1200,
+      "series_id": "rdk_a1bbb67c3065",
+      "series_name": "ＲＡＤＩＯシャイン！",
+      "episode_name": "",
+      "genre": [],
+      "area": "JP1"
     },
     {
       "id": "RN1-14405607",
@@ -9179,22 +8999,7 @@
       "series_name": "DJ KOO×REBOOT THE WORLD",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
-    },
-    {
-      "id": "FMNAGASAKI-14364096",
-      "service": "radiko:FMNAGASAKI",
-      "title": "[FM長崎] Fly-Day Wonder3",
-      "subtitle": "DJ YUYA / 高森順子",
-      "content": "週末に向かう気持ちをアゲていく金曜午後のライブ・プログラム『FW3』。\n番組オリジナルの楽曲チャートを【文明堂総本店 ワンダーチャート】と題し、ランキング1位の予想に参加してくれた方の中から、なんと毎週1名様に文明堂総本店のカステラ（Fly-Day Wonder3の焼き印入り！）をプレゼント！ぜひご参加ください！（詳細はこちら）また、V・ファーレン長崎の選手の声を届ける【ワンダーゴール】のコーナーや、『ギリギリ笑えるレベルでいいんじゃない？』という大喜利コーナー【ギリ大喜利】などの人気コーナーもお楽しみに♪\n\n▽18:00〜 【 文明堂総本店 ワンダーチャート 】\n文明堂総本店 ワンダーチャート\n\n▽18:15〜 【 トラフィックインフォメーション 】\n道路交通情報\n\n▽18:30〜 【 トラフィックインフォメーション 】\n道路交通情報\n\n番組Webサイト：http://www.fmnagasaki.co.jp/program/wonder3/\nメッセージフォーム：https://www.fmnagasaki.co.jp/request/\n\nXハッシュタグは「#FW3」\nXアカウントは「@Fly_Day_Wonder3」",
-      "start_time": "2026-12-25T18:00:00+09:00",
-      "end_time": "2026-12-25T18:45:00+09:00",
-      "duration_sec": 2700,
-      "series_id": "rdk_2a9a8a121715",
-      "series_name": "Fly-Day Wonder3",
-      "episode_name": "",
-      "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
       "id": "OC2-14305212",
@@ -9209,22 +9014,22 @@
       "series_name": "“集中音”～ACTIVE～",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
-      "id": "JOLK-14395277",
-      "service": "radiko:JOLK",
-      "title": "[NHK AM（福岡）] ニュース",
+      "id": "JOIK-14395050",
+      "service": "radiko:JOIK",
+      "title": "[NHK AM（札幌）] ニュース",
       "subtitle": "",
       "content": "",
       "start_time": "2026-12-25T18:00:00+09:00",
       "end_time": "2026-12-25T18:05:00+09:00",
       "duration_sec": 300,
-      "series_id": "rdk_85c48eed5c83",
+      "series_id": "rdk_8f3ca83efc88",
       "series_name": "ニュース",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
       "id": "JOAK-FM-14395402",
@@ -9239,7 +9044,7 @@
       "series_name": "マイ・フェイバリット・アルバム「フェイクワールドワンダーランド」きのこ帝国",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
       "id": "TBS-14380524",
@@ -9567,19 +9372,19 @@
       "area": "NHK"
     },
     {
-      "id": "JOLK-14395278",
-      "service": "radiko:JOLK",
-      "title": "[NHK AM（福岡）] Ｎらじ",
+      "id": "JOIK-14395051",
+      "service": "radiko:JOIK",
+      "title": "[NHK AM（札幌）] Ｎらじ",
       "subtitle": "",
       "content": "",
       "start_time": "2026-12-25T18:05:00+09:00",
       "end_time": "2026-12-25T18:50:00+09:00",
       "duration_sec": 2700,
-      "series_id": "rdk_33fca85762c9",
+      "series_id": "rdk_309f46fba11e",
       "series_name": "Ｎらじ",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
       "id": "WBS-14380653",
@@ -9597,19 +9402,19 @@
       "area": "JP27"
     },
     {
-      "id": "NBC-14362960",
-      "service": "radiko:NBC",
-      "title": "[NBCラジオ] ＮＢＣミューズハーツＮＥＯ",
+      "id": "STV-14363744",
+      "service": "radiko:STV",
+      "title": "[ＳＴＶラジオ] 中央競馬 Ｇを狙え！！",
       "subtitle": "",
-      "content": "",
+      "content": "Xハッシュタグ：#stvradio\nXアカウント：@stvradio",
       "start_time": "2026-12-25T18:20:00+09:00",
-      "end_time": "2026-12-25T18:28:00+09:00",
-      "duration_sec": 480,
-      "series_id": "rdk_a743d99a975e",
-      "series_name": "ＮＢＣミューズハーツＮＥＯ",
+      "end_time": "2026-12-25T18:30:00+09:00",
+      "duration_sec": 600,
+      "series_id": "rdk_15ceb86f49c4",
+      "series_name": "中央競馬 Ｇを狙え！！",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
       "id": "OBC-14351864",
@@ -9657,19 +9462,34 @@
       "area": "JP13"
     },
     {
-      "id": "NBC-14362961",
-      "service": "radiko:NBC",
-      "title": "[NBCラジオ] 純烈・スーパー銭湯！！",
-      "subtitle": "純烈",
-      "content": "",
-      "start_time": "2026-12-25T18:28:00+09:00",
+      "id": "HBC-14309817",
+      "service": "radiko:HBC",
+      "title": "[ＨＢＣラジオ] こずゑの速報!ファイターズDEナイト!!",
+      "subtitle": "斉藤こずゑ",
+      "content": "⚾ファイターズ熱烈応援宣言！⚾ファイターズ情報盛り沢山でお送りします！\n応援メッセージお待ちしています！！\nFAX : 011-232-1287\nメール : bb@hbc.co.jp\n\n番組ホームページはこちら\n\n番組facebookページはこちら\n\n＼番組公式X／\n@denight_hbcのページ\n\n⚾Xハッシュタグは「#ファイターズDEナイト」・「#hbcradio」\n⚾Xアカウントは「@denight_hbc」・「@HBC_radio1287」",
+      "start_time": "2026-12-25T18:30:00+09:00",
       "end_time": "2026-12-25T18:45:00+09:00",
-      "duration_sec": 1020,
-      "series_id": "rdk_34c39a52c61f",
-      "series_name": "純烈・スーパー銭湯！！",
+      "duration_sec": 900,
+      "series_id": "rdk_3659847339e6",
+      "series_name": "こずゑの速報!ファイターズDEナイト!!",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
+    },
+    {
+      "id": "STV-14363745",
+      "service": "radiko:STV",
+      "title": "[ＳＴＶラジオ] パックンマックンの笑って覚える英会話",
+      "subtitle": "パックンマックン",
+      "content": "Xハッシュタグ：#stvradio\nXアカウント：@stvradio",
+      "start_time": "2026-12-25T18:30:00+09:00",
+      "end_time": "2026-12-25T18:45:00+09:00",
+      "duration_sec": 900,
+      "series_id": "rdk_ad9c745169b3",
+      "series_name": "パックンマックンの笑って覚える英会話",
+      "episode_name": "",
+      "genre": [],
+      "area": "JP1"
     },
     {
       "id": "RN1-14380944",
@@ -9684,7 +9504,7 @@
       "series_name": "エイアイ界隈",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
       "id": "FMT-14363210",
@@ -9732,19 +9552,34 @@
       "area": "JP27"
     },
     {
-      "id": "NBC-14362962",
-      "service": "radiko:NBC",
-      "title": "[NBCラジオ] みんなの音楽室",
+      "id": "HBC-14309818",
+      "service": "radiko:HBC",
+      "title": "[ＨＢＣラジオ] みんなの音楽室",
       "subtitle": "坂口愛美",
-      "content": "",
+      "content": "音楽を楽しみ、仲間との絆を深める場としての学校の\n「音楽室」をコンセプトにした番組です。\n\nリスナーからは大好きな音楽を「みんなのリクエスト」として募集します。\n応援歌やあの頃の自分に届けたい歌、未来の自分に聴かせたい歌、\n友達に贈りたい歌など、ジャンルを問いません！\n\nさらに、民音「学校コンサート」と連動した企画を定期的に実施！\n被災地や過疎地で開催された「学校コンサート」の模様を、\n生徒や地域の若者たちの声とともにお届けします。\n\nメール : mo@joqr.net\n\n＼HBCラジオ公式X／\n@HBC_radio1287のページ\n\nXハッシュタグは「#hbcradio」\n\nXアカウントは「@HBC_radio1287」",
       "start_time": "2026-12-25T18:45:00+09:00",
       "end_time": "2026-12-25T19:00:00+09:00",
       "duration_sec": 900,
-      "series_id": "rdk_49660a3fde88",
+      "series_id": "rdk_cd839a19d84e",
       "series_name": "みんなの音楽室",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
+    },
+    {
+      "id": "STV-14363746",
+      "service": "radiko:STV",
+      "title": "[ＳＴＶラジオ] 「かぜとゆき」幸せ配達便",
+      "subtitle": "",
+      "content": "Xハッシュタグ：#stvradio\nXアカウント：@stvradio",
+      "start_time": "2026-12-25T18:45:00+09:00",
+      "end_time": "2026-12-25T19:00:00+09:00",
+      "duration_sec": 900,
+      "series_id": "rdk_602e0079f1ea",
+      "series_name": "「かぜとゆき」幸せ配達便",
+      "episode_name": "",
+      "genre": [],
+      "area": "JP1"
     },
     {
       "id": "RN1-14380945",
@@ -9759,22 +9594,7 @@
       "series_name": "ニュースフォレスト",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
-    },
-    {
-      "id": "FMNAGASAKI-14364097",
-      "service": "radiko:FMNAGASAKI",
-      "title": "[FM長崎] 創成館 Wings ウルトラ フライデー HYPER MAX!!",
-      "subtitle": "平川歩美",
-      "content": "“プリンシパル奥田”こと創成館高等学校の奥田校長と、FM長崎の平川歩美による軽快なトークをノンストップでお届けします！",
-      "start_time": "2026-12-25T18:45:00+09:00",
-      "end_time": "2026-12-25T19:00:00+09:00",
-      "duration_sec": 900,
-      "series_id": "rdk_567a9ac7bebb",
-      "series_name": "創成館 Wings ウルトラ フライデー HYPER MAX!!",
-      "episode_name": "",
-      "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
       "id": "QRR-14363036",
@@ -9879,22 +9699,22 @@
       "series_name": "チャージタイム“加藤 柊（Rain Tree）”",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
-      "id": "JOLK-14395279",
-      "service": "radiko:JOLK",
-      "title": "[NHK AM（福岡）] ニュース・気象情報・あすの暦（福岡地方）",
+      "id": "JOIK-14395052",
+      "service": "radiko:JOIK",
+      "title": "[NHK AM（札幌）] ニュース・交通情報・気象情報（北海道）",
       "subtitle": "",
       "content": "",
       "start_time": "2026-12-25T18:50:00+09:00",
-      "end_time": "2026-12-25T18:58:00+09:00",
-      "duration_sec": 480,
-      "series_id": "rdk_43da5be2383a",
-      "series_name": "ニュース・気象情報・あすの暦（福岡地方）",
+      "end_time": "2026-12-25T19:00:00+09:00",
+      "duration_sec": 600,
+      "series_id": "rdk_eea7745d4788",
+      "series_name": "ニュース・交通情報・気象情報（北海道）",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
       "id": "JOAK-FM-14395403",
@@ -9909,7 +9729,7 @@
       "series_name": "ニュース・気象情報・交通情報（関東）",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
       "id": "r1-270-2026122580297",
@@ -9925,6 +9745,21 @@
       "episode_name": "2026年12月25日午後06時55分",
       "genre": [],
       "area": "NHK"
+    },
+    {
+      "id": "AIR-G-14363818",
+      "service": "radiko:AIR-G",
+      "title": "[AIR-G'（FM北海道）] 道新ヘッドラインニュース",
+      "subtitle": "",
+      "content": "北海道新聞社提供によるニュースをお伝えします",
+      "start_time": "2026-12-25T18:55:00+09:00",
+      "end_time": "2026-12-25T19:00:00+09:00",
+      "duration_sec": 300,
+      "series_id": "rdk_41afb0394b45",
+      "series_name": "道新ヘッドラインニュース",
+      "episode_name": "",
+      "genre": [],
+      "area": "JP1"
     },
     {
       "id": "INT-14363535",
@@ -9987,34 +9822,34 @@
       "area": "JP27"
     },
     {
-      "id": "JOLK-14395280",
-      "service": "radiko:JOLK",
-      "title": "[NHK AM（福岡）] 交通情報（福岡）",
-      "subtitle": "",
-      "content": "",
-      "start_time": "2026-12-25T18:58:00+09:00",
-      "end_time": "2026-12-25T19:00:00+09:00",
-      "duration_sec": 120,
-      "series_id": "rdk_50057989b7e6",
-      "series_name": "交通情報（福岡）",
+      "id": "HBC-14309819",
+      "service": "radiko:HBC",
+      "title": "[ＨＢＣラジオ] 荻上チキ・Session",
+      "subtitle": "荻上チキ",
+      "content": "＼HBCラジオ公式X／\n@HBC_radio1287のページ\n\nXハッシュタグは「#hbcradio」\n\nXアカウントは「@HBC_radio1287」",
+      "start_time": "2026-12-25T19:00:00+09:00",
+      "end_time": "2026-12-25T20:00:00+09:00",
+      "duration_sec": 3600,
+      "series_id": "rdk_9d791fa8ef9a",
+      "series_name": "荻上チキ・Session",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
-      "id": "NBC-14362963",
-      "service": "radiko:NBC",
-      "title": "[NBCラジオ] 鶴光の噂のゴールデンリクエスト",
-      "subtitle": "笑福亭鶴光／田中美和子",
-      "content": "",
+      "id": "STV-14363747",
+      "service": "radiko:STV",
+      "title": "[ＳＴＶラジオ] ＦＲＩＤＡＹ ＭＵＳＩＣ★ＡＴＴＡＣＫ",
+      "subtitle": "五十嵐浩晃",
+      "content": "ma@stv.jp\nXハッシュタグ：#stvradio\nXアカウント：@stvradio",
       "start_time": "2026-12-25T19:00:00+09:00",
-      "end_time": "2026-12-25T21:00:00+09:00",
-      "duration_sec": 7200,
-      "series_id": "rdk_ec08979b2d2f",
-      "series_name": "鶴光の噂のゴールデンリクエスト",
+      "end_time": "2026-12-25T22:00:00+09:00",
+      "duration_sec": 10800,
+      "series_id": "rdk_dba96dc0bbb0",
+      "series_name": "ＦＲＩＤＡＹ ＭＵＳＩＣ★ＡＴＴＡＣＫ",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
       "id": "RN1-14405608",
@@ -10029,7 +9864,7 @@
       "series_name": "GINZA CROSSING Talk ～時代の開拓者たち～",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
       "id": "RN2-14380922",
@@ -10044,22 +9879,22 @@
       "series_name": "放送休止中",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
-      "id": "FMNAGASAKI-14364098",
-      "service": "radiko:FMNAGASAKI",
-      "title": "[FM長崎] Liko House",
-      "subtitle": "MAI / 京介",
-      "content": "舞台はタレントや俳優として活動する若者や就活生、アナウンサー志望の大学生が住む「LikoHouseリコハウス」というシェアハウスのリビング。\n訪れたゲストとのお喋りやステキな音楽、リスナーからの情報をもとに長崎の様々なスポットをリポートします。\n夢に向かって頑張る若者を応援したくなる新感覚のラジオ番組です。\n\n番組Webサイト：https://lit.link/likohouse2204\n\nXハッシュタグは「#リコハウス」\nXアカウントは「@likohouse_fm」",
+      "id": "AIR-G-14363819",
+      "service": "radiko:AIR-G",
+      "title": "[AIR-G'（FM北海道）] IMAREAL",
+      "subtitle": "森本優",
+      "content": "年内最後の生放送は「響く！IMAREAL音楽大賞2026」です。今年聞いた楽曲の中でNo.1を教えてください！\nゲストは18時台にAdoさん、19時台にOfficial髭男dismが登場！20時台YOASOBIのコーナーは最終回です。乃木坂46金川紗耶のイマレコ！もあります。\n学校訪問は札幌国際大学と札幌龍谷学園高校吹奏楽部が登場！\nXでの参加は「#イマリアル」で投稿してね！\n\n▽19:17〜 【 スクールストライク 】\nスクールストライク\n\n▽19:40〜 【 メガリアル 】\nメガリアル\n\n番組Webサイト：https://www.air-g.co.jp/ima/\nメッセージフォーム：https://www.air-g.co.jp//ima5/\n\nXハッシュタグは「#イマリアル」\nXアカウントは「@airg_ima」",
       "start_time": "2026-12-25T19:00:00+09:00",
-      "end_time": "2026-12-25T19:30:00+09:00",
-      "duration_sec": 1800,
-      "series_id": "rdk_9909da408898",
-      "series_name": "Liko House",
+      "end_time": "2026-12-25T20:00:00+09:00",
+      "duration_sec": 3600,
+      "series_id": "rdk_8217d743f9ec",
+      "series_name": "IMAREAL",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
       "id": "OC2-14305214",
@@ -10074,22 +9909,22 @@
       "series_name": "“集中音”～RELAX～",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
-      "id": "JOLK-14395281",
-      "service": "radiko:JOLK",
-      "title": "[NHK AM（福岡）] ニュース ＮＨＫきょうのニュース",
+      "id": "JOIK-14395053",
+      "service": "radiko:JOIK",
+      "title": "[NHK AM（札幌）] ニュース ＮＨＫきょうのニュース",
       "subtitle": "",
       "content": "",
       "start_time": "2026-12-25T19:00:00+09:00",
       "end_time": "2026-12-25T19:30:00+09:00",
       "duration_sec": 1800,
-      "series_id": "rdk_37edac92c4b8",
+      "series_id": "rdk_6023661c0e81",
       "series_name": "ニュース ＮＨＫきょうのニュース",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
       "id": "JOAK-FM-14395404",
@@ -10104,7 +9939,7 @@
       "series_name": "ニュース ＮＨＫきょうのニュース",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
       "id": "TBS-14380524",
@@ -10438,37 +10273,22 @@
       "series_name": "りん競馬in虎ノ門",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
-      "id": "FMNAGASAKI-14364099",
-      "service": "radiko:FMNAGASAKI",
-      "title": "[FM長崎] いきものがかりのRadio meets",
-      "subtitle": "",
-      "content": "2026年春\nメジャーデビュー20周年の節目に\nいきものがかり\nラジオはじめます！\n\nそれぞれがそれぞれに、続けて来たラジオ\nココでふたりが集いパワーアップ\n\n【いきものがかりのRadio meets】\n\nふたりがこれまで紡いできた音楽はもちろん\nいきものがかり以前、いきものがかり以後に、\n出合い触れて感じてきたメロディや詩について\nそれぞれの【想い】を明かし合います\n\nときにふたりで\nときにお客さまを迎えて\n\nだいすきな音楽の話\nラジオの前のあなたも一緒にしませんか？\n\n★募集！\n・「あなたにとって出逢い＆別れの曲」と言えば？！どんなエピソードがありますか？\n・「チチとハハが聴いていたアノ曲！」、親御さん直伝、今は自分も聴いている曲教えて！\n・「何かあると、つい聞いちゃう曲」、どんなときになんの曲を聴いていますか？\n・「いきものがかりに聴きたい！」、この曲のアノ部分って・・・？\n\n番組Webサイト：https://jfn-pods.com/program/300013348\nメッセージフォーム：https://form.jfn.co.jp/radiomeets/message",
-      "start_time": "2026-12-25T19:30:00+09:00",
-      "end_time": "2026-12-25T19:55:00+09:00",
-      "duration_sec": 1500,
-      "series_id": "rdk_0510c473a6a9",
-      "series_name": "いきものがかりのRadio meets",
-      "episode_name": "",
-      "genre": [],
-      "area": "JP42"
-    },
-    {
-      "id": "JOLK-14395282",
-      "service": "radiko:JOLK",
-      "title": "[NHK AM（福岡）] ＮＨＫやさしいことばニュース",
+      "id": "JOIK-14395054",
+      "service": "radiko:JOIK",
+      "title": "[NHK AM（札幌）] ＮＨＫやさしいことばニュース",
       "subtitle": "",
       "content": "",
       "start_time": "2026-12-25T19:30:00+09:00",
       "end_time": "2026-12-25T19:35:00+09:00",
       "duration_sec": 300,
-      "series_id": "rdk_4f83950283b7",
+      "series_id": "rdk_1c570bfa6c7c",
       "series_name": "ＮＨＫやさしいことばニュース",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
       "id": "FMT-14363212",
@@ -10583,19 +10403,19 @@
       "area": "NHK"
     },
     {
-      "id": "JOLK-14395283",
-      "service": "radiko:JOLK",
-      "title": "[NHK AM（福岡）] まいにち朗読「ラジオも秀吉！新書太閤記」 第１９５回",
+      "id": "JOIK-14395055",
+      "service": "radiko:JOIK",
+      "title": "[NHK AM（札幌）] まいにち朗読「ラジオも秀吉！新書太閤記」 第１９５回",
       "subtitle": "梅原裕一郎(朗読)/まつだ志緒理(朗読)/礒野佑子(語り)",
       "content": "【朗読】梅原裕一郎，まつだ志緒理，【語り】礒野佑子\n\n久しぶりに姫路に帰還した秀吉。老母や寧子と穏やかな時間を過ごした後、一族の三好武蔵守に民との向き合い方について語る。",
       "start_time": "2026-12-25T19:35:00+09:00",
       "end_time": "2026-12-25T19:50:00+09:00",
       "duration_sec": 900,
-      "series_id": "rdk_7de7d4a94ee7",
+      "series_id": "rdk_d678e1aa1557",
       "series_name": "まいにち朗読「ラジオも秀吉！新書太閤記」",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
       "id": "r1-270-2026122571650",
@@ -10627,22 +10447,22 @@
       "series_name": "チャージタイム“サッシャ”",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
-      "id": "JOLK-14395284",
-      "service": "radiko:JOLK",
-      "title": "[NHK AM（福岡）] 安心ラジオ 暖冬でも一時的に大雪のおそれ 注意を",
+      "id": "JOIK-14395056",
+      "service": "radiko:JOIK",
+      "title": "[NHK AM（札幌）] 安心ラジオ 暖冬でも一時的に大雪のおそれ 注意を",
       "subtitle": "原田裕和",
       "content": "エルニーニョ現象の影響もあり、この冬は、全国的に気温が高く、暖冬が見込まれる一方、強い寒気が流れ込めば、一時的に大雪になるおそれもあります。詳しくお伝えします。\n\n気象庁は、異常気象の要因の一つとされる「エルニーニョ現象」が過去最大の強さとなっていて、ピークを迎えつつあるとしています。「エルニーニョ現象」の影響もあり、この冬は、全国的に気温が高く、暖冬が見込まれる一方、強い寒気が流れ込めば、一時的に大雪になるおそれもあります。詳しくお伝えします。",
       "start_time": "2026-12-25T19:50:00+09:00",
       "end_time": "2026-12-25T19:55:00+09:00",
       "duration_sec": 300,
-      "series_id": "rdk_19d78eb2f4be",
+      "series_id": "rdk_c5476852db62",
       "series_name": "安心ラジオ 暖冬でも一時的に大雪のおそれ 注意を",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
       "id": "r1-270-2026122580298",
@@ -10660,34 +10480,19 @@
       "area": "NHK"
     },
     {
-      "id": "FMNAGASAKI-14364100",
-      "service": "radiko:FMNAGASAKI",
-      "title": "[FM長崎] JFNニュース",
-      "subtitle": "",
-      "content": "JFNニュース",
-      "start_time": "2026-12-25T19:55:00+09:00",
-      "end_time": "2026-12-25T20:00:00+09:00",
-      "duration_sec": 300,
-      "series_id": "rdk_da8cbc44c7b6",
-      "series_name": "JFNニュース",
-      "episode_name": "",
-      "genre": [],
-      "area": "JP42"
-    },
-    {
-      "id": "JOLK-14395285",
-      "service": "radiko:JOLK",
-      "title": "[NHK AM（福岡）] ニュース・気象情報（九州沖縄）",
+      "id": "JOIK-14395057",
+      "service": "radiko:JOIK",
+      "title": "[NHK AM（札幌）] ニュース・気象情報（北海道）",
       "subtitle": "",
       "content": "",
       "start_time": "2026-12-25T19:55:00+09:00",
       "end_time": "2026-12-25T20:00:00+09:00",
       "duration_sec": 300,
-      "series_id": "rdk_a32373767f4e",
-      "series_name": "ニュース・気象情報（九州沖縄）",
+      "series_id": "rdk_50a72b77ebe2",
+      "series_name": "ニュース・気象情報（北海道）",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
       "id": "FMT-14363213",
@@ -10735,6 +10540,21 @@
       "area": "JP27"
     },
     {
+      "id": "HBC-14309820",
+      "service": "radiko:HBC",
+      "title": "[ＨＢＣラジオ] BACKSTAGE PASS",
+      "subtitle": "ワタナベシンゴ（THE BOYS&GIRLS） / 佐藤舞",
+      "content": "北海道在住・出身アーティストが\n期間限定でメインMCを務める音楽番組！\nアーティストのルーツやプレイリスト、\nさらには、音楽とはちょっとかけ離れた\n“マイフェイバリットなコト・モノ”など、\nそのアーティストの裏側まで立ち入ることができる番組です。\n\n第17弾のメインMCは、\n結成15周年の札幌在住バンド\n「THE BOYS&GIRLS」ワタナベシンゴが担当！\n\nメール : pass@hbc.co.jp\n\n番組ホームページはこちら💻\n\n▽番組X▽\n\n@hbc_passのページ\n\nXハッシュタグは「#BACKSTAGEPASS」・「#hbcradio」\nXアカウントは「@hbc_pass」・「@HBC_radio1287」",
+      "start_time": "2026-12-25T20:00:00+09:00",
+      "end_time": "2026-12-25T21:00:00+09:00",
+      "duration_sec": 3600,
+      "series_id": "rdk_e3ab401f4b13",
+      "series_name": "BACKSTAGE PASS",
+      "episode_name": "",
+      "genre": [],
+      "area": "JP1"
+    },
+    {
       "id": "RN1-14405610",
       "service": "radiko:RN1",
       "title": "[ラジオNIKKEI第1] うまきんⅢ",
@@ -10747,22 +10567,37 @@
       "series_name": "うまきんⅢ",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
-      "id": "FMNAGASAKI-14364101",
-      "service": "radiko:FMNAGASAKI",
-      "title": "[FM長崎] 野中ここなのノナカの野望",
-      "subtitle": "",
-      "content": "長崎出身の声優：野中ここなが日本を知り尽くし、都道府県の知識を高めてゆく「野中ここなのノナカの野望」。\n対面ゲストやコメントゲスト、リスナーの情報・メッセージなどから、都道府県あるあるや観光スポット、グルメ情報などをインプットして行きます！\n野中ここなの“都道府県力”を高めるにはアナタの力が必要不可欠！\n素敵な日本を再発見！パーソナリティ、ゲスト、リスナーが三位一体となって「ノナカの野望」を実現することはできるのか？\nメンバーシップでは、特別コンテンツとして野中ここながその回にクローズアップした都道府県のテストに挑戦・・・果たして。\nスペシャルプランでは、クローズアップした都道府県を舞台にした脚本を野中ここなが「朗読劇」を熱演します！\nあらゆる形で都道府県を制覇！「野中ここなのノナカの野望」どうぞお楽しみに！\n\n番組Webサイト：https://audee-membership.jp/cocona-nonaka\nメッセージフォーム：https://www.tfm.co.jp/f/cocona-nonaka/message",
+      "id": "AIR-G-14363820",
+      "service": "radiko:AIR-G",
+      "title": "[AIR-G'（FM北海道）] IMAREAL",
+      "subtitle": "森本優",
+      "content": "年内最後の生放送は「響く！IMAREAL音楽大賞2026」です。今年聞いた楽曲の中でNo.1を教えてください！\nゲストは18時台にAdoさん、19時台にOfficial髭男dismが登場！20時台YOASOBIのコーナーは最終回です。乃木坂46金川紗耶のイマレコ！もあります。\n学校訪問は札幌国際大学と札幌龍谷学園高校吹奏楽部が登場！\nXでの参加は「#イマリアル」で投稿してね！\n\n▽20:07〜 【 もぐごく部 Supported by Calbee 】\n奇数週はCalbeeとコラボして商品開発をしたり最新商品を紹介しています！偶数週は最新のもぐごく商品をピックアップ！\n\n▽20:40〜 【 イマレコ！ 】\nIMAREALが推薦するアーティストが楽しくおしゃべりするコーナー。奇数週は乃木坂46の金川紗耶さん、偶数週は宮川愛李さんが担当！\n\n番組Webサイト：https://www.air-g.co.jp/ima/\nメッセージフォーム：https://www.air-g.co.jp//ima5/\n\nXハッシュタグは「#イマリアル」\nXアカウントは「@airg_ima」",
       "start_time": "2026-12-25T20:00:00+09:00",
-      "end_time": "2026-12-25T20:30:00+09:00",
-      "duration_sec": 1800,
-      "series_id": "rdk_0ecb894b84d2",
-      "series_name": "野中ここなのノナカの野望",
+      "end_time": "2026-12-25T21:00:00+09:00",
+      "duration_sec": 3600,
+      "series_id": "rdk_8217d743f9ec",
+      "series_name": "IMAREAL",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
+    },
+    {
+      "id": "NORTHWAVE-14363266",
+      "service": "radiko:NORTHWAVE",
+      "title": "[FM NORTH WAVE] Urban Hype from NYC （アーバンハイプ）",
+      "subtitle": "ナオミ",
+      "content": "STREET FLAVA from NYC -DJ SOULJAH IN THE MIX-\n(奇数週）DJ SOULJAH ／（偶数週）DJ NOB\n20時台\n【ENTERTAINMENT BUZZ】\n21時台\n【STREET FLAVA from NYC -DJ SOULJAH IN THE MIX-】\n(奇数週）DJ SOULJAH ／（偶数週）DJ NOB\n\ntwitterハッシュタグは「#UHfromNYC」",
+      "start_time": "2026-12-25T20:00:00+09:00",
+      "end_time": "2026-12-25T22:00:00+09:00",
+      "duration_sec": 7200,
+      "series_id": "rdk_63bcb372eb87",
+      "series_name": "Urban Hype from NYC （アーバンハイプ）",
+      "episode_name": "",
+      "genre": [],
+      "area": "JP1"
     },
     {
       "id": "OC2-14305216",
@@ -10777,22 +10612,22 @@
       "series_name": "“集中音”～ACTIVE～",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
-      "id": "JOLK-14395286",
-      "service": "radiko:JOLK",
-      "title": "[NHK AM（福岡）] ニュース",
+      "id": "JOIK-14395058",
+      "service": "radiko:JOIK",
+      "title": "[NHK AM（札幌）] ニュース",
       "subtitle": "",
       "content": "",
       "start_time": "2026-12-25T20:00:00+09:00",
       "end_time": "2026-12-25T20:05:00+09:00",
       "duration_sec": 300,
-      "series_id": "rdk_85c48eed5c83",
+      "series_id": "rdk_8f3ca83efc88",
       "series_name": "ニュース",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
       "id": "TBS-14380525",
@@ -11054,19 +10889,19 @@
       "area": "NHK"
     },
     {
-      "id": "JOLK-14395287",
-      "service": "radiko:JOLK",
-      "title": "[NHK AM（福岡）] みんなでひきこもりラジオ ２０２６年１２月２５日放送",
+      "id": "JOIK-14395059",
+      "service": "radiko:JOIK",
+      "title": "[NHK AM（札幌）] みんなでひきこもりラジオ ２０２６年１２月２５日放送",
       "subtitle": "",
       "content": "「みんなでひきこもりラジオ」は、当事者のみんなで一緒につくっていく番組です。聴きながら、一緒の時間を過ごしませんか？そして、よかったら声を送ってください。\n\nメッセージテーマは『年を越す前に』ことしを振り返って思うことや来年に期待したいこと、年末年始の過ごし方など、なんでもＯＫです。年を越す前にあなたが「今」思うこと、考えたことを自由に送ってください。ふだん誰にも言えないことも、思い切って打ち明けてみてください。大切に読ませていただきます。リクエスト曲も番組ＨＰから。今夜もラジオで一緒に過ごしましょう！",
       "start_time": "2026-12-25T20:05:00+09:00",
       "end_time": "2026-12-25T20:55:00+09:00",
       "duration_sec": 3000,
-      "series_id": "rdk_31c1db256f39",
+      "series_id": "rdk_8bb78f9d7212",
       "series_name": "みんなでひきこもりラジオ ２０２６年１２月２５日放送",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
       "id": "OBC-14351870",
@@ -11096,22 +10931,7 @@
       "series_name": "鈴木淑子の地球は競馬でまわってる",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
-    },
-    {
-      "id": "FMNAGASAKI-14364102",
-      "service": "radiko:FMNAGASAKI",
-      "title": "[FM長崎] オズワルドのひげこんぶ",
-      "subtitle": "",
-      "content": "番組の最大の魅力は、オズワルド独特の「間」と「テンポ」です。ゆっくりとした話し方でじわじわと笑いを誘う彼らのスタイルは、ラジオと最高の相性を誇ります。鋭い視点で日常の「ズレ」を切り取り、共感と笑いを両立させるフリートークは、一度聴いたらクセになること間違いなし！\n\n番組Webサイト：https://jfn-pods.com/program/300011922\nメッセージフォーム：https://form.jfn.co.jp/higekonbu/message",
-      "start_time": "2026-12-25T20:30:00+09:00",
-      "end_time": "2026-12-25T20:55:00+09:00",
-      "duration_sec": 1500,
-      "series_id": "rdk_fb1b149cb5de",
-      "series_name": "オズワルドのひげこんぶ",
-      "episode_name": "",
-      "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
       "id": "TBS-14380526",
@@ -11321,7 +11141,7 @@
       "series_name": "チャージタイム“KAIRYU（MAZZEL）”",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
       "id": "BAYFM78-14363621",
@@ -11356,34 +11176,19 @@
       "area": "NHK"
     },
     {
-      "id": "FMNAGASAKI-14364103",
-      "service": "radiko:FMNAGASAKI",
-      "title": "[FM長崎] 星に唄おう",
-      "subtitle": "水谷伸生",
-      "content": "長崎在住の昭和ソングマニア 水谷伸生が、邦楽を中心にいつまでも色あせない名曲を毎週1曲紹介します。\n\n\nXハッシュタグは「#星に唄おう」\nXアカウントは「@hoshiniutao2020」",
-      "start_time": "2026-12-25T20:55:00+09:00",
-      "end_time": "2026-12-25T21:00:00+09:00",
-      "duration_sec": 300,
-      "series_id": "rdk_9abbf1494953",
-      "series_name": "星に唄おう",
-      "episode_name": "",
-      "genre": [],
-      "area": "JP42"
-    },
-    {
-      "id": "JOLK-14395288",
-      "service": "radiko:JOLK",
-      "title": "[NHK AM（福岡）] 全国気象情報・全国交通情報",
+      "id": "JOIK-14395060",
+      "service": "radiko:JOIK",
+      "title": "[NHK AM（札幌）] 全国気象情報・全国交通情報",
       "subtitle": "",
       "content": "",
       "start_time": "2026-12-25T20:55:00+09:00",
       "end_time": "2026-12-25T21:00:00+09:00",
       "duration_sec": 300,
-      "series_id": "rdk_94fc52e4c162",
+      "series_id": "rdk_78718663cb7d",
       "series_name": "全国気象情報・全国交通情報",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
       "id": "INT-14363537",
@@ -11446,19 +11251,19 @@
       "area": "JP27"
     },
     {
-      "id": "NBC-14362964",
-      "service": "radiko:NBC",
-      "title": "[NBCラジオ] 垂流的雑談のススメ",
-      "subtitle": "東ブクロ（さらば青春の光） ／ 栗谷（カカロニ）",
-      "content": "",
+      "id": "HBC-14309821",
+      "service": "radiko:HBC",
+      "title": "[ＨＢＣラジオ] ファイターズＤＥナイト！！",
+      "subtitle": "斉藤こずゑ",
+      "content": "⚾ファイターズ熱烈応援宣言！⚾シーズン中もオフシーズンも、\n変わらずファイターズ情報盛り沢山でお送りしています！\n応援メッセージお待ちしています！！\nFAX : 011-232-1287\nメール : bb@hbc.co.jp\n\n番組ホームページはこちら\n\n番組facebookページはこちら\n\n＼番組公式X／\n@denight_hbcのページ\n\n⚾Xハッシュタグは「#ファイターズDEナイト」・「#hbcradio」\n⚾Xアカウントは「@denight_hbc」・「@HBC_radio1287」",
       "start_time": "2026-12-25T21:00:00+09:00",
-      "end_time": "2026-12-25T21:30:00+09:00",
-      "duration_sec": 1800,
-      "series_id": "rdk_214383d3cfff",
-      "series_name": "垂流的雑談のススメ",
+      "end_time": "2026-12-25T22:00:00+09:00",
+      "duration_sec": 3600,
+      "series_id": "rdk_342d130cb5f1",
+      "series_name": "ファイターズＤＥナイト！！",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
       "id": "RN1-14405611",
@@ -11473,22 +11278,22 @@
       "series_name": "アイドルジェネレーション",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
-      "id": "FMNAGASAKI-14364104",
-      "service": "radiko:FMNAGASAKI",
-      "title": "[FM長崎] 現場市場 presents 夜はモーレツ!!",
-      "subtitle": "米岡誠一 / 児玉育則",
-      "content": "4月から、なんと5分拡大！！\n九州沖縄8局ネットでパワーアップしてお届けします。\n\nFM熊本・FM鹿児島・FM佐賀・FM大分・FM長崎・FM宮崎・FM沖縄\nQリーグネットで放送中！！\n\n「ためになる訳じゃないけど何だか嫌なことを忘れてクスッと笑えて、ちょっと元気になれたかも…」\nそれが「夜はモーレツ！！」。\n皆様からのメッセージもお待ちしています。\n\n番組Webサイト：https://fmfukuoka.co.jp/program/moo/\nメールアドレス：moo@fmfukuoka.jp\nメッセージフォーム：https://fmfukuoka.co.jp/message/?program_id=686\n\nXハッシュタグは「#夜はモーレツ」\nXアカウントは「@mooretsuFM」",
+      "id": "AIR-G-14363821",
+      "service": "radiko:AIR-G",
+      "title": "[AIR-G'（FM北海道）] IMAREAL",
+      "subtitle": "",
+      "content": "年内最後の生放送は「響く！IMAREAL音楽大賞2026」です。今年聞いた楽曲の中でNo.1を教えてください！\nゲストは18時台にAdoさん、19時台にOfficial髭男dismが登場！20時台YOASOBIのコーナーは最終回です。乃木坂46金川紗耶のイマレコ！もあります。\n学校訪問は札幌国際大学と札幌龍谷学園高校吹奏楽部が登場！\nXでの参加は「#イマリアル」で投稿してね！\n\n▽21:20〜 【 学校訪問イマリエール！ 】\n週に１度の学校訪問を通して学生のイマのリアルを届けます！\n\n番組Webサイト：https://www.air-g.co.jp/ima/\nメッセージフォーム：https://www.air-g.co.jp//ima5/\n\nXアカウントは「@airg_ima」",
       "start_time": "2026-12-25T21:00:00+09:00",
       "end_time": "2026-12-25T22:00:00+09:00",
       "duration_sec": 3600,
-      "series_id": "rdk_52941c13a2e0",
-      "series_name": "現場市場 presents 夜はモーレツ!!",
+      "series_id": "rdk_8217d743f9ec",
+      "series_name": "IMAREAL",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
       "id": "OC2-14305218",
@@ -11503,22 +11308,22 @@
       "series_name": "“集中音”～RELAX～",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
-      "id": "JOLK-14395289",
-      "service": "radiko:JOLK",
-      "title": "[NHK AM（福岡）] ニュース",
+      "id": "JOIK-14395061",
+      "service": "radiko:JOIK",
+      "title": "[NHK AM（札幌）] ニュース",
       "subtitle": "",
       "content": "",
       "start_time": "2026-12-25T21:00:00+09:00",
       "end_time": "2026-12-25T21:05:00+09:00",
       "duration_sec": 300,
-      "series_id": "rdk_85c48eed5c83",
+      "series_id": "rdk_8f3ca83efc88",
       "series_name": "ニュース",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
       "id": "TBS-14380527",
@@ -11870,19 +11675,19 @@
       "area": "NHK"
     },
     {
-      "id": "JOLK-14395290",
-      "service": "radiko:JOLK",
-      "title": "[NHK AM（福岡）] 高橋源一郎の飛ぶ教室 大友良英さん（音楽家）",
+      "id": "JOIK-14395062",
+      "service": "radiko:JOIK",
+      "title": "[NHK AM（札幌）] 高橋源一郎の飛ぶ教室 大友良英さん（音楽家）",
       "subtitle": "高橋源一郎(司会)/礒野佑子(アナウンサー)/大友良英(ゲスト)",
       "content": "作家・高橋源一郎センセイがあなたの好奇心を呼び覚ます夜の学校。前半はおススメの１冊をご紹介。後半は多彩なゲストを迎え、源一郎さんが心の赴くままに語り合います。\n\n作家・高橋源一郎センセイがあなたの好奇心を呼び覚ます夜の学校。今回は年末恒例、音楽家・大友良英さんをゲストにお招きします♪【ヒミツの本棚】今回はお休みです。【きょうのセンセイ】大友良英さん（音楽家）▼番組への質問・メッセージは番組ＨＰからお送りください！▼放送後１週間の聴き逃し配信、「読むらじる。」でもぜひお楽しみください。",
       "start_time": "2026-12-25T21:05:00+09:00",
       "end_time": "2026-12-25T21:55:00+09:00",
       "duration_sec": 3000,
-      "series_id": "rdk_c7ed647728ca",
+      "series_id": "rdk_b8f7445d1c86",
       "series_name": "高橋源一郎の飛ぶ教室 大友良英さん（音楽家）",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
       "id": "ABC-14362992",
@@ -11965,21 +11770,6 @@
       "area": "NHK"
     },
     {
-      "id": "NBC-14362965",
-      "service": "radiko:NBC",
-      "title": "[NBCラジオ] ときめき！レコード室 どきっ",
-      "subtitle": "むとちゃん",
-      "content": "",
-      "start_time": "2026-12-25T21:30:00+09:00",
-      "end_time": "2026-12-25T22:00:00+09:00",
-      "duration_sec": 1800,
-      "series_id": "rdk_7a4e6da18326",
-      "series_name": "ときめき！レコード室 どきっ",
-      "episode_name": "",
-      "genre": [],
-      "area": "JP42"
-    },
-    {
       "id": "JOAK-FM-14395408",
       "service": "radiko:JOAK-FM",
       "title": "[NHK FM（東京）] 青春アドベンチャー Ｄｒｉｖｅ Ｍｅ ｔｏ ｔｈｅ Ｍｏｏｎ 記憶にない夏?１０",
@@ -11992,7 +11782,7 @@
       "series_name": "青春アドベンチャー Ｄｒｉｖｅ Ｍｅ ｔｏ ｔｈｅ Ｍｏｏｎ 記憶にない夏?１０",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
       "id": "TBS-14380528",
@@ -12220,7 +12010,7 @@
       "series_name": "チャージタイム“畠中祐＆芹澤優”",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
       "id": "LFR-14362350",
@@ -12253,19 +12043,19 @@
       "area": "NHK"
     },
     {
-      "id": "JOLK-14395291",
-      "service": "radiko:JOLK",
-      "title": "[NHK AM（福岡）] ニュース・気象情報（九州沖縄）",
+      "id": "JOIK-14395063",
+      "service": "radiko:JOIK",
+      "title": "[NHK AM（札幌）] ニュース・気象情報（北海道）",
       "subtitle": "",
       "content": "",
       "start_time": "2026-12-25T21:55:00+09:00",
       "end_time": "2026-12-25T22:00:00+09:00",
       "duration_sec": 300,
-      "series_id": "rdk_a32373767f4e",
-      "series_name": "ニュース・気象情報（九州沖縄）",
+      "series_id": "rdk_50a72b77ebe2",
+      "series_name": "ニュース・気象情報（北海道）",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
       "id": "INT-14363538",
@@ -12388,19 +12178,34 @@
       "area": "JP13"
     },
     {
-      "id": "NBC-14362966",
-      "service": "radiko:NBC",
-      "title": "[NBCラジオ] オールナイトニッポンＧＯＬＤ",
-      "subtitle": "高山みなみ",
-      "content": "",
+      "id": "HBC-14309822",
+      "service": "radiko:HBC",
+      "title": "[ＨＢＣラジオ] 過ゲキにコンサドーレ",
+      "subtitle": "堀啓知 / 世永聖奈",
+      "content": "俺達の街の誇り。\nコンサドーレがあり続ける限り\n私たちは応援していく。\n\n良いときも悪いときも、チームを称え、\n檄を飛ばすこともあるだろう。\n私たちは新しい景色を見に、\nサポーターと共に戦い続けます。\n\nお待たせしてしまいました。\nHBCラジオはコンサドーレ応援番組を始動します。\n\n📩メール : consa@hbc.co.jp\n\n番組ホームページはこちら\n\n＼HBCラジオ公式X／\n@HBC_radio1287のページ\n\nXハッシュタグは「#hbcradio」\n\nXアカウントは「@HBC_radio1287」",
+      "start_time": "2026-12-25T22:00:00+09:00",
+      "end_time": "2026-12-25T22:30:00+09:00",
+      "duration_sec": 1800,
+      "series_id": "rdk_705b0dd22b92",
+      "series_name": "過ゲキにコンサドーレ",
+      "episode_name": "",
+      "genre": [],
+      "area": "JP1"
+    },
+    {
+      "id": "STV-14363748",
+      "service": "radiko:STV",
+      "title": "[ＳＴＶラジオ] 名探偵コナンのオールナイトニッポンＧＯＬＤ",
+      "subtitle": "",
+      "content": "Xハッシュタグ：#stvradio\nXアカウント：@stvradio",
       "start_time": "2026-12-25T22:00:00+09:00",
       "end_time": "2026-12-26T00:00:00+09:00",
       "duration_sec": 7200,
-      "series_id": "rdk_a1c7bd121908",
-      "series_name": "オールナイトニッポンＧＯＬＤ",
+      "series_id": "rdk_2f3b4240f38f",
+      "series_name": "名探偵コナンのオールナイトニッポンＧＯＬＤ",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
       "id": "RN1-14380953",
@@ -12415,22 +12220,37 @@
       "series_name": "（再）町田徹のふかぼり！",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
-      "id": "FMNAGASAKI-14364105",
-      "service": "radiko:FMNAGASAKI",
-      "title": "[FM長崎] SCHOOL OF LOCK! FRIDAY 学校運営戦略会議",
+      "id": "AIR-G-14363822",
+      "service": "radiko:AIR-G",
+      "title": "[AIR-G'（FM北海道）] SCHOOL OF LOCK! FRIDAY 学校運営戦略会議",
       "subtitle": "アンジー校長 / たんぼ教頭",
-      "content": "★櫻坂46 勝又春先生来校は今夜がラスト！&5000円分のQUOカードPay当選者発表★\n\nメリークリスマス!!\n全国の受験生を全力で応援する部活【応援部】！\n今夜も...特別コーチ\"櫻坂46 勝又春先生\"が来校！！\n\n最後の登場となる今夜は、\n高校受験を控える受験生に逆電でエールを送ります！\n\n応援してほしいという受験生は、\n応援部の特設サイトから、志望校への想い『宣言メイト』を送ってください！\n\n◇応援部の特設サイト\n◇学校運営戦略会議掲示板\n\nそして、【学校運営戦略会議】は・・・生徒のみんなにクリスマスプレゼント！\n生徒2名に「5,000円分のQUOカードPay」を贈呈！\n\n先週の学校運営戦略会議でお届けした『曲名穴埋めアンサー』！\n参加してくれた生徒の中から、\nアンジー校長＆たんぼ教頭が当選者を決定！\n果たして、プレゼントを手にする生徒は・・・！？\n\n◎番組公式SNSもチェックしてね!\n◇X\n◇LINE\n◇YouTube\n◇TikTok\n◇Instagram\n\n番組Webサイト：https://www.tfm.co.jp/lock/\nメッセージフォーム：https://www.tfm.co.jp/lock/mail/\nFAX：03-3221-1800\n\nXハッシュタグは「#スクールオブロック」\nXアカウントは「@sol_info」",
+      "content": "★櫻坂46 勝又春先生来校は今夜がラスト！&5000円分のQUOカードPay当選者発表★\n\nメリークリスマス!!\n全国の受験生を全力で応援する部活【応援部】！\n今夜も...特別コーチ\"櫻坂46 勝又春先生\"が来校！！\n\n最後の登場となる今夜は、\n高校受験を控える受験生に逆電でエールを送ります！\n\n応援してほしいという受験生は、\n応援部の特設サイトから、志望校への想い『宣言メイト』を送ってください！\n\n◇応援部の特設サイト\n◇学校運営戦略会議掲示板\n\nそして、【学校運営戦略会議】は・・・生徒のみんなにクリスマスプレゼント！\n生徒2名に「5,000円分のQUOカードPay」を贈呈！\n\n先週の学校運営戦略会議でお届けした『曲名穴埋めアンサー』！\n参加してくれた生徒の中から、\nアンジー校長＆たんぼ教頭が当選者を決定！\n果たして、プレゼントを手にする生徒は・・・！？\n\n◎番組公式SNSもチェックしてね!\n◇X\n◇LINE\n◇YouTube\n◇TikTok\n◇Instagram\n\n▽22:07〜 【 応援部 宣言メイト! supported by カロリーメイト 】\n---\n\n番組Webサイト：https://www.tfm.co.jp/lock/\nメッセージフォーム：https://www.tfm.co.jp/lock/mail/\nFAX：03-3221-1800\n\nXハッシュタグは「#スクールオブロック」\nXアカウントは「@sol_info」",
       "start_time": "2026-12-25T22:00:00+09:00",
       "end_time": "2026-12-25T22:30:00+09:00",
       "duration_sec": 1800,
-      "series_id": "rdk_2e7db172091a",
+      "series_id": "rdk_e876c5b0f9fa",
       "series_name": "SCHOOL OF LOCK! FRIDAY 学校運営戦略会議",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
+    },
+    {
+      "id": "NORTHWAVE-14363267",
+      "service": "radiko:NORTHWAVE",
+      "title": "[FM NORTH WAVE] mic snatchのこってりとしたラジオ",
+      "subtitle": "mic snatch",
+      "content": "12/25は・・・\nおじさんだらけのクリスマス！何が出るかな？3人でプレゼント交換／好きやねんのお題は「お菓子」\nネタコーナー「やっぱ好きやねん」投稿募集中！\nなかなか他人には言えない、でも・・やっぱ好きやねん。そんな密かな趣味・嗜好・推しなどなどについて教えてください。採用された方には番組オリジナルステッカーをプレゼント。3種類のうちどれが出るかは、RYU DE CONNECTの匙加減次第。目指せ、レアな赤いやつ！普通ステッカー10枚で赤レア1枚に。赤レア5枚で番組特製Tシャツをプレゼント！\n\n来週1/1のお題は・・・「こんな正月、やっぱ好きやねん」\n気持ち清らかに初詣、お笑いにドラマ一気見にとテレビ漬け、年に一度の遠出、はたまた、とにかくダラダラ酒を飲む・・・あなたが好きな正月の過ごし方、エピソードも交え教えてください。\n\n●●締切は12/30（水）18:30です！●●\n※収録時間変更に伴い、少し延びました！ただし必着でお願いいたします。\n\ntwitterハッシュタグは「#MKR825」「#micsnatch」",
+      "start_time": "2026-12-25T22:00:00+09:00",
+      "end_time": "2026-12-25T23:00:00+09:00",
+      "duration_sec": 3600,
+      "series_id": "rdk_d512ab07f82b",
+      "series_name": "mic snatchのこってりとしたラジオ",
+      "episode_name": "",
+      "genre": [],
+      "area": "JP1"
     },
     {
       "id": "OC2-14305220",
@@ -12445,22 +12265,22 @@
       "series_name": "“集中音”～ACTIVE～",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
-      "id": "JOLK-14395292",
-      "service": "radiko:JOLK",
-      "title": "[NHK AM（福岡）] ＮＨＫジャーナル スポーツ 元大リーガー田口壮が振り返る「野球この１年」",
+      "id": "JOIK-14395064",
+      "service": "radiko:JOIK",
+      "title": "[NHK AM（札幌）] ＮＨＫジャーナル スポーツ 元大リーガー田口壮が振り返る「野球この１年」",
       "subtitle": "野村優夫(キャスター)/安藤和馬(キャスター)/堤千春(キャスター)/佐藤可奈子(キャスター)/田口壮(出演)",
       "content": "特集は「スポーツ」。ＷＢＣや大リーグでの日本人選手の活躍など今年１年の野球界について、元大リーガーの田口壮さんに振り返ってもらいます。",
       "start_time": "2026-12-25T22:00:00+09:00",
       "end_time": "2026-12-25T22:55:00+09:00",
       "duration_sec": 3300,
-      "series_id": "rdk_273ec0eb9a77",
+      "series_id": "rdk_3748678a736b",
       "series_name": "ＮＨＫジャーナル スポーツ 元大リーガー田口壮が振り返る「野球この１年」",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
       "id": "TBS-14380529",
@@ -12829,6 +12649,21 @@
       "area": "NHK"
     },
     {
+      "id": "HBC-14309823",
+      "service": "radiko:HBC",
+      "title": "[ＨＢＣラジオ] 音楽マシマシ",
+      "subtitle": "金子智也",
+      "content": "シンガーソングライターの金子智也が、\n今気になるアーティストにインタビュー！\n\nラジオブースだからこそ引き出される、\nここだけの話も聴けるかも。\n\nさらに、アーティストからのメッセージも毎週オンエア。\n\n最新楽曲からライブ情報まで、\n旬の音楽トピックを情報マシマシでお届けします！\n\n📩メール : mm@hbc.co.jp\n\n番組ホームページはこちら\n\n＼番組X／\n\n@mashi_hbcのページ\n\nXハッシュタグは「#音楽マシマシ」・「#hbcradio」\nXアカウントは「@mashi_hbc」・「@HBC_radio1287」",
+      "start_time": "2026-12-25T22:30:00+09:00",
+      "end_time": "2026-12-25T23:00:00+09:00",
+      "duration_sec": 1800,
+      "series_id": "rdk_dd864d114d3e",
+      "series_name": "音楽マシマシ",
+      "episode_name": "",
+      "genre": [],
+      "area": "JP1"
+    },
+    {
       "id": "RN1-14380954",
       "service": "radiko:RN1",
       "title": "[ラジオNIKKEI第1] 伊藤洋一のRound Up World Now!",
@@ -12841,22 +12676,22 @@
       "series_name": "伊藤洋一のRound Up World Now!",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
-      "id": "FMNAGASAKI-14364106",
-      "service": "radiko:FMNAGASAKI",
-      "title": "[FM長崎] ビーバーLOCKS!",
+      "id": "AIR-G-14363823",
+      "service": "radiko:AIR-G",
+      "title": "[AIR-G'（FM北海道）] ビーバーLOCKS!",
       "subtitle": "SUPER BEAVER",
       "content": "ついに決定！？『輝く！ビーバーアワード 2026！』開催!!!!\n\n2026年のSUPER BEAVERの活動の中で、\n印象的だった出来事、ビーバーらしかったなあ～という出来事を\n先週＆今週に渡って、アワード形式で振り返っています！\n\nあなたにとっての、2026年のビーバーに賞を贈るとしたら\nどんな部門のどんな賞ですか？\n[ ビーバーLOCKS!掲示板 ] で教えてください！\n\n年内ラストのビーバーLOCKS!\n2026年もっともビーバーらしかったトピックスは何でしょうか！？\n\n番組Webサイト：https://www.tfm.co.jp/lock/beaver/\nメッセージフォーム：https://www.tfm.co.jp/lock/beaver/mail/\n\nXハッシュタグは「#ビーバーLOCKS」",
       "start_time": "2026-12-25T22:30:00+09:00",
       "end_time": "2026-12-25T22:55:00+09:00",
       "duration_sec": 1500,
-      "series_id": "rdk_babdca3d9063",
+      "series_id": "rdk_379d229eb3a2",
       "series_name": "ビーバーLOCKS!",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
       "id": "QRR-14363042",
@@ -13006,7 +12841,7 @@
       "series_name": "チャージタイム“吉田尚記”",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
       "id": "r1-270-2026122580300",
@@ -13024,34 +12859,34 @@
       "area": "NHK"
     },
     {
-      "id": "FMNAGASAKI-14364107",
-      "service": "radiko:FMNAGASAKI",
-      "title": "[FM長崎] 松本健太のNewSongs",
-      "subtitle": "松本健太（（松千））",
-      "content": "佐世保出身、東京在住のシンガーソングライター松本健太（ex.松千）による、毎週その時に作った新曲をお届けする5分間。\n毎週リアルタイムに作曲するので、今週はどんな曲ができるのかな？と思ってもらえるような番組作りを目指します。",
+      "id": "AIR-G-14363824",
+      "service": "radiko:AIR-G",
+      "title": "[AIR-G'（FM北海道）] BRAND-NEW SONG",
+      "subtitle": "",
+      "content": "最新のブランニューチューンをお届けします。",
       "start_time": "2026-12-25T22:55:00+09:00",
       "end_time": "2026-12-25T23:00:00+09:00",
       "duration_sec": 300,
-      "series_id": "rdk_081143f11a0e",
-      "series_name": "松本健太のNewSongs",
+      "series_id": "rdk_857ca513e231",
+      "series_name": "BRAND-NEW SONG",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
-      "id": "JOLK-14395293",
-      "service": "radiko:JOLK",
-      "title": "[NHK AM（福岡）] ニュース・気象情報（九州沖縄）",
+      "id": "JOIK-14395065",
+      "service": "radiko:JOIK",
+      "title": "[NHK AM（札幌）] ニュース・気象情報（北海道）",
       "subtitle": "",
       "content": "",
       "start_time": "2026-12-25T22:55:00+09:00",
       "end_time": "2026-12-25T23:00:00+09:00",
       "duration_sec": 300,
-      "series_id": "rdk_a32373767f4e",
-      "series_name": "ニュース・気象情報（九州沖縄）",
+      "series_id": "rdk_50a72b77ebe2",
+      "series_name": "ニュース・気象情報（北海道）",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
       "id": "FMT-14363222",
@@ -13126,22 +12961,52 @@
       "series_name": "放送休止中",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
-      "id": "FMNAGASAKI-14364108",
-      "service": "radiko:FMNAGASAKI",
-      "title": "[FM長崎] WEEKLY ARTIST FILE",
+      "id": "HBC-14309824",
+      "service": "radiko:HBC",
+      "title": "[ＨＢＣラジオ] タイトル未定の金曜の予定は未定！",
+      "subtitle": "タイトル未定",
+      "content": "札幌を拠点に活動する\nアイドルグループ・タイトル未定。\n\nこの番組では、メンバー内の関係性がわかるトークや、\nアイドルだからこそのアイドル解説など、\nタイトル未定の魅力がつまった30分をお届けします！\n\nメール : mitei@hbc.co.jp\n\n番組ホームページはこちら💻\n\n▽番組X▽\n\n@hbc_miteiのページ\n\nXハッシュタグは「#金曜の予定は未定」・「#hbcradio」\nXアカウントは「@hbc_mitei」・「@HBC_radio1287」",
+      "start_time": "2026-12-25T23:00:00+09:00",
+      "end_time": "2026-12-25T23:30:00+09:00",
+      "duration_sec": 1800,
+      "series_id": "rdk_0c1d3b1c841c",
+      "series_name": "タイトル未定の金曜の予定は未定！",
+      "episode_name": "",
+      "genre": [],
+      "area": "JP1"
+    },
+    {
+      "id": "AIR-G-14363825",
+      "service": "radiko:AIR-G",
+      "title": "[AIR-G'（FM北海道）] WEEKLY ARTIST FILE",
       "subtitle": "鬼頭由芽",
       "content": "いま日本で最もHOTなJ-POPアーティストの魅力に迫る55分。\n毎週1組のアーティストをピックアップし、\n代表曲から隠れた名曲までファン垂涎のプレイリストをお届けします。\n\n番組前半は、冬のコンセプト・ミニアルバム\n『XX』をリリースした「木村カエラ」特集！\n\n後半の＜マンスリー・アーティスト・レコメンド＞では\n新進気鋭のオルタナティブロックバンド、ルサンチマンをお迎えします。\nどうぞお楽しみに♪\n\n\nXハッシュタグは「#WAF」",
       "start_time": "2026-12-25T23:00:00+09:00",
       "end_time": "2026-12-25T23:55:00+09:00",
       "duration_sec": 3300,
-      "series_id": "rdk_fa9d42e8efe4",
+      "series_id": "rdk_c1cb33dc1f39",
       "series_name": "WEEKLY ARTIST FILE",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
+    },
+    {
+      "id": "NORTHWAVE-14363268",
+      "service": "radiko:NORTHWAVE",
+      "title": "[FM NORTH WAVE] Anison-R ～マンガ・アニメ研究部～",
+      "subtitle": "片岡香澄",
+      "content": "マメ部日誌\n毎月マンガ・アニメに関連するテーマを決めて、マメ部のあなたからの報告とリクエストを募集！\n香澄のお部屋\n部長片岡香澄がオススメの新譜やイベント情報をお届け！素敵なゲストが登場することも！！\n\nアニソンリバイバル\n懐かしのアニソンをオンエア！\nボーカロイドチューン\n初音ミクなどのボーカロイド楽曲をオンエア！\nマメ文庫\n不定期企画。番組指定図書（マンガ）をみんなで読んで感想を共有するコーナー！\nアニソンカバー\nアニソンのカバー楽曲のリクエストをお届けするコーナー！\n\ntwitterハッシュタグは「#マメ部」\ntwitterアカウントは「@Anison_R」",
+      "start_time": "2026-12-25T23:00:00+09:00",
+      "end_time": "2026-12-26T00:00:00+09:00",
+      "duration_sec": 3600,
+      "series_id": "rdk_a9ea08c4c692",
+      "series_name": "Anison-R ～マンガ・アニメ研究部～",
+      "episode_name": "",
+      "genre": [],
+      "area": "JP1"
     },
     {
       "id": "OC2-14305222",
@@ -13156,22 +13021,22 @@
       "series_name": "“集中音”～RELAX～",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
-      "id": "JOLK-14395294",
-      "service": "radiko:JOLK",
-      "title": "[NHK AM（福岡）] ニュース",
+      "id": "JOIK-14395066",
+      "service": "radiko:JOIK",
+      "title": "[NHK AM（札幌）] ニュース",
       "subtitle": "",
       "content": "",
       "start_time": "2026-12-25T23:00:00+09:00",
       "end_time": "2026-12-25T23:05:00+09:00",
       "duration_sec": 300,
-      "series_id": "rdk_85c48eed5c83",
+      "series_id": "rdk_8f3ca83efc88",
       "series_name": "ニュース",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
       "id": "QRR-14363043",
@@ -13465,19 +13330,19 @@
       "area": "NHK"
     },
     {
-      "id": "JOLK-14395295",
-      "service": "radiko:JOLK",
-      "title": "[NHK AM（福岡）] ラジオ深夜便 神戸発「兵庫の歴史といま」▽兵庫県はなぜできた",
+      "id": "JOIK-14395067",
+      "service": "radiko:JOIK",
+      "title": "[NHK AM（札幌）] ラジオ深夜便 神戸発「兵庫の歴史といま」▽兵庫県はなぜできた",
       "subtitle": "広坂安伸(アンカー)/加納亜由子(出演)",
       "content": "▽兵庫県はなぜできた ▽天気概況・明日の日の出",
       "start_time": "2026-12-25T23:05:00+09:00",
       "end_time": "2026-12-26T00:00:00+09:00",
       "duration_sec": 3300,
-      "series_id": "rdk_0ccf315d95bd",
+      "series_id": "rdk_a00482574419",
       "series_name": "ラジオ深夜便 神戸発「兵庫の歴史といま」▽兵庫県はなぜできた",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
       "id": "r3-270-2026122571721",
@@ -13497,6 +13362,21 @@
         "趣味/教育"
       ],
       "area": "NHK"
+    },
+    {
+      "id": "HBC-14309825",
+      "service": "radiko:HBC",
+      "title": "[ＨＢＣラジオ] DIG IDOL",
+      "subtitle": "松尾香奈",
+      "content": "＼HBCラジオ公式X／\n@HBC_radio1287のページ\n\nXハッシュタグは「#hbcradio」\n\nXアカウントは「@HBC_radio1287」",
+      "start_time": "2026-12-25T23:30:00+09:00",
+      "end_time": "2026-12-26T00:00:00+09:00",
+      "duration_sec": 1800,
+      "series_id": "rdk_60b42e956b46",
+      "series_name": "DIG IDOL",
+      "episode_name": "",
+      "genre": [],
+      "area": "JP1"
     },
     {
       "id": "TBS-14380530",
@@ -13714,22 +13594,22 @@
       "series_name": "チャージタイム“アンジェリーナ1/3”",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
-      "id": "FMNAGASAKI-14364109",
-      "service": "radiko:FMNAGASAKI",
-      "title": "[FM長崎] SMILE CUTS CORE",
+      "id": "AIR-G-14363826",
+      "service": "radiko:AIR-G",
+      "title": "[AIR-G'（FM北海道）] AIR-G' POWER PLAY",
       "subtitle": "",
-      "content": "SMILE CUTS（パワープレイ）に新提案！\n“今”のライブハウス・クラブシーンなど、様々なシーン・ジャンルで溢れんばかりの個性とエネルギーを輝かせているアーティストに注目し、よりクールでよりディープなサウンドを紹介！",
+      "content": "毎月、パワフルにONAIRしているAIR-G'の推薦曲を紹介します。\n\n番組Webサイト：https://www.air-g.co.jp/powerplay/",
       "start_time": "2026-12-25T23:55:00+09:00",
       "end_time": "2026-12-26T00:00:00+09:00",
       "duration_sec": 300,
-      "series_id": "rdk_b648ed3477d6",
-      "series_name": "SMILE CUTS CORE",
+      "series_id": "rdk_6f8462e1dbc0",
+      "series_name": "AIR-G' POWER PLAY",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
       "id": "TBS-14380531",
@@ -13792,34 +13672,64 @@
       "area": "JP27"
     },
     {
-      "id": "NBC-14362967",
-      "service": "radiko:NBC",
-      "title": "[NBCラジオ] レコメン！ROAD TO ACEes!!!!!",
+      "id": "HBC-14309826",
+      "service": "radiko:HBC",
+      "title": "[ＨＢＣラジオ] レコメン！ROAD TO ACEes!!!!!",
       "subtitle": "ACEes",
-      "content": "",
+      "content": "＼HBCラジオ公式X／\n@HBC_radio1287のページ\n\nXハッシュタグは「#hbcradio」\n\nXアカウントは「@HBC_radio1287」",
       "start_time": "2026-12-26T00:00:00+09:00",
       "end_time": "2026-12-26T01:00:00+09:00",
       "duration_sec": 3600,
-      "series_id": "rdk_97d50c2df908",
+      "series_id": "rdk_9b74e4f2d73e",
       "series_name": "レコメン！ROAD TO ACEes!!!!!",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
-      "id": "FMNAGASAKI-14364110",
-      "service": "radiko:FMNAGASAKI",
-      "title": "[FM長崎] JET STREAM",
+      "id": "STV-14363749",
+      "service": "radiko:STV",
+      "title": "[ＳＴＶラジオ] オールナイトニッポンⅩ",
+      "subtitle": "",
+      "content": "Xハッシュタグ：#stvradio\nXアカウント：@stvradio",
+      "start_time": "2026-12-26T00:00:00+09:00",
+      "end_time": "2026-12-26T01:00:00+09:00",
+      "duration_sec": 3600,
+      "series_id": "rdk_2a5b14d38dff",
+      "series_name": "オールナイトニッポンⅩ",
+      "episode_name": "",
+      "genre": [],
+      "area": "JP1"
+    },
+    {
+      "id": "AIR-G-14363827",
+      "service": "radiko:AIR-G",
+      "title": "[AIR-G'（FM北海道）] JET STREAM",
       "subtitle": "福山雅治 / ホラン千秋",
       "content": "【サウンド・グラフィティ】・・・翼ある旅人の折節の思いを散りばめた音楽の星空。\n\n今週は、『Songs With Christmas』\n聖なる夜を讃える多くの歌たち。\n定番の1曲から、各地に存在する 個性豊かな1曲まで、\n世界中に溢れるクリスマスソングの世界へあなたをお連れします。\n\n最終夜は、北米、アメリカとカナダへご案内します\n\n番組Webサイト：https://www.tfm.co.jp/jetstream/\nメッセージフォーム：https://www.tfm.co.jp/f/jetstream/message",
       "start_time": "2026-12-26T00:00:00+09:00",
       "end_time": "2026-12-26T00:55:00+09:00",
       "duration_sec": 3300,
-      "series_id": "rdk_105d79abfe59",
+      "series_id": "rdk_35a8908c34ba",
       "series_name": "JET STREAM",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
+    },
+    {
+      "id": "NORTHWAVE-14363269",
+      "service": "radiko:NORTHWAVE",
+      "title": "[FM NORTH WAVE] 東李苑 おしゃべりシフォンケーキ （#おしゃシフォ）",
+      "subtitle": "東李苑",
+      "content": "twitterハッシュタグは「#おしゃシフォ」「#東李苑」",
+      "start_time": "2026-12-26T00:00:00+09:00",
+      "end_time": "2026-12-26T00:30:00+09:00",
+      "duration_sec": 1800,
+      "series_id": "rdk_5d985d953dcf",
+      "series_name": "東李苑 おしゃべりシフォンケーキ （#おしゃシフォ）",
+      "episode_name": "",
+      "genre": [],
+      "area": "JP1"
     },
     {
       "id": "OC2-14305224",
@@ -13834,22 +13744,22 @@
       "series_name": "「耳の自習室」※この時間はポッドキャストで配信中です",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
-      "id": "JOLK-14395296",
-      "service": "radiko:JOLK",
-      "title": "[NHK AM（福岡）] ニュース",
+      "id": "JOIK-14395068",
+      "service": "radiko:JOIK",
+      "title": "[NHK AM（札幌）] ニュース",
       "subtitle": "",
       "content": "",
       "start_time": "2026-12-26T00:00:00+09:00",
       "end_time": "2026-12-26T00:10:00+09:00",
       "duration_sec": 600,
-      "series_id": "rdk_85c48eed5c83",
+      "series_id": "rdk_8f3ca83efc88",
       "series_name": "ニュース",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
       "id": "JOAK-FM-14395414",
@@ -13864,7 +13774,7 @@
       "series_name": "基礎英語 レベル１",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
       "id": "TBS-14380532",
@@ -14237,19 +14147,19 @@
       "area": "NHK"
     },
     {
-      "id": "JOLK-14395297",
-      "service": "radiko:JOLK",
-      "title": "[NHK AM（福岡）] 神戸発ラジオ深夜便「兵庫の歴史といま」▽山田錦を守る",
+      "id": "JOIK-14395069",
+      "service": "radiko:JOIK",
+      "title": "[NHK AM（札幌）] 神戸発ラジオ深夜便「兵庫の歴史といま」▽山田錦を守る",
       "subtitle": "広坂安伸(アンカー)/池上勝(出演)",
       "content": "▽山田錦を守る ▽天気概況・世界の天気と予想気温",
       "start_time": "2026-12-26T00:10:00+09:00",
       "end_time": "2026-12-26T01:00:00+09:00",
       "duration_sec": 3000,
-      "series_id": "rdk_cc419200baf8",
+      "series_id": "rdk_cf879984a8f6",
       "series_name": "神戸発ラジオ深夜便「兵庫の歴史といま」▽山田錦を守る",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
       "id": "r3-270-2026122671830",
@@ -14288,6 +14198,21 @@
         "趣味/教育"
       ],
       "area": "NHK"
+    },
+    {
+      "id": "NORTHWAVE-14363270",
+      "service": "radiko:NORTHWAVE",
+      "title": "[FM NORTH WAVE] クリス・ハートのさっぽろぐらし。",
+      "subtitle": "クリス・ハート",
+      "content": "",
+      "start_time": "2026-12-26T00:30:00+09:00",
+      "end_time": "2026-12-26T01:00:00+09:00",
+      "duration_sec": 1800,
+      "series_id": "rdk_a39203fab30b",
+      "series_name": "クリス・ハートのさっぽろぐらし。",
+      "episode_name": "",
+      "genre": [],
+      "area": "JP1"
     },
     {
       "id": "QRR-14363046",
@@ -14463,19 +14388,19 @@
       "area": "NHK"
     },
     {
-      "id": "FMNAGASAKI-14364111",
-      "service": "radiko:FMNAGASAKI",
-      "title": "[FM長崎] JFNニュース",
+      "id": "AIR-G-14363828",
+      "service": "radiko:AIR-G",
+      "title": "[AIR-G'（FM北海道）] ARTIST FLASH",
       "subtitle": "",
-      "content": "JFNニュース",
+      "content": "話題のアーティストが続々登場！最新の情報と最新の音楽をお届けします。\n\n番組Webサイト：https://www.air-g.co.jp/guest/",
       "start_time": "2026-12-26T00:55:00+09:00",
       "end_time": "2026-12-26T01:00:00+09:00",
       "duration_sec": 300,
-      "series_id": "rdk_da8cbc44c7b6",
-      "series_name": "JFNニュース",
+      "series_id": "rdk_1228aa1dabc7",
+      "series_name": "ARTIST FLASH",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
       "id": "FMT-14363226",
@@ -14523,49 +14448,79 @@
       "area": "JP27"
     },
     {
-      "id": "NBC-14362968",
-      "service": "radiko:NBC",
-      "title": "[NBCラジオ] オールナイトニッポン",
-      "subtitle": "霜降り明星",
-      "content": "",
+      "id": "HBC-14309827",
+      "service": "radiko:HBC",
+      "title": "[ＨＢＣラジオ] JUNKバナナマンのバナナムーンGOLD",
+      "subtitle": "バナナマン",
+      "content": "シニカルでハイテンション、情熱的でクール。\nテレビ、舞台で独自の活動をしているバナナマンの冠番組!!ラジオ大好きな2人のマニアックトーク。\nラジオらしからぬ行動力を活かした企画！深夜ラジオのリスナーのため、そこそこ楽しませる番組を作ります。\n\n番組ホームページはこちら\n\nメール : banana@tbs.co.jp\n\nXハッシュタグは「#hbcradio」\nXアカウントは「@HBC_radio1287」",
       "start_time": "2026-12-26T01:00:00+09:00",
       "end_time": "2026-12-26T03:00:00+09:00",
       "duration_sec": 7200,
-      "series_id": "rdk_b70fdeb00950",
-      "series_name": "オールナイトニッポン",
+      "series_id": "rdk_ef23b3576059",
+      "series_name": "JUNKバナナマンのバナナムーンGOLD",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
-      "id": "FMNAGASAKI-14364112",
-      "service": "radiko:FMNAGASAKI",
-      "title": "[FM長崎] From INI",
+      "id": "STV-14363750",
+      "service": "radiko:STV",
+      "title": "[ＳＴＶラジオ] 霜降り明星のオールナイトニッポン",
+      "subtitle": "霜降り明星",
+      "content": "Xハッシュタグ：#stvradio\nXアカウント：@stvradio",
+      "start_time": "2026-12-26T01:00:00+09:00",
+      "end_time": "2026-12-26T03:00:00+09:00",
+      "duration_sec": 7200,
+      "series_id": "rdk_d5e79e8c2d47",
+      "series_name": "霜降り明星のオールナイトニッポン",
+      "episode_name": "",
+      "genre": [],
+      "area": "JP1"
+    },
+    {
+      "id": "AIR-G-14363829",
+      "service": "radiko:AIR-G",
+      "title": "[AIR-G'（FM北海道）] From INI",
       "subtitle": "INI",
       "content": "★生放送で「フロイニパンチライン大賞2026」を開催！\n\n▲リスナーからメッセージも募集しています。\n★メッセージフォームはこちら\nhttps://form.jfn.co.jp/ini/message\n\n▲番組公式X（旧Twitter） https://twitter.com/From_INI\n＃フロイニ とつけてどんどんポストしてくださいね。\n\n番組Webサイト：https://jfn-pods.com/program/59121\nメッセージフォーム：https://form.jfn.co.jp/ini/message\n\nXハッシュタグは「#フロイニ」\nXアカウントは「@From_INI」\n\n番組Webサイト：https://jfn-pods.com/program/59121\nメッセージフォーム：https://form.jfn.co.jp/ini/message\n\nXハッシュタグは「#フロイニ」\nXアカウントは「@From_INI」",
       "start_time": "2026-12-26T01:00:00+09:00",
-      "end_time": "2026-12-26T02:00:00+09:00",
-      "duration_sec": 3600,
-      "series_id": "rdk_c56399415fd2",
+      "end_time": "2026-12-26T03:00:00+09:00",
+      "duration_sec": 7200,
+      "series_id": "rdk_a9452642f61a",
       "series_name": "From INI",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
-      "id": "JOLK-14395298",
-      "service": "radiko:JOLK",
-      "title": "[NHK AM（福岡）] ニュース",
+      "id": "NORTHWAVE-14363271",
+      "service": "radiko:NORTHWAVE",
+      "title": "[FM NORTH WAVE] Business Lounge 北極星",
+      "subtitle": "辻 賢之輔／わたなべゆうか",
+      "content": "twitterハッシュタグは「#辻賢之輔」",
+      "start_time": "2026-12-26T01:00:00+09:00",
+      "end_time": "2026-12-26T01:30:00+09:00",
+      "duration_sec": 1800,
+      "series_id": "rdk_2508f26a6486",
+      "series_name": "Business Lounge 北極星",
+      "episode_name": "",
+      "genre": [],
+      "area": "JP1"
+    },
+    {
+      "id": "JOIK-14395070",
+      "service": "radiko:JOIK",
+      "title": "[NHK AM（札幌）] ニュース",
       "subtitle": "",
       "content": "",
       "start_time": "2026-12-26T01:00:00+09:00",
       "end_time": "2026-12-26T01:05:00+09:00",
       "duration_sec": 300,
-      "series_id": "rdk_85c48eed5c83",
+      "series_id": "rdk_8f3ca83efc88",
       "series_name": "ニュース",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
       "id": "JOAK-FM-14395419",
@@ -14580,7 +14535,7 @@
       "series_name": "宗教の時間 落語できく仏教 第２回 語りが共振する",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
       "id": "TBS-14380533",
@@ -14982,19 +14937,19 @@
       "area": "NHK"
     },
     {
-      "id": "JOLK-14395299",
-      "service": "radiko:JOLK",
-      "title": "[NHK AM（福岡）] 神戸発ラジオ深夜便「兵庫の歴史といま」▽３０年を超えた語り継ぎ活動",
+      "id": "JOIK-14395071",
+      "service": "radiko:JOIK",
+      "title": "[NHK AM（札幌）] 神戸発ラジオ深夜便「兵庫の歴史といま」▽３０年を超えた語り継ぎ活動",
       "subtitle": "広坂安伸(アンカー)/牧紀男(出演)",
       "content": "▽インタビュー 「阪神・淡路大震災３０年を超えた語り継ぎ」 ▽深夜便のうた・天気概況",
       "start_time": "2026-12-26T01:05:00+09:00",
       "end_time": "2026-12-26T02:00:00+09:00",
       "duration_sec": 3300,
-      "series_id": "rdk_d6e2c58860b5",
+      "series_id": "rdk_36192ff705c9",
       "series_name": "神戸発ラジオ深夜便「兵庫の歴史といま」▽３０年を超えた語り継ぎ活動",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
       "id": "r3-270-2026122671836",
@@ -15014,6 +14969,21 @@
         "趣味/教育"
       ],
       "area": "NHK"
+    },
+    {
+      "id": "NORTHWAVE-14363272",
+      "service": "radiko:NORTHWAVE",
+      "title": "[FM NORTH WAVE] TRANSIT NIGHT (1)",
+      "subtitle": "",
+      "content": "",
+      "start_time": "2026-12-26T01:30:00+09:00",
+      "end_time": "2026-12-26T04:30:00+09:00",
+      "duration_sec": 10800,
+      "series_id": "rdk_be4140a41fb2",
+      "series_name": "TRANSIT NIGHT",
+      "episode_name": "",
+      "genre": [],
+      "area": "JP1"
     },
     {
       "id": "QRR-14363048",
@@ -15121,34 +15091,19 @@
       "area": "JP27"
     },
     {
-      "id": "FMNAGASAKI-14364113",
-      "service": "radiko:FMNAGASAKI",
-      "title": "[FM長崎] From INI",
-      "subtitle": "INI",
-      "content": "★生放送で「フロイニパンチライン大賞2026」を開催！\n\n▲リスナーからメッセージも募集しています。\n★メッセージフォームはこちら\nhttps://form.jfn.co.jp/ini/message\n\n▲番組公式X（旧Twitter） https://twitter.com/From_INI\n＃フロイニ とつけてどんどんポストしてくださいね。\n\n番組Webサイト：https://jfn-pods.com/program/59121\nメッセージフォーム：https://form.jfn.co.jp/ini/message\n\nXハッシュタグは「#フロイニ」\nXアカウントは「@From_INI」\n\n番組Webサイト：https://jfn-pods.com/program/59121\nメッセージフォーム：https://form.jfn.co.jp/ini/message\n\nXハッシュタグは「#フロイニ」\nXアカウントは「@From_INI」",
-      "start_time": "2026-12-26T02:00:00+09:00",
-      "end_time": "2026-12-26T03:00:00+09:00",
-      "duration_sec": 3600,
-      "series_id": "rdk_c56399415fd2",
-      "series_name": "From INI",
-      "episode_name": "",
-      "genre": [],
-      "area": "JP42"
-    },
-    {
-      "id": "JOLK-14395300",
-      "service": "radiko:JOLK",
-      "title": "[NHK AM（福岡）] ニュース",
+      "id": "JOIK-14395072",
+      "service": "radiko:JOIK",
+      "title": "[NHK AM（札幌）] ニュース",
       "subtitle": "",
       "content": "",
       "start_time": "2026-12-26T02:00:00+09:00",
       "end_time": "2026-12-26T02:05:00+09:00",
       "duration_sec": 300,
-      "series_id": "rdk_85c48eed5c83",
+      "series_id": "rdk_8f3ca83efc88",
       "series_name": "ニュース",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
       "id": "JOAK-FM-14395421",
@@ -15163,7 +15118,7 @@
       "series_name": "こころをよむ いつもそばに、おみくじ 第１３回 吉凶を超えて",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
       "id": "QRR-14363049",
@@ -15386,19 +15341,19 @@
       "area": "NHK"
     },
     {
-      "id": "JOLK-14395301",
-      "service": "radiko:JOLK",
-      "title": "[NHK AM（福岡）] 神戸発ラジオ深夜便「兵庫の歴史といま」▽お便りとリクエスト曲",
+      "id": "JOIK-14395073",
+      "service": "radiko:JOIK",
+      "title": "[NHK AM（札幌）] 神戸発ラジオ深夜便「兵庫の歴史といま」▽お便りとリクエスト曲",
       "subtitle": "広坂安伸(アンカー)",
       "content": "▽お便りとリクエスト曲 「音楽でめぐる世界の港町」 ▽天気概況",
       "start_time": "2026-12-26T02:05:00+09:00",
       "end_time": "2026-12-26T03:00:00+09:00",
       "duration_sec": 3300,
-      "series_id": "rdk_c466108da4cf",
+      "series_id": "rdk_0a6567ca23f8",
       "series_name": "神戸発ラジオ深夜便「兵庫の歴史といま」▽お便りとリクエスト曲",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
       "id": "QRR-14363050",
@@ -15510,49 +15465,64 @@
       "area": "NHK"
     },
     {
-      "id": "NBC-14362969",
-      "service": "radiko:NBC",
-      "title": "[NBCラジオ] オールナイトニッポン０（ゼロ）",
-      "subtitle": "三四郎",
-      "content": "",
+      "id": "HBC-14309828",
+      "service": "radiko:HBC",
+      "title": "[ＨＢＣラジオ] CITY CHILL CLUB",
+      "subtitle": "優河",
+      "content": "アーティストやクリエイターが\n「CHILL」（癒し・すばらしい・かっこいい）をコンセプトに\n2時間のミュージックプレイリストを作成しOAするプログラム。\nあなたの一番不安な時間に優しく寄り添い、 穏やかな時間に変えていく。\nそれが「CITY CHILL CLUB」。\n\n📩メール : chill@tbs.co.jp\n\n番組ホームページはこちら💻\n\n＼番組公式X／\n@CITY_CHILL_CLUB\n\nXハッシュタグは「#CCC」・「#hbcradio」\nXアカウントは「@CITY_CHILL_CLUB」・「@HBC_radio1287」",
       "start_time": "2026-12-26T03:00:00+09:00",
       "end_time": "2026-12-26T05:00:00+09:00",
       "duration_sec": 7200,
-      "series_id": "rdk_9ad102f60dd6",
-      "series_name": "オールナイトニッポン０（ゼロ）",
+      "series_id": "rdk_97c8315a7bbe",
+      "series_name": "CITY CHILL CLUB",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
-      "id": "FMNAGASAKI-14364114",
-      "service": "radiko:FMNAGASAKI",
-      "title": "[FM長崎] ウチらのイイブン！",
-      "subtitle": "すがちゃん最高No.1（ぱーてぃーちゃん） / パパラピーズ / あいさ / エレガント人生 / 栗田航兵（OCTPATH） ゲスト: 都",
-      "content": "年内最後の「ウチらのイイブン」は生放送！\n4週目パーソナリティーのOCTPATH 栗田航兵と共にお届けします！\n\n今夜のテーマは「今年のストレス今年のうちに！2026年イライラ大発散スペシャル～クリスマスは終わらない～」！\n今年もすがサンタ、栗田サンタがあなたにプレゼントを贈ります。2026年に起こったイライラ話を大募集！\n電話OKの方は電話OKの旨と電話番号を記載してください。\n28時台のゲストに、今年も都が登場！\n冠ポッドキャストが始まり引っ張りだこの都がパワーアップしてウチイブに降臨します。\nクリスマスの夜、貴方からのメッセージお待ちしてます…♡\n本日もお楽しみに！\n*******\nこの番組は…好き勝手言いたいことが言えるように見えて、こうあるべきだという\n世間体が邪魔して、なにかと生きづらくないですか？自分のイイブンを\nぶつけたい！もっとイーブンに話したい！そんな若者が集まり自由に本音、\n不満、主張、情熱を発信する番組です！\nパーソナリティーはぱーてぃーちゃんのすがちゃん最高No.1。\nふつおたで、あなたの「一言いいたいこと（イイブン）」や、番組の感想もお待ちしてます！\n********\n各種リンク：https://fanme.link/@uchiranoiibun\nメッセ―ジフォーム：https://form.jfn.co.jp/iibun/message\nX・Instagramアカウント：@uchiranoiibun\n番組ハッシュタグ：#ウチイブ\n\n本日のゲスト： 都\n\n番組Webサイト：https://jfn-pods.com/program/300010420\nメッセージフォーム：https://form.jfn.co.jp/iibun/message\n\nXハッシュタグは「#ウチイブ」\nXアカウントは「@uchiranoiibun」",
+      "id": "STV-14363751",
+      "service": "radiko:STV",
+      "title": "[ＳＴＶラジオ] 三四郎のオールナイトニッポン０（ＺＥＲＯ）",
+      "subtitle": "三四郎",
+      "content": "Xハッシュタグ：#stvradio\nXアカウント：@stvradio",
       "start_time": "2026-12-26T03:00:00+09:00",
-      "end_time": "2026-12-26T04:00:00+09:00",
-      "duration_sec": 3600,
-      "series_id": "rdk_113803e50d9e",
-      "series_name": "ウチらのイイブン！",
+      "end_time": "2026-12-26T05:00:00+09:00",
+      "duration_sec": 7200,
+      "series_id": "rdk_c89a0c67afd8",
+      "series_name": "三四郎のオールナイトニッポン０（ＺＥＲＯ）",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
-      "id": "JOLK-14395302",
-      "service": "radiko:JOLK",
-      "title": "[NHK AM（福岡）] ニュース",
+      "id": "AIR-G-14363830",
+      "service": "radiko:AIR-G",
+      "title": "[AIR-G'（FM北海道）] MUSIC PATIO",
+      "subtitle": "",
+      "content": "ノンストップでお送りする音楽の憩いの場。\n\n番組Webサイト：https://www.air-g.co.jp/\n\nXハッシュタグは「#air_g」",
+      "start_time": "2026-12-26T03:00:00+09:00",
+      "end_time": "2026-12-26T05:00:00+09:00",
+      "duration_sec": 7200,
+      "series_id": "rdk_ea425c17e527",
+      "series_name": "MUSIC PATIO",
+      "episode_name": "",
+      "genre": [],
+      "area": "JP1"
+    },
+    {
+      "id": "JOIK-14395074",
+      "service": "radiko:JOIK",
+      "title": "[NHK AM（札幌）] ニュース",
       "subtitle": "",
       "content": "",
       "start_time": "2026-12-26T03:00:00+09:00",
       "end_time": "2026-12-26T03:05:00+09:00",
       "duration_sec": 300,
-      "series_id": "rdk_85c48eed5c83",
+      "series_id": "rdk_8f3ca83efc88",
       "series_name": "ニュース",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
       "id": "JOAK-FM-14395424",
@@ -15567,7 +15537,7 @@
       "series_name": "ＮＨＫ高校講座 古典探究 源氏物語 若紫",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
       "id": "TBS-14380534",
@@ -15940,19 +15910,19 @@
       "area": "NHK"
     },
     {
-      "id": "JOLK-14395303",
-      "service": "radiko:JOLK",
-      "title": "[NHK AM（福岡）] 神戸発ラジオ深夜便「兵庫の歴史といま」▽お便りとリクエスト曲",
+      "id": "JOIK-14395075",
+      "service": "radiko:JOIK",
+      "title": "[NHK AM（札幌）] 神戸発ラジオ深夜便「兵庫の歴史といま」▽お便りとリクエスト曲",
       "subtitle": "広坂安伸(アンカー)/石澤典夫(出演)/上田早苗(出演)",
       "content": "▽お便りとリクエスト曲 「兵庫県にちなんだ音楽」 ▽アンカーを囲むつどい ▽天気概況・各地の天気と予想気温",
       "start_time": "2026-12-26T03:05:00+09:00",
       "end_time": "2026-12-26T04:00:00+09:00",
       "duration_sec": 3300,
-      "series_id": "rdk_c466108da4cf",
+      "series_id": "rdk_0a6567ca23f8",
       "series_name": "神戸発ラジオ深夜便「兵庫の歴史といま」▽お便りとリクエスト曲",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
       "id": "r3-270-2026122671843",
@@ -16023,34 +15993,19 @@
       "area": "NHK"
     },
     {
-      "id": "FMNAGASAKI-14364115",
-      "service": "radiko:FMNAGASAKI",
-      "title": "[FM長崎] ウチらのイイブン！",
-      "subtitle": "すがちゃん最高No.1（ぱーてぃーちゃん） / パパラピーズ / あいさ / エレガント人生 / 栗田航兵（OCTPATH） ゲスト: 都",
-      "content": "年内最後の「ウチらのイイブン」は生放送！\n4週目パーソナリティーのOCTPATH 栗田航兵と共にお届けします！\n\n今夜のテーマは「今年のストレス今年のうちに！2026年イライラ大発散スペシャル～クリスマスは終わらない～」！\n今年もすがサンタ、栗田サンタがあなたにプレゼントを贈ります。2026年に起こったイライラ話を大募集！\n電話OKの方は電話OKの旨と電話番号を記載してください。\n28時台のゲストに、今年も都が登場！\n冠ポッドキャストが始まり引っ張りだこの都がパワーアップしてウチイブに降臨します。\nクリスマスの夜、貴方からのメッセージお待ちしてます…♡\n本日もお楽しみに！\n*******\nこの番組は…好き勝手言いたいことが言えるように見えて、こうあるべきだという\n世間体が邪魔して、なにかと生きづらくないですか？自分のイイブンを\nぶつけたい！もっとイーブンに話したい！そんな若者が集まり自由に本音、\n不満、主張、情熱を発信する番組です！\nパーソナリティーはぱーてぃーちゃんのすがちゃん最高No.1。\nふつおたで、あなたの「一言いいたいこと（イイブン）」や、番組の感想もお待ちしてます！\n********\n各種リンク：https://fanme.link/@uchiranoiibun\nメッセ―ジフォーム：https://form.jfn.co.jp/iibun/message\nX・Instagramアカウント：@uchiranoiibun\n番組ハッシュタグ：#ウチイブ\n\n本日のゲスト： 都\n\n番組Webサイト：https://jfn-pods.com/program/300010420\nメッセージフォーム：https://form.jfn.co.jp/iibun/message\n\nXハッシュタグは「#ウチイブ」\nXアカウントは「@uchiranoiibun」",
-      "start_time": "2026-12-26T04:00:00+09:00",
-      "end_time": "2026-12-26T05:00:00+09:00",
-      "duration_sec": 3600,
-      "series_id": "rdk_113803e50d9e",
-      "series_name": "ウチらのイイブン！",
-      "episode_name": "",
-      "genre": [],
-      "area": "JP42"
-    },
-    {
-      "id": "JOLK-14395304",
-      "service": "radiko:JOLK",
-      "title": "[NHK AM（福岡）] ニュース",
+      "id": "JOIK-14395076",
+      "service": "radiko:JOIK",
+      "title": "[NHK AM（札幌）] ニュース",
       "subtitle": "",
       "content": "",
       "start_time": "2026-12-26T04:00:00+09:00",
       "end_time": "2026-12-26T04:05:00+09:00",
       "duration_sec": 300,
-      "series_id": "rdk_85c48eed5c83",
+      "series_id": "rdk_8f3ca83efc88",
       "series_name": "ニュース",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
       "id": "JOAK-FM-14395427",
@@ -16065,7 +16020,7 @@
       "series_name": "朗読の世界ワンアワー 宮本輝「錦繡」",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
     },
     {
       "id": "FMJ-14386334",
@@ -16256,19 +16211,34 @@
       "area": "NHK"
     },
     {
-      "id": "JOLK-14395305",
-      "service": "radiko:JOLK",
-      "title": "[NHK AM（福岡）] 神戸発ラジオ深夜便「兵庫の歴史といま」▽明日へのことば講演会",
+      "id": "JOIK-14395077",
+      "service": "radiko:JOIK",
+      "title": "[NHK AM（札幌）] 神戸発ラジオ深夜便「兵庫の歴史といま」▽明日へのことば講演会",
       "subtitle": "広坂安伸(アンカー)/花谷泰広(出演)",
       "content": "▽明日へのことば講演会 「山と人をつなぐ」登山家 花谷泰広 （神戸市出身） ▽誕生日の花・番組予告",
       "start_time": "2026-12-26T04:05:00+09:00",
       "end_time": "2026-12-26T05:00:00+09:00",
       "duration_sec": 3300,
-      "series_id": "rdk_acf374d8e242",
+      "series_id": "rdk_c5f1563a1ee3",
       "series_name": "神戸発ラジオ深夜便「兵庫の歴史といま」▽明日へのことば講演会",
       "episode_name": "",
       "genre": [],
-      "area": "JP42"
+      "area": "JP1"
+    },
+    {
+      "id": "NORTHWAVE-14363272",
+      "service": "radiko:NORTHWAVE",
+      "title": "[FM NORTH WAVE] TRANSIT NIGHT (2)",
+      "subtitle": "",
+      "content": "",
+      "start_time": "2026-12-26T04:30:00+09:00",
+      "end_time": "2026-12-26T05:00:00+09:00",
+      "duration_sec": 1800,
+      "series_id": "rdk_be4140a41fb2",
+      "series_name": "TRANSIT NIGHT",
+      "episode_name": "",
+      "genre": [],
+      "area": "JP1"
     },
     {
       "id": "BAYFM78-14363634",
